@@ -12,5 +12,5 @@ dist/
 *.log
 
 # Large/raw project data
-notebooks/housing/zillow_zhvi_zip.csv
-notebooks/transit/google_transit/stop_times.txt
+script/housing/zillow_zhvi_zip.csv
+script/transit/google_transit/stop_times.txt

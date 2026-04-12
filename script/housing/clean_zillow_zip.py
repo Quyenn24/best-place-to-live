@@ -16,13 +16,11 @@ import os
 import sys
 
 INPUT_ZHVI   = "zillow_zhvi_zip.csv"
-CONFIG_FILE  = "../../map/output/neighborhoods_config.csv"
+CONFIG_FILE  = "../../neighborhoods/output/neighborhoods_config.csv"
 OUT_SUMMARY  = "neighborhood_housing.csv"
 OUT_HISTORY  = "neighborhood_housing_history.csv"
 
-# ---------------------------------------------------------------------------
 # Zip codes → L_HOOD
-# ---------------------------------------------------------------------------
 ZIP_TO_LHOOD = {
     "98101": "Downtown",    "98104": "Downtown",    "98134": "Downtown",
     "98102": "Capitol Hill","98112": "Capitol Hill",
@@ -43,9 +41,9 @@ ZIP_TO_LHOOD = {
     "98166": "Delridge",
     "98121": "Cascade",
     "98110": "Interbay",
-    "98056": "Northeast",    # Kennydale — proxy, close enough
-    "98028": "Northgate",    # Kenmore — proxy
-    "98178": "Seward Park",  # Skyway — proxy
+    "98056": "Northeast",    
+    "98028": "Northgate",    
+    "98178": "Seward Park",  
 }
 
 def load_config(path):

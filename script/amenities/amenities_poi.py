@@ -7,7 +7,7 @@ Usage:
  
 Requires:
     pip install requests python-dotenv
-    FOURSQUARE_API_KEY in .env or environment
+    FOURSQUARE_API_KEY in .env
 """
 import os
 import time
@@ -33,7 +33,7 @@ except Exception:
 API_KEY = os.getenv("FOURSQUARE_SERVICE_KEY")
 BASE = "https://places-api.foursquare.com"
 API_VERSION = "2025-06-17"
-CONFIG_FILE    = "../../map/output/neighborhoods_config.csv"
+CONFIG_FILE    = "../../neighborhoods/output/neighborhoods_config.csv"
 
 if not API_KEY:
     raise ValueError("Missing FOURSQUARE_SERVICE_KEY in environment variables.")
@@ -48,7 +48,7 @@ HEADERS = {
 }
 
 CATS_PATH = "fsq_places_category_mapping_guide.tsv"
-OUTPUT_DIR = "./data"
+OUTPUT_DIR = "./output"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 def make_session():
@@ -63,17 +63,6 @@ FIELDNAMES = [
     "poi_lat","poi_lon","distance_m","search_radius_m",
 ]
 
-# Neighborhoods for MVP
-# Scalability: can replace this with a CSV or GeoJSON
-# NEIGHBORHOODS = [
-#     {"neighborhood": "Downtown", "lat": 47.6062, "lon": -122.3321},
-#     {"neighborhood": "Capitol Hill", "lat": 47.6230, "lon": -122.3190},
-#     {"neighborhood": "Ballard", "lat": 47.6687, "lon": -122.3860},
-#     {"neighborhood": "Fremont", "lat": 47.6515, "lon": -122.3493},
-#     {"neighborhood": "Queen Anne", "lat": 47.6376, "lon": -122.3561},
-#     {"neighborhood": "University District", "lat": 47.6613, "lon": -122.3132},
-#     {"neighborhood": "West Seattle", "lat": 47.5764, "lon": -122.3862},
-# ]
 def load_neighborhoods(path):
     with open(path, newline="") as f:
         return [

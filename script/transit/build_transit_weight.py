@@ -1,12 +1,12 @@
 """
 build_transit_wieght.py
 
-Accurately counts GTFS transit stops per Seattle neighborhood polygon and optionally
-computes a service-frequency metric using stop_times.txt.
+Accurately counts GTFS transit stops per Seattle neighborhood polygon and computes 
+a service-frequency metric using stop_times.txt.
 
 Setup:
   1. Download GTFS zip from https://kingcounty.gov/en/dept/metro/rider-tools/information-for-developers
-  2. Unzip it — Get stops.txt (and optionally stop_times.txt for frequency)
+  2. Unzip it — Get stops.txt and stop_times.txt for frequency
   3. pip install geopandas pyogrio pyproj
   4. Run: python build_transit_weight.py
 

@@ -1,18 +1,47 @@
-# React + Vite
+# Frontend – Best Place to Live
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the frontend application for the **Best Place to Live** project.  
+It provides an interactive interface for exploring neighborhood-level data and livability scores.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- React (Vite)
+- JavaScript (ES6+)
+- HTML / CSS
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## Features
 
-## Expanding the ESLint configuration
+- Display neighborhood-level data from GeoJSON
+- Visualize composite livability scores
+- Inspect raw vs normalized metrics (planned / in progress)
+- Interactive weight sliders for user preferences (planned)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Getting Started
+
+### 1. Install dependencies
+npm install 
+
+### 2. Run development server
+npm run dev
+Vite will provide a local URL
+
+---
+
+## Data Integration
+
+- This frontend consumes processed data from the backend pipeline:
+    - master_raw.csv
+    - master_scores.csv
+    - neighborhoods_scored_full.geojson
+Make sure the GeoJSON file is correctly placed and accessible by the frontend.
+
+---
+
+## Related
+For full project details, see the main repository README

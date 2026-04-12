@@ -6,14 +6,14 @@ Run from the project root:
     python merge_all.py
 
 Inputs (relative paths):
-    notebooks/amenities/data/neighborhood_pois.csv
-    notebooks/housing/neighborhood_housing.csv
-    notebooks/transit/transit_by_neighborhoods.csv
+    script/amenities/data/neighborhood_pois.csv
+    script/housing/neighborhood_housing.csv
+    script/transit/transit_by_neighborhoods.csv
     neighborhoods/output/neighborhoods_config.csv
 
 Outputs:
-    notebooks/merge/master_scores.csv   — one row per neighborhood, all scores
-    notebooks/merge/master_raw.csv      — same but with raw counts before normalization
+    script/merge/master_scores.csv   — one row per neighborhood, all scores
+    script/merge/master_raw.csv      — same but with raw counts before normalization
 """
 
 import csv
@@ -21,7 +21,7 @@ import os
 from collections import defaultdict
 
 # File paths
-BASE    = "./notebooks"
+BASE    = "./script"
 PATHS   = {
     "pois":    f"../amenities/output/neighborhood_pois.csv",
     "housing": f"../housing/neighborhood_housing.csv",
