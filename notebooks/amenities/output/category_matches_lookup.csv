@@ -1,0 +1,327 @@
+fsq_places_category_id,category_name,category_label,amenity_type
+53e510b7498ebcb1801b55d4,Night Market,Dining and Drinking > Night Market,grocery
+63be6904847c3692a84b9bb8,Marketplace,Event > Marketplace,grocery
+52f2ab2ebcbc57f1066b8b3b,Christmas Market,Event > Marketplace > Christmas Market,grocery
+4bf58dd8d48988d1f7941735,Flea Market,Retail > Flea Market,grocery
+56aa371be4b08b9a8d573505,Floating Market,Retail > Floating Market,grocery
+4bf58dd8d48988d1fa941735,Farmers Market,Retail > Food and Beverage Retail > Farmers Market,grocery
+4bf58dd8d48988d10e951735,Fish Market,Retail > Food and Beverage Retail > Fish Market,grocery
+4bf58dd8d48988d118951735,Grocery Store,Retail > Food and Beverage Retail > Grocery Store,grocery
+52f2ab2ebcbc57f1066b8b45,Organic Grocery,Retail > Food and Beverage Retail > Grocery Store > Organic Grocery,grocery
+52f2ab2ebcbc57f1066b8b46,Supermarket,Retail > Food and Beverage Retail > Supermarket,grocery
+50be8ee891d4fa8dcc7199a7,Market,Retail > Market,grocery
+4bf58dd8d48988d163941735,Park,Landmarks and Outdoors > Park,park
+4bf58dd8d48988d1e5941735,Dog Park,Landmarks and Outdoors > Park > Dog Park,park
+63be6904847c3692a84b9be0,Natural Park,Landmarks and Outdoors > Park > Natural Park,park
+5bae9231bedf3950379f89d0,State or Provincial Park,Landmarks and Outdoors > Park > State or Provincial Park,park
+63be6904847c3692a84b9be1,Urban Park,Landmarks and Outdoors > Park > Urban Park,park
+4bf58dd8d48988d167941735,Skate Park,Sports and Recreation > Skating > Skate Park,park
+4bf58dd8d48988d18d941735,Gaming Cafe,Arts and Entertainment > Gaming Cafe,coffee
+4bf58dd8d48988d1f0941735,Internet Cafe,Arts and Entertainment > Internet Cafe,coffee
+5f2c14a5b6d05514c7042eb7,VR Cafe,Arts and Entertainment > VR Cafe,coffee
+5665c7b9498e7d8a4f2c0f06,Corporate Coffee Shop,Business and Professional Services > Office > Corporate Coffee Shop,coffee
+63be6904847c3692a84b9bb6,"Cafe, Coffee, and Tea House","Dining and Drinking > Cafe, Coffee, and Tea House",coffee
+4bf58dd8d48988d1e0931735,Coffee Shop,"Dining and Drinking > Cafe, Coffee, and Tea House > Coffee Shop",coffee
+54135bf5e4b08f3d2429dfe7,Irani Cafe,Dining and Drinking > Restaurant > Indian Restaurant > Irani Cafe,coffee
+4bf58dd8d48988d1c4941735,Restaurant,Dining and Drinking > Restaurant > Restaurant,restaurant
+4d4b7105d754a06374d81259,Restaurant,Dining and Drinking > Restaurant,restaurant
+503288ae91d4c4b30a586d67,Afghan Restaurant,Dining and Drinking > Restaurant > Afghan Restaurant,restaurant
+4bf58dd8d48988d1c8941735,African Restaurant,Dining and Drinking > Restaurant > African Restaurant,restaurant
+4bf58dd8d48988d14e941735,American Restaurant,Dining and Drinking > Restaurant > American Restaurant,restaurant
+4bf58dd8d48988d152941735,Arepa Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > Arepa Restaurant,restaurant
+4bf58dd8d48988d107941735,Argentinian Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Argentinian Restaurant,restaurant
+5f2c2b7db6d05514c7044837,Armenian Restaurant,Dining and Drinking > Restaurant > Armenian Restaurant,restaurant
+4bf58dd8d48988d142941735,Asian Restaurant,Dining and Drinking > Restaurant > Asian Restaurant,restaurant
+4bf58dd8d48988d169941735,Australian Restaurant,Dining and Drinking > Restaurant > Australian Restaurant,restaurant
+52e81612bcbc57f1066b7a01,Austrian Restaurant,Dining and Drinking > Restaurant > Austrian Restaurant,restaurant
+5e179ee74ae8e90006e9a746,Bangladeshi Restaurant,Dining and Drinking > Restaurant > Bangladeshi Restaurant,restaurant
+52e928d0bcbc57f1066b7e97,Belarusian Restaurant,Dining and Drinking > Restaurant > Eastern European Restaurant > Belarusian Restaurant,restaurant
+52e81612bcbc57f1066b7a02,Belgian Restaurant,Dining and Drinking > Restaurant > Belgian Restaurant,restaurant
+58daa1558bbb0b01f18ec1ee,Bosnian Restaurant,Dining and Drinking > Restaurant > Eastern European Restaurant > Bosnian Restaurant,restaurant
+4bf58dd8d48988d16b941735,Brazilian Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Brazilian Restaurant,restaurant
+52939ae13cf9994f4e043a3b,Baiano Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Brazilian Restaurant > Baiano Restaurant,restaurant
+52939a9e3cf9994f4e043a36,Central Brazilian Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Brazilian Restaurant > Central Brazilian Restaurant,restaurant
+52939af83cf9994f4e043a3d,Goiano Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Brazilian Restaurant > Goiano Restaurant,restaurant
+52939aed3cf9994f4e043a3c,Mineiro Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Brazilian Restaurant > Mineiro Restaurant,restaurant
+52939aae3cf9994f4e043a37,Northeastern Brazilian Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Brazilian Restaurant > Northeastern Brazilian Restaurant,restaurant
+52939ab93cf9994f4e043a38,Northern Brazilian Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Brazilian Restaurant > Northern Brazilian Restaurant,restaurant
+52939ac53cf9994f4e043a39,Southeastern Brazilian Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Brazilian Restaurant > Southeastern Brazilian Restaurant,restaurant
+52939ad03cf9994f4e043a3a,Southern Brazilian Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Brazilian Restaurant > Southern Brazilian Restaurant,restaurant
+56aa371be4b08b9a8d5734f3,Bulgarian Restaurant,Dining and Drinking > Restaurant > Eastern European Restaurant > Bulgarian Restaurant,restaurant
+56aa371be4b08b9a8d573568,Burmese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Burmese Restaurant,restaurant
+4bf58dd8d48988d17a941735,Cajun and Creole Restaurant,Dining and Drinking > Restaurant > Cajun and Creole Restaurant,restaurant
+52e81612bcbc57f1066b7a03,Cambodian Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Cambodian Restaurant,restaurant
+4bf58dd8d48988d144941735,Caribbean Restaurant,Dining and Drinking > Restaurant > Caribbean Restaurant,restaurant
+5293a7d53cf9994f4e043a45,Caucasian Restaurant,Dining and Drinking > Restaurant > Caucasian Restaurant,restaurant
+4bf58dd8d48988d145941735,Chinese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant,restaurant
+52af3a5e3cf9994f4e043bea,Anhui Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Anhui Restaurant,restaurant
+52af3a723cf9994f4e043bec,Beijing Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Beijing Restaurant,restaurant
+52af3a7c3cf9994f4e043bed,Cantonese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Cantonese Restaurant,restaurant
+52af3a673cf9994f4e043beb,Chinese Aristocrat Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Chinese Aristocrat Restaurant,restaurant
+52af3a903cf9994f4e043bee,Chinese Breakfast Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Chinese Breakfast Restaurant,restaurant
+4bf58dd8d48988d1f5931735,Dim Sum Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Dim Sum Restaurant,restaurant
+52af3a9f3cf9994f4e043bef,Dongbei Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Dongbei Restaurant,restaurant
+52af3aaa3cf9994f4e043bf0,Fujian Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Fujian Restaurant,restaurant
+52af3ab53cf9994f4e043bf1,Guizhou Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Guizhou Restaurant,restaurant
+52af3abe3cf9994f4e043bf2,Hainan Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Hainan Restaurant,restaurant
+52af3ac83cf9994f4e043bf3,Hakka Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Hakka Restaurant,restaurant
+52af3ad23cf9994f4e043bf4,Henan Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Henan Restaurant,restaurant
+52af3add3cf9994f4e043bf5,Hong Kong Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Hong Kong Restaurant,restaurant
+52af3af23cf9994f4e043bf7,Huaiyang Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Huaiyang Restaurant,restaurant
+52af3ae63cf9994f4e043bf6,Hubei Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Hubei Restaurant,restaurant
+52af3afc3cf9994f4e043bf8,Hunan Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Hunan Restaurant,restaurant
+52af3b053cf9994f4e043bf9,Imperial Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Imperial Restaurant,restaurant
+52af3b213cf9994f4e043bfa,Jiangsu Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Jiangsu Restaurant,restaurant
+52af3b293cf9994f4e043bfb,Jiangxi Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Jiangxi Restaurant,restaurant
+52af3b343cf9994f4e043bfc,Macanese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Macanese Restaurant,restaurant
+52af3b3b3cf9994f4e043bfd,Manchu Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Manchu Restaurant,restaurant
+52af3b463cf9994f4e043bfe,Peking Duck Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Peking Duck Restaurant,restaurant
+52af3b633cf9994f4e043c01,Shaanxi Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Shaanxi Restaurant,restaurant
+52af3b513cf9994f4e043bff,Shandong Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Shandong Restaurant,restaurant
+52af3b593cf9994f4e043c00,Shanghai Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Shanghai Restaurant,restaurant
+52af3b6e3cf9994f4e043c02,Shanxi Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Shanxi Restaurant,restaurant
+52af3b773cf9994f4e043c03,Szechuan Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Szechuan Restaurant,restaurant
+52af3b813cf9994f4e043c04,Taiwanese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Taiwanese Restaurant,restaurant
+52af3b893cf9994f4e043c05,Tianjin Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Tianjin Restaurant,restaurant
+52af3b913cf9994f4e043c06,Xinjiang Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Xinjiang Restaurant,restaurant
+52af3b9a3cf9994f4e043c07,Yunnan Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Yunnan Restaurant,restaurant
+52af3ba23cf9994f4e043c08,Zhejiang Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Chinese Restaurant > Zhejiang Restaurant,restaurant
+58daa1558bbb0b01f18ec1f4,Colombian Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Colombian Restaurant,restaurant
+52e81612bcbc57f1066b7a00,Comfort Food Restaurant,Dining and Drinking > Restaurant > Comfort Food Restaurant,restaurant
+4bf58dd8d48988d154941735,Cuban Restaurant,Dining and Drinking > Restaurant > Caribbean Restaurant > Cuban Restaurant,restaurant
+52f2ae52bcbc57f1066b8b81,Czech Restaurant,Dining and Drinking > Restaurant > Czech Restaurant,restaurant
+4bf58dd8d48988d108941735,Dumpling Restaurant,Dining and Drinking > Restaurant > Dumpling Restaurant,restaurant
+5744ccdfe4b0c0459246b4d0,Dutch Restaurant,Dining and Drinking > Restaurant > Dutch Restaurant,restaurant
+4bf58dd8d48988d109941735,Eastern European Restaurant,Dining and Drinking > Restaurant > Eastern European Restaurant,restaurant
+5bae9231bedf3950379f89e1,Egyptian Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Egyptian Restaurant,restaurant
+52939a8c3cf9994f4e043a35,Empanada Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > Empanada Restaurant,restaurant
+52e81612bcbc57f1066b7a05,English Restaurant,Dining and Drinking > Restaurant > English Restaurant,restaurant
+4bf58dd8d48988d10a941735,Ethiopian Restaurant,Dining and Drinking > Restaurant > African Restaurant > Ethiopian Restaurant,restaurant
+4bf58dd8d48988d10b941735,Falafel Restaurant,Dining and Drinking > Restaurant > Falafel Restaurant,restaurant
+4bf58dd8d48988d16e941735,Fast Food Restaurant,Dining and Drinking > Restaurant > Fast Food Restaurant,restaurant
+4eb1bd1c3b7b55596b4a748f,Filipino Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Filipino Restaurant,restaurant
+52e81612bcbc57f1066b7a09,Fondue Restaurant,Dining and Drinking > Restaurant > Fondue Restaurant,restaurant
+4bf58dd8d48988d10c941735,French Restaurant,Dining and Drinking > Restaurant > French Restaurant,restaurant
+57558b36e4b065ecebd306b6,Alsatian Restaurant,Dining and Drinking > Restaurant > French Restaurant > Alsatian Restaurant,restaurant
+57558b36e4b065ecebd306b8,Auvergne Restaurant,Dining and Drinking > Restaurant > French Restaurant > Auvergne Restaurant,restaurant
+57558b36e4b065ecebd306bc,Basque Restaurant,Dining and Drinking > Restaurant > French Restaurant > Basque Restaurant,restaurant
+57558b36e4b065ecebd306c5,Breton Restaurant,Dining and Drinking > Restaurant > French Restaurant > Breton Restaurant,restaurant
+57558b36e4b065ecebd306c0,Burgundian Restaurant,Dining and Drinking > Restaurant > French Restaurant > Burgundian Restaurant,restaurant
+57558b36e4b065ecebd306cb,Catalan Restaurant,Dining and Drinking > Restaurant > French Restaurant > Catalan Restaurant,restaurant
+57558b36e4b065ecebd306ce,Ch'ti Restaurant,Dining and Drinking > Restaurant > French Restaurant > Ch'ti Restaurant,restaurant
+57558b36e4b065ecebd306d1,Corsican Restaurant,Dining and Drinking > Restaurant > French Restaurant > Corsican Restaurant,restaurant
+57558b36e4b065ecebd306d4,Norman Restaurant,Dining and Drinking > Restaurant > French Restaurant > Norman Restaurant,restaurant
+57558b36e4b065ecebd306d7,Provençal Restaurant,Dining and Drinking > Restaurant > French Restaurant > Provençal Restaurant,restaurant
+57558b36e4b065ecebd306da,Savoyard Restaurant,Dining and Drinking > Restaurant > French Restaurant > Savoyard Restaurant,restaurant
+57558b36e4b065ecebd306ba,Southwestern French Restaurant,Dining and Drinking > Restaurant > French Restaurant > Southwestern French Restaurant,restaurant
+4bf58dd8d48988d10d941735,German Restaurant,Dining and Drinking > Restaurant > German Restaurant,restaurant
+56aa371ce4b08b9a8d573572,Bavarian Restaurant,Dining and Drinking > Restaurant > German Restaurant > Bavarian Restaurant,restaurant
+56aa371ce4b08b9a8d573574,Franconian Restaurant,Dining and Drinking > Restaurant > German Restaurant > Franconian Restaurant,restaurant
+56aa371ce4b08b9a8d573592,German Pop-Up Restaurant,Dining and Drinking > Restaurant > German Restaurant > German Pop-Up Restaurant,restaurant
+56aa371ce4b08b9a8d573578,Palatine Restaurant,Dining and Drinking > Restaurant > German Restaurant > Palatine Restaurant,restaurant
+56aa371ce4b08b9a8d57357b,Rhenisch Restaurant,Dining and Drinking > Restaurant > German Restaurant > Rhenisch Restaurant,restaurant
+56aa371ce4b08b9a8d573587,Schnitzel Restaurant,Dining and Drinking > Restaurant > German Restaurant > Schnitzel Restaurant,restaurant
+56aa371ce4b08b9a8d57357f,Silesian Restaurant,Dining and Drinking > Restaurant > German Restaurant > Silesian Restaurant,restaurant
+56aa371ce4b08b9a8d573576,Swabian Restaurant,Dining and Drinking > Restaurant > German Restaurant > Swabian Restaurant,restaurant
+4bf58dd8d48988d10e941735,Greek Restaurant,Dining and Drinking > Restaurant > Greek Restaurant,restaurant
+53d6c1b0e4b02351e88a83e2,Cretan Restaurant,Dining and Drinking > Restaurant > Greek Restaurant > Cretan Restaurant,restaurant
+53d6c1b0e4b02351e88a83d6,Grilled Meat Restaurant,Dining and Drinking > Restaurant > Greek Restaurant > Grilled Meat Restaurant,restaurant
+53d6c1b0e4b02351e88a83da,Meze Restaurant,Dining and Drinking > Restaurant > Greek Restaurant > Meze Restaurant,restaurant
+53d6c1b0e4b02351e88a83d4,Modern Greek Restaurant,Dining and Drinking > Restaurant > Greek Restaurant > Modern Greek Restaurant,restaurant
+53d6c1b0e4b02351e88a83e0,Patsa Restaurant,Dining and Drinking > Restaurant > Greek Restaurant > Patsa Restaurant,restaurant
+53d6c1b0e4b02351e88a83de,Tsipouro Restaurant,Dining and Drinking > Restaurant > Greek Restaurant > Tsipouro Restaurant,restaurant
+52e81612bcbc57f1066b79ff,Halal Restaurant,Dining and Drinking > Restaurant > Halal Restaurant,restaurant
+52e81612bcbc57f1066b79fe,Hawaiian Restaurant,Dining and Drinking > Restaurant > Hawaiian Restaurant,restaurant
+5bae9231bedf3950379f89d4,Poke Restaurant,Dining and Drinking > Restaurant > Hawaiian Restaurant > Poke Restaurant,restaurant
+52e81612bcbc57f1066b79fb,Himalayan Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Himalayan Restaurant,restaurant
+5f2c32587ff30c0d7ac09638,Honduran Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > Honduran Restaurant,restaurant
+52af0bd33cf9994f4e043bdd,Hotpot Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Hotpot Restaurant,restaurant
+52e81612bcbc57f1066b79fa,Hungarian Restaurant,Dining and Drinking > Restaurant > Hungarian Restaurant,restaurant
+54135bf5e4b08f3d2429dfdf,Indian Chinese Restaurant,Dining and Drinking > Restaurant > Indian Chinese Restaurant,restaurant
+4bf58dd8d48988d10f941735,Indian Restaurant,Dining and Drinking > Restaurant > Indian Restaurant,restaurant
+54135bf5e4b08f3d2429dfe5,Andhra Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Andhra Restaurant,restaurant
+54135bf5e4b08f3d2429dff3,Awadhi Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Awadhi Restaurant,restaurant
+54135bf5e4b08f3d2429dff5,Bengali Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Bengali Restaurant,restaurant
+54135bf5e4b08f3d2429dff2,Chettinad Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Chettinad Restaurant,restaurant
+54135bf5e4b08f3d2429dfe8,Goan Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Goan Restaurant,restaurant
+54135bf5e4b08f3d2429dfe9,Gujarati Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Gujarati Restaurant,restaurant
+54135bf5e4b08f3d2429dfe6,Hyderabadi Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Hyderabadi Restaurant,restaurant
+54135bf5e4b08f3d2429dfea,Jain Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Jain Restaurant,restaurant
+54135bf5e4b08f3d2429dfeb,Karnataka Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Karnataka Restaurant,restaurant
+54135bf5e4b08f3d2429dfed,Kerala Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Kerala Restaurant,restaurant
+54135bf5e4b08f3d2429dfee,Maharashtrian Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Maharashtrian Restaurant,restaurant
+54135bf5e4b08f3d2429dff4,Mughlai Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Mughlai Restaurant,restaurant
+54135bf5e4b08f3d2429dfe0,Multicuisine Indian Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Multicuisine Indian Restaurant,restaurant
+54135bf5e4b08f3d2429dfdd,North Indian Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > North Indian Restaurant,restaurant
+54135bf5e4b08f3d2429dff6,Northeast Indian Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Northeast Indian Restaurant,restaurant
+54135bf5e4b08f3d2429dfef,Parsi Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Parsi Restaurant,restaurant
+54135bf5e4b08f3d2429dff0,Punjabi Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Punjabi Restaurant,restaurant
+54135bf5e4b08f3d2429dff1,Rajasthani Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Rajasthani Restaurant,restaurant
+54135bf5e4b08f3d2429dfde,South Indian Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > South Indian Restaurant,restaurant
+54135bf5e4b08f3d2429dfec,Udupi Restaurant,Dining and Drinking > Restaurant > Indian Restaurant > Udupi Restaurant,restaurant
+4deefc054765f83613cdba6f,Indonesian Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Indonesian Restaurant,restaurant
+52960eda3cf9994f4e043ac9,Acehnese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Indonesian Restaurant > Acehnese Restaurant,restaurant
+52960eda3cf9994f4e043acb,Balinese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Indonesian Restaurant > Balinese Restaurant,restaurant
+52960eda3cf9994f4e043aca,Betawinese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Indonesian Restaurant > Betawinese Restaurant,restaurant
+52960eda3cf9994f4e043acc,Indonesian Meatball Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Indonesian Restaurant > Indonesian Meatball Restaurant,restaurant
+52960eda3cf9994f4e043ac7,Javanese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Indonesian Restaurant > Javanese Restaurant,restaurant
+52960eda3cf9994f4e043ac8,Manadonese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Indonesian Restaurant > Manadonese Restaurant,restaurant
+52960eda3cf9994f4e043ac5,Padangnese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Indonesian Restaurant > Padangnese Restaurant,restaurant
+52960eda3cf9994f4e043ac6,Sundanese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Indonesian Restaurant > Sundanese Restaurant,restaurant
+5bae9231bedf3950379f89e7,Iraqi Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Iraqi Restaurant,restaurant
+56aa371be4b08b9a8d573529,Israeli Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Israeli Restaurant,restaurant
+4bf58dd8d48988d110941735,Italian Restaurant,Dining and Drinking > Restaurant > Italian Restaurant,restaurant
+55a5a1ebe4b013909087cbb6,Abruzzo Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Abruzzo Restaurant,restaurant
+55a5a1ebe4b013909087cba7,Aosta Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Aosta Restaurant,restaurant
+55a5a1ebe4b013909087cba1,Basilicata Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Basilicata Restaurant,restaurant
+55a5a1ebe4b013909087cba4,Calabria Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Calabria Restaurant,restaurant
+55a5a1ebe4b013909087cb95,Campanian Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Campanian Restaurant,restaurant
+55a5a1ebe4b013909087cb89,Emilia Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Emilia Restaurant,restaurant
+55a5a1ebe4b013909087cb9b,Friuli Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Friuli Restaurant,restaurant
+55a5a1ebe4b013909087cb98,Ligurian Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Ligurian Restaurant,restaurant
+55a5a1ebe4b013909087cbbf,Lombard Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Lombard Restaurant,restaurant
+55a5a1ebe4b013909087cbb0,Marche Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Marche Restaurant,restaurant
+55a5a1ebe4b013909087cbb3,Molise Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Molise Restaurant,restaurant
+55a5a1ebe4b013909087cbaa,Piedmontese Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Piedmontese Restaurant,restaurant
+55a5a1ebe4b013909087cb83,Puglia Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Puglia Restaurant,restaurant
+55a5a1ebe4b013909087cb8c,Romagna Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Romagna Restaurant,restaurant
+55a5a1ebe4b013909087cb92,Roman Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Roman Restaurant,restaurant
+55a5a1ebe4b013909087cb8f,Sardinian Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Sardinian Restaurant,restaurant
+55a5a1ebe4b013909087cb86,Sicilian Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Sicilian Restaurant,restaurant
+55a5a1ebe4b013909087cbb9,South Tyrolean Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > South Tyrolean Restaurant,restaurant
+55a5a1ebe4b013909087cbbc,Trentino Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Trentino Restaurant,restaurant
+55a5a1ebe4b013909087cb9e,Tuscan Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Tuscan Restaurant,restaurant
+55a5a1ebe4b013909087cbc2,Umbrian Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Umbrian Restaurant,restaurant
+55a5a1ebe4b013909087cbad,Veneto Restaurant,Dining and Drinking > Restaurant > Italian Restaurant > Veneto Restaurant,restaurant
+4bf58dd8d48988d111941735,Japanese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant,restaurant
+55a59bace4b013909087cb0c,Donburi Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Donburi Restaurant,restaurant
+55a59bace4b013909087cb30,Japanese Curry Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Japanese Curry Restaurant,restaurant
+5f2c2436b6d05514c704433e,Japanese Family Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Japanese Family Restaurant,restaurant
+55a59bace4b013909087cb21,Kaiseki Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Kaiseki Restaurant,restaurant
+55a59bace4b013909087cb06,Kushikatsu Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Kushikatsu Restaurant,restaurant
+55a59bace4b013909087cb1b,Monjayaki Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Monjayaki Restaurant,restaurant
+55a59bace4b013909087cb1e,Nabe Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Nabe Restaurant,restaurant
+55a59bace4b013909087cb18,Okonomiyaki Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Okonomiyaki Restaurant,restaurant
+55a59bace4b013909087cb24,Ramen Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Ramen Restaurant,restaurant
+55a59bace4b013909087cb15,Shabu-Shabu Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Shabu-Shabu Restaurant,restaurant
+55a59bace4b013909087cb27,Soba Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Soba Restaurant,restaurant
+55a59bace4b013909087cb12,Sukiyaki Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Sukiyaki Restaurant,restaurant
+4bf58dd8d48988d1d2941735,Sushi Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Sushi Restaurant,restaurant
+5f2c239eb6d05514c70441ee,Teishoku Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Teishoku Restaurant,restaurant
+55a59a31e4b013909087cb00,Tempura Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Tempura Restaurant,restaurant
+55a59af1e4b013909087cb03,Tonkatsu Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Tonkatsu Restaurant,restaurant
+55a59bace4b013909087cb2a,Udon Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Udon Restaurant,restaurant
+55a59bace4b013909087cb0f,Unagi Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Unagi Restaurant,restaurant
+55a59bace4b013909087cb09,Yakitori Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Yakitori Restaurant,restaurant
+55a59bace4b013909087cb36,Yoshoku Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Japanese Restaurant > Yoshoku Restaurant,restaurant
+52e81612bcbc57f1066b79fd,Jewish Restaurant,Dining and Drinking > Restaurant > Jewish Restaurant,restaurant
+52e81612bcbc57f1066b79fc,Kosher Restaurant,Dining and Drinking > Restaurant > Jewish Restaurant > Kosher Restaurant,restaurant
+5283c7b4e4b094cb91ec88d7,Kebab Restaurant,Dining and Drinking > Restaurant > Kebab Restaurant,restaurant
+4bf58dd8d48988d113941735,Korean Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Korean Restaurant,restaurant
+56aa371be4b08b9a8d5734e4,Bossam/Jokbal Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Korean Restaurant > Bossam/Jokbal Restaurant,restaurant
+56aa371be4b08b9a8d5734f0,Bunsik Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Korean Restaurant > Bunsik Restaurant,restaurant
+56aa371be4b08b9a8d5734e7,Gukbap Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Korean Restaurant > Gukbap Restaurant,restaurant
+56aa371be4b08b9a8d5734ed,Janguh Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Korean Restaurant > Janguh Restaurant,restaurant
+5f2c3f6b5b4c177b9a6dc388,Korean BBQ Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Korean Restaurant > Korean BBQ Restaurant,restaurant
+56aa371be4b08b9a8d5734ea,Samgyetang Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Korean Restaurant > Samgyetang Restaurant,restaurant
+5744ccdfe4b0c0459246b4ca,Kurdish Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Kurdish Restaurant,restaurant
+4bf58dd8d48988d1be941735,Latin American Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant,restaurant
+58daa1558bbb0b01f18ec1cd,Lebanese Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Lebanese Restaurant,restaurant
+4bf58dd8d48988d156941735,Malay Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Malay Restaurant,restaurant
+5ae9595eb77c77002c2f9f26,Mamak Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Malay Restaurant > Mamak Restaurant,restaurant
+5f2c344a5b4c177b9a6dc011,Mauritian Restaurant,Dining and Drinking > Restaurant > African Restaurant > Mauritian Restaurant,restaurant
+4bf58dd8d48988d1c0941735,Mediterranean Restaurant,Dining and Drinking > Restaurant > Mediterranean Restaurant,restaurant
+4bf58dd8d48988d1c1941735,Mexican Restaurant,Dining and Drinking > Restaurant > Mexican Restaurant,restaurant
+4bf58dd8d48988d153941735,Burrito Restaurant,Dining and Drinking > Restaurant > Mexican Restaurant > Burrito Restaurant,restaurant
+4bf58dd8d48988d151941735,Taco Restaurant,Dining and Drinking > Restaurant > Mexican Restaurant > Taco Restaurant,restaurant
+56aa371ae4b08b9a8d5734ba,Tex-Mex Restaurant,Dining and Drinking > Restaurant > Mexican Restaurant > Tex-Mex Restaurant,restaurant
+5744ccdfe4b0c0459246b4d3,Yucatecan Restaurant,Dining and Drinking > Restaurant > Mexican Restaurant > Yucatecan Restaurant,restaurant
+4bf58dd8d48988d115941735,Middle Eastern Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant,restaurant
+52e81612bcbc57f1066b79f9,Modern European Restaurant,Dining and Drinking > Restaurant > Modern European Restaurant,restaurant
+4bf58dd8d48988d1c2941735,Molecular Gastronomy Restaurant,Dining and Drinking > Restaurant > Molecular Gastronomy Restaurant,restaurant
+4eb1d5724b900d56c88a45fe,Mongolian Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Mongolian Restaurant,restaurant
+4bf58dd8d48988d1c3941735,Moroccan Restaurant,Dining and Drinking > Restaurant > Moroccan Restaurant,restaurant
+4bf58dd8d48988d157941735,New American Restaurant,Dining and Drinking > Restaurant > American Restaurant > New American Restaurant,restaurant
+4bf58dd8d48988d1d1941735,Noodle Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Noodle Restaurant,restaurant
+52e81612bcbc57f1066b79f8,Pakistani Restaurant,Dining and Drinking > Restaurant > Pakistani Restaurant,restaurant
+52e81612bcbc57f1066b79f7,Persian Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Persian Restaurant,restaurant
+58daa1558bbb0b01f18ec1c4,Gilaki Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Persian Restaurant > Gilaki Restaurant,restaurant
+4eb1bfa43b7b52c0e1adc2e8,Peruvian Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Peruvian Restaurant,restaurant
+52e81612bcbc57f1066b7a04,Polish Restaurant,Dining and Drinking > Restaurant > Polish Restaurant,restaurant
+4def73e84765ae376e57713a,Portuguese Restaurant,Dining and Drinking > Restaurant > Portuguese Restaurant,restaurant
+56aa371be4b08b9a8d5734c7,Poutine Restaurant,Dining and Drinking > Restaurant > Poutine Restaurant,restaurant
+5f2c2abab6d05514c70446e4,Puerto Rican Restaurant,Dining and Drinking > Restaurant > Caribbean Restaurant > Puerto Rican Restaurant,restaurant
+52960bac3cf9994f4e043ac4,Romanian Restaurant,Dining and Drinking > Restaurant > Eastern European Restaurant > Romanian Restaurant,restaurant
+5293a7563cf9994f4e043a44,Russian Restaurant,Dining and Drinking > Restaurant > Russian Restaurant,restaurant
+4bf58dd8d48988d1bd941735,Salad Restaurant,Dining and Drinking > Restaurant > Salad Restaurant,restaurant
+5745c7ac498e5d0483112fdb,Salvadoran Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > Salvadoran Restaurant,restaurant
+56aa371be4b08b9a8d57350e,Satay Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Satay Restaurant,restaurant
+4bf58dd8d48988d1c6941735,Scandinavian Restaurant,Dining and Drinking > Restaurant > Scandinavian Restaurant,restaurant
+5744ccdde4b0c0459246b4a3,Scottish Restaurant,Dining and Drinking > Restaurant > Scottish Restaurant,restaurant
+4bf58dd8d48988d1ce941735,Seafood Restaurant,Dining and Drinking > Restaurant > Seafood Restaurant,restaurant
+5bae9231bedf3950379f89e4,Shawarma Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Shawarma Restaurant,restaurant
+5f2c430e5b4c177b9a6dcabd,Singaporean Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Singaporean Restaurant,restaurant
+56aa371be4b08b9a8d57355a,Slovak Restaurant,Dining and Drinking > Restaurant > Slovak Restaurant,restaurant
+4bf58dd8d48988d1cd941735,South American Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant,restaurant
+4bf58dd8d48988d14f941735,Southern Food Restaurant,Dining and Drinking > Restaurant > Southern Food Restaurant,restaurant
+4bf58dd8d48988d150941735,Spanish Restaurant,Dining and Drinking > Restaurant > Spanish Restaurant,restaurant
+4bf58dd8d48988d14d941735,Paella Restaurant,Dining and Drinking > Restaurant > Spanish Restaurant > Paella Restaurant,restaurant
+4bf58dd8d48988d1db931735,Tapas Restaurant,Dining and Drinking > Restaurant > Spanish Restaurant > Tapas Restaurant,restaurant
+5413605de4b0ae91d18581a9,Sri Lankan Restaurant,Dining and Drinking > Restaurant > Sri Lankan Restaurant,restaurant
+4bf58dd8d48988d158941735,Swiss Restaurant,Dining and Drinking > Restaurant > Swiss Restaurant,restaurant
+5bae9231bedf3950379f89da,Syrian Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Syrian Restaurant,restaurant
+52e928d0bcbc57f1066b7e98,Tatar Restaurant,Dining and Drinking > Restaurant > Eastern European Restaurant > Tatar Restaurant,restaurant
+4bf58dd8d48988d149941735,Thai Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Thai Restaurant,restaurant
+56aa371be4b08b9a8d573502,Som Tum Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Thai Restaurant > Som Tum Restaurant,restaurant
+56aa371be4b08b9a8d573538,Theme Restaurant,Dining and Drinking > Restaurant > Theme Restaurant,restaurant
+52af39fb3cf9994f4e043be9,Tibetan Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Tibetan Restaurant,restaurant
+4f04af1f2fb6e1c99f3db0bb,Turkish Restaurant,Dining and Drinking > Restaurant > Turkish Restaurant,restaurant
+5283c7b4e4b094cb91ec88d8,Doner Restaurant,Dining and Drinking > Restaurant > Turkish Restaurant > Doner Restaurant,restaurant
+5283c7b4e4b094cb91ec88d6,Kokoreç Restaurant,Dining and Drinking > Restaurant > Turkish Restaurant > Kokoreç Restaurant,restaurant
+56aa371be4b08b9a8d573535,Kumpir Restaurant,Dining and Drinking > Restaurant > Turkish Restaurant > Kumpir Restaurant,restaurant
+56aa371be4b08b9a8d5734bd,Kumru Restaurant,Dining and Drinking > Restaurant > Turkish Restaurant > Kumru Restaurant,restaurant
+56aa371be4b08b9a8d5734bf,Tantuni Restaurant,Dining and Drinking > Restaurant > Turkish Restaurant > Tantuni Restaurant,restaurant
+5283c7b4e4b094cb91ec88d4,Turkish Home Cooking Restaurant,Dining and Drinking > Restaurant > Turkish Restaurant > Turkish Home Cooking Restaurant,restaurant
+52e928d0bcbc57f1066b7e96,Ukrainian Restaurant,Dining and Drinking > Restaurant > Ukrainian Restaurant,restaurant
+52e928d0bcbc57f1066b7e9a,Varenyky Restaurant,Dining and Drinking > Restaurant > Ukrainian Restaurant > Varenyky Restaurant,restaurant
+52e928d0bcbc57f1066b7e9b,West-Ukrainian Restaurant,Dining and Drinking > Restaurant > Ukrainian Restaurant > West-Ukrainian Restaurant,restaurant
+4bf58dd8d48988d1d3941735,Vegan and Vegetarian Restaurant,Dining and Drinking > Restaurant > Vegan and Vegetarian Restaurant,restaurant
+56aa371be4b08b9a8d573558,Venezuelan Restaurant,Dining and Drinking > Restaurant > Latin American Restaurant > South American Restaurant > Venezuelan Restaurant,restaurant
+4bf58dd8d48988d14a941735,Vietnamese Restaurant,Dining and Drinking > Restaurant > Asian Restaurant > Vietnamese Restaurant,restaurant
+5bae9231bedf3950379f89ea,Yemeni Restaurant,Dining and Drinking > Restaurant > Middle Eastern Restaurant > Yemeni Restaurant,restaurant
+4c2cd86ed066bed06c3c5209,Gluten-Free Restaurant,Dining and Drinking > Restaurant > Gluten-Free Restaurant,restaurant
+4bf58dd8d48988d11f941735,Night Club,Arts and Entertainment > Night Club,bar
+4bf58dd8d48988d11e941735,Cocktail Bar,Dining and Drinking > Bar > Cocktail Bar,bar
+4bf58dd8d48988d175941735,Gym and Studio,Sports and Recreation > Gym and Studio,gym
+52f2ab2ebcbc57f1066b8b47,Boxing Gym,Sports and Recreation > Gym and Studio > Boxing Gym,gym
+503289d391d4c4b30a586d6a,Climbing Gym,Sports and Recreation > Gym and Studio > Climbing Gym,gym
+58daa1558bbb0b01f18ec203,Outdoor Gym,Sports and Recreation > Gym and Studio > Outdoor Gym,gym
+63be6904847c3692a84b9c0a,Gymnastics,Sports and Recreation > Gymnastics,gym
+52f2ab2ebcbc57f1066b8b48,Gymnastics Center,Sports and Recreation > Gymnastics > Gymnastics Center,gym
+4bf58dd8d48988d176941735,Gym,Sports and Recreation > Gym and Studio > Gym,gym
+4bf58dd8d48988d105941735,Gym Pool,Sports and Recreation > Gym and Studio > Gym Pool,gym
+4bf58dd8d48988d196941735,Hospital,Health and Medicine > Hospital,hospital
+56aa371be4b08b9a8d573526,Urgent Care Center,Health and Medicine > Urgent Care Center,hospital
+63be6904847c3692a84b9bc0,Children's Hospital,Health and Medicine > Hospital > Children's Hospital,hospital
+58daa1558bbb0b01f18ec1f7,Hospital Unit,Health and Medicine > Hospital > Hospital Unit,hospital
+56aa371be4b08b9a8d5734f9,Samba School,Arts and Entertainment > Samba School,school
+63be6904847c3692a84b9b9f,Art School,Community and Government > Education > Art School,school
+52e81612bcbc57f1066b7a43,Circus School,Community and Government > Education > Circus School,school
+4bf58dd8d48988d1a6941735,Law School,Community and Government > Education > College and University > Law School,school
+4bf58dd8d48988d1b3941735,Medical School,Community and Government > Education > College and University > Medical School,school
+63be6904847c3692a84b9ba0,Computer Training School,Community and Government > Education > Computer Training School,school
+58daa1558bbb0b01f18ec200,Culinary School,Community and Government > Education > Culinary School,school
+52e81612bcbc57f1066b7a42,Driving School,Community and Government > Education > Driving School,school
+52e81612bcbc57f1066b7a49,Flight School,Community and Government > Education > Flight School,school
+52e81612bcbc57f1066b7a48,Language School,Community and Government > Education > Language School,school
+4f04b10d2fb6e1c99f3db0be,Music School,Community and Government > Education > Music School,school
+4f4533814b9074f6e4fb0107,Nursery School,Community and Government > Education > Nursery School,school
+52e81612bcbc57f1066b7a45,Preschool,Community and Government > Education > Preschool,school
+63be6904847c3692a84b9ba1,Primary and Secondary School,Community and Government > Education > Primary and Secondary School,school
+4f4533804b9074f6e4fb0105,Elementary School,Community and Government > Education > Primary and Secondary School > Elementary School,school
+4bf58dd8d48988d13d941735,High School,Community and Government > Education > Primary and Secondary School > High School,school
+4f4533814b9074f6e4fb0106,Middle School,Community and Government > Education > Primary and Secondary School > Middle School,school
+52e81612bcbc57f1066b7a46,Private School,Community and Government > Education > Private School,school
+52e81612bcbc57f1066b7a47,Religious School,Community and Government > Education > Religious School,school
+4bf58dd8d48988d1ad941735,Trade School,Community and Government > Education > Trade School,school
+52e81612bcbc57f1066b7a44,Swim School,Sports and Recreation > Water Sports > Swimming > Swim School,school

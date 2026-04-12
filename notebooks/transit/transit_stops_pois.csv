@@ -1,0 +1,980 @@
+neighborhood,center_lat,center_lon,amenity_type,fsq_place_id,poi_name,categories,address,city,state,postcode,country,poi_lat,poi_lon,distance_m,search_radius_m
+Downtown,47.6062,-122.3321,transit_stop,626,S Washington St & 5th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.6008034,-122.327942,676,1500
+Downtown,47.6062,-122.3321,transit_stop,720,4th Ave & Stewart St (NB),Bus Stop,nan,Seattle,WA,,US,47.612566,-122.339208,886,1500
+Downtown,47.6062,-122.3321,transit_stop,970,Stewart St & 4th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.611941,-122.3392,831,1500
+Downtown,47.6062,-122.3321,transit_stop,360,2nd Ave & Cherry St (SB),Bus Stop,nan,Seattle,WA,,US,47.603049,-122.333216,360,1500
+Downtown,47.6062,-122.3321,transit_stop,340,2nd Ave & Marion St (SB),Bus Stop,nan,Seattle,WA,,US,47.604498,-122.334542,263,1500
+Downtown,47.6062,-122.3321,transit_stop,320,2nd Ave & Seneca St (SB),Bus Stop,nan,Seattle,WA,,US,47.606241,-122.336138,303,1500
+Downtown,47.6062,-122.3321,transit_stop,300,2nd Ave & Pike St (SB),Bus Stop,nan,Seattle,WA,,US,47.608677,-122.338367,545,1500
+Downtown,47.6062,-122.3321,transit_stop,280,2nd Ave & Stewart St (SB),Bus Stop,nan,Seattle,WA,,US,47.610647,-122.340175,782,1500
+Downtown,47.6062,-122.3321,transit_stop,260,2nd Ave & Lenora St (SB),Bus Stop,nan,Seattle,WA,,US,47.612144,-122.342469,1020,1500
+Downtown,47.6062,-122.3321,transit_stop,250,2nd Ave & Bell St (SB),Bus Stop,nan,Seattle,WA,,US,47.613755,-122.345193,1292,1500
+Downtown,47.6062,-122.3321,transit_stop,390,2nd Ave Ext S & S Jackson St (SB),Bus Stop,nan,Seattle,WA,,US,47.599295,-122.329785,787,1500
+Downtown,47.6062,-122.3321,transit_stop,3156,E Madison St & 12th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.612533,-122.317494,1302,1500
+Downtown,47.6062,-122.3321,transit_stop,1610,Prefontaine Pl S & Yesler Way (NB),Bus Stop,nan,Seattle,WA,,US,47.601596,-122.330003,536,1500
+Downtown,47.6062,-122.3321,transit_stop,531,3rd Ave & James St (NB),Bus Stop,nan,Seattle,WA,,US,47.602602,-122.331275,405,1500
+Downtown,47.6062,-122.3321,transit_stop,500,3rd Ave & James St (SB),Bus Stop,nan,Seattle,WA,,US,47.602849,-122.331495,375,1500
+Downtown,47.6062,-122.3321,transit_stop,538,3rd Ave & Columbia St (NB),Bus Stop,nan,Seattle,WA,,US,47.604054,-122.332601,242,1500
+Downtown,47.6062,-122.3321,transit_stop,490,3rd Ave & Cherry St (SB),Bus Stop,nan,Seattle,WA,,US,47.603613,-122.332201,288,1500
+Downtown,47.6062,-122.3321,transit_stop,480,3rd Ave & Marion St (SB),Bus Stop,nan,Seattle,WA,,US,47.60503,-122.333491,167,1500
+Downtown,47.6062,-122.3321,transit_stop,558,3rd Ave & Seneca St (NB),Bus Stop,nan,Seattle,WA,,US,47.607008,-122.335307,257,1500
+Downtown,47.6062,-122.3321,transit_stop,468,3rd Ave & Seneca St (SB),Bus Stop,nan,Seattle,WA,,US,47.606532,-122.334866,211,1500
+Downtown,47.6062,-122.3321,transit_stop,570,3rd Ave & Union St (NB),Bus Stop,nan,Seattle,WA,,US,47.608647,-122.336806,446,1500
+Downtown,47.6062,-122.3321,transit_stop,450,3rd Ave & Union St (SB),Bus Stop,nan,Seattle,WA,,US,47.608285,-122.33647,401,1500
+Downtown,47.6062,-122.3321,transit_stop,578,3rd Ave & Pike St (NB),Bus Stop,nan,Seattle,WA,,US,47.610447,-122.338446,670,1500
+Downtown,47.6062,-122.3321,transit_stop,590,3rd Ave & Pine St (NB),Bus Stop,nan,Seattle,WA,,US,47.611097,-122.339052,754,1500
+Downtown,47.6062,-122.3321,transit_stop,430,3rd Ave & Pine St (SB),Bus Stop,nan,Seattle,WA,,US,47.61082,-122.338795,718,1500
+Downtown,47.6062,-122.3321,transit_stop,600,3rd Ave & Virginia St (NB),Bus Stop,nan,Seattle,WA,,US,47.612936,-122.341821,1045,1500
+Downtown,47.6062,-122.3321,transit_stop,420,3rd Ave & Virginia St (SB),Bus Stop,nan,Seattle,WA,,US,47.612483,-122.341058,969,1500
+Downtown,47.6062,-122.3321,transit_stop,400,3rd Ave & Bell St (SB),Bus Stop,nan,Seattle,WA,,US,47.614492,-122.344456,1307,1500
+Downtown,47.6062,-122.3321,transit_stop,620,4th Ave S & S Jackson St (NB),Bus Stop,nan,Seattle,WA,,US,47.59881,-122.329007,854,1500
+Downtown,47.6062,-122.3321,transit_stop,640,4th Ave & James St (NB),Bus Stop,nan,Seattle,WA,,US,47.602975,-122.330071,390,1500
+Downtown,47.6062,-122.3321,transit_stop,648,4th Ave & Cherry St (NB),Bus Stop,nan,Seattle,WA,,US,47.604279,-122.33127,222,1500
+Downtown,47.6062,-122.3321,transit_stop,660,4th Ave & Madison St (NB),Bus Stop,nan,Seattle,WA,,US,47.605962,-122.332809,59,1500
+Downtown,47.6062,-122.3321,transit_stop,670,4th Ave & Seneca St (NB),Bus Stop,nan,Seattle,WA,,US,47.607455,-122.334176,209,1500
+Downtown,47.6062,-122.3321,transit_stop,730,4th Ave & Lenora St (NB),Bus Stop,nan,Seattle,WA,,US,47.6141,-122.341802,1140,1500
+Downtown,47.6062,-122.3321,transit_stop,860,5th Ave & James St (NB),Bus Stop,nan,Seattle,WA,,US,47.60355,-122.329072,372,1500
+Downtown,47.6062,-122.3321,transit_stop,820,5th Ave & Jefferson St (SB),Bus Stop,nan,Seattle,WA,,US,47.603125,-122.328683,427,1500
+Downtown,47.6062,-122.3321,transit_stop,790,5th Ave & Seneca St (SB),Bus Stop,nan,Seattle,WA,,US,47.608209,-122.333333,242,1500
+Downtown,47.6062,-122.3321,transit_stop,760,5th Ave & Pine St (SB),Bus Stop,nan,Seattle,WA,,US,47.61176,-122.336584,704,1500
+Downtown,47.6062,-122.3321,transit_stop,6220,7th Ave & Blanchard St (NB),Bus Stop,nan,Seattle,WA,,US,47.616827,-122.340467,1338,1500
+Downtown,47.6062,-122.3321,transit_stop,41930,9th Ave & Alder St (NB),Bus Stop,nan,Seattle,WA,,US,47.604,-122.323344,701,1500
+Downtown,47.6062,-122.3321,transit_stop,42010,9th Ave & Alder St (SB),Bus Stop,nan,Seattle,WA,,US,47.603504,-122.322891,753,1500
+Downtown,47.6062,-122.3321,transit_stop,12910,9th Ave & Jefferson St (SB),Bus Stop,nan,Seattle,WA,,US,47.604904,-122.324173,612,1500
+Downtown,47.6062,-122.3321,transit_stop,41940,9th Ave & James St (NB),Bus Stop,nan,Seattle,WA,,US,47.605984,-122.325155,521,1500
+Downtown,47.6062,-122.3321,transit_stop,42000,9th Ave & Cherry St (SB),Bus Stop,nan,Seattle,WA,,US,47.606121,-122.325288,511,1500
+Downtown,47.6062,-122.3321,transit_stop,41950,9th Ave & Columbia St (NB),Bus Stop,nan,Seattle,WA,,US,47.607165,-122.326242,452,1500
+Downtown,47.6062,-122.3321,transit_stop,41990,9th Ave & Marion St (SB),Bus Stop,nan,Seattle,WA,,US,47.607469,-122.326518,442,1500
+Downtown,47.6062,-122.3321,transit_stop,41955,9th Ave & Spring St (NB),Bus Stop,nan,Seattle,WA,,US,47.608949,-122.327873,440,1500
+Downtown,47.6062,-122.3321,transit_stop,41900,12th Ave S & S Jackson St (NB),Bus Stop,nan,Seattle,WA,,US,47.599434,-122.317218,1346,1500
+Downtown,47.6062,-122.3321,transit_stop,3700,12th Ave S & S Jackson St (SB),Bus Stop,nan,Seattle,WA,,US,47.598774,-122.31723,1387,1500
+Downtown,47.6062,-122.3321,transit_stop,3710,12th Ave S & S Weller St (SB),Bus Stop,nan,Seattle,WA,,US,47.5973,-122.317246,1490,1500
+Downtown,47.6062,-122.3321,transit_stop,1120,Pine St & 4th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.611042,-122.337987,696,1500
+Downtown,47.6062,-122.3321,transit_stop,1180,Pike St & 4th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.610182,-122.336742,563,1500
+Downtown,47.6062,-122.3321,transit_stop,1230,Union St & 4th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.609023,-122.336257,442,1500
+Downtown,47.6062,-122.3321,transit_stop,1250,Seneca St & 4th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.607367,-122.334575,226,1500
+Downtown,47.6062,-122.3321,transit_stop,1560,James St & 3rd Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.602988,-122.330892,368,1500
+Downtown,47.6062,-122.3321,transit_stop,1340,Yesler Way & Prefontaine Pl S (EB),Bus Stop,nan,Seattle,WA,,US,47.601711,-122.329876,526,1500
+Downtown,47.6062,-122.3321,transit_stop,30635,4th Ave S & S Royal Brougham Way (NB),Bus Stop,nan,Seattle,WA,,US,47.593337,-122.329061,1448,1500
+Downtown,47.6062,-122.3321,transit_stop,13460,Bellevue Ave & E Olive St (NB),Bus Stop,nan,Seattle,WA,,US,47.616501,-122.326804,1212,1500
+Downtown,47.6062,-122.3321,transit_stop,13441,Bellevue Ave & E Olive Way (SB),Bus Stop,nan,Seattle,WA,,US,47.616728,-122.326805,1236,1500
+Downtown,47.6062,-122.3321,transit_stop,41902,Boren Ave & E Yesler Way (NB),Bus Stop,nan,Seattle,WA,,US,47.601917,-122.318071,1155,1500
+Downtown,47.6062,-122.3321,transit_stop,41989,Boren Ave & E Yesler Way (SB),Bus Stop,nan,Seattle,WA,,US,47.601898,-122.318055,1157,1500
+Downtown,47.6062,-122.3321,transit_stop,11025,Boren Ave & Jefferson St (NB),Bus Stop,nan,Seattle,WA,,US,47.606027,-122.322127,748,1500
+Downtown,47.6062,-122.3321,transit_stop,11087,Boren Ave & Columbia St (SB),Bus Stop,nan,Seattle,WA,,US,47.607628,-122.323594,657,1500
+Downtown,47.6062,-122.3321,transit_stop,11033,Boren Ave & Marion St (NB),Bus Stop,nan,Seattle,WA,,US,47.608387,-122.324283,634,1500
+Downtown,47.6062,-122.3321,transit_stop,11085,Boren Ave & Madison St (SB),Bus Stop,nan,Seattle,WA,,US,47.60899,-122.324836,627,1500
+Downtown,47.6062,-122.3321,transit_stop,11035,Boren Ave & Madison St (NB),Bus Stop,nan,Seattle,WA,,US,47.609592,-122.325389,629,1500
+Downtown,47.6062,-122.3321,transit_stop,41904,Broadway & Terrace St (NB),Bus Stop,nan,Seattle,WA,,US,47.605441,-122.320761,854,1500
+Downtown,47.6062,-122.3321,transit_stop,41986,Broadway & Marion (SB),Bus Stop,nan,Seattle,WA,,US,47.609908,-122.320772,944,1500
+Downtown,47.6062,-122.3321,transit_stop,41908,Broadway & Marion (NB),Bus Stop,nan,Seattle,WA,,US,47.610154,-122.320773,956,1500
+Downtown,47.6062,-122.3321,transit_stop,41982,Broadway & E Union St (SB),Bus Stop,nan,Seattle,WA,,US,47.612708,-122.320792,1115,1500
+Downtown,47.6062,-122.3321,transit_stop,41970,Broadway & Pike-Pine (NB),Bus Stop,nan,Seattle,WA,,US,47.615163,-122.320813,1307,1500
+Downtown,47.6062,-122.3321,transit_stop,41980,Broadway & Pike-Pine (SB),Bus Stop,nan,Seattle,WA,,US,47.614139,-122.320794,1224,1500
+Downtown,47.6062,-122.3321,transit_stop,11070,Broadway & E Pine St (SB),Bus Stop,nan,Seattle,WA,,US,47.616191,-122.320828,1396,1500
+Downtown,47.6062,-122.3321,transit_stop,992,Howell St & 9th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.614676,-122.333352,947,1500
+Downtown,47.6062,-122.3321,transit_stop,1530,S Jackson St & 5th Ave S (WB),Bus Stop,nan,Seattle,WA,,US,47.599193,-122.328396,827,1500
+Downtown,47.6062,-122.3321,transit_stop,1510,S Jackson St & Maynard Ave S (WB),Bus Stop,nan,Seattle,WA,,US,47.599188,-122.325475,924,1500
+Downtown,47.6062,-122.3321,transit_stop,1480,S Jackson St & Maynard Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.599185,-122.324585,962,1500
+Downtown,47.6062,-122.3321,transit_stop,3600,S Jackson St & 12th Ave S (WB),Bus Stop,nan,Seattle,WA,,US,47.599193,-122.317766,1327,1500
+Downtown,47.6062,-122.3321,transit_stop,8540,S Jackson St & 12th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.599199,-122.316782,1387,1500
+Downtown,47.6062,-122.3321,transit_stop,8530,S Jackson St & Boren Ave S (WB),Bus Stop,nan,Seattle,WA,,US,47.599204,-122.315169,1489,1500
+Downtown,47.6062,-122.3321,transit_stop,1570,James St & 5th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.60383,-122.328845,359,1500
+Downtown,47.6062,-122.3321,transit_stop,1540,James St & 5th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.603742,-122.329053,356,1500
+Downtown,47.6062,-122.3321,transit_stop,12900,James St & 8th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.605216,-122.325559,502,1500
+Downtown,47.6062,-122.3321,transit_stop,12890,James St & 8th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.605126,-122.325768,490,1500
+Downtown,47.6062,-122.3321,transit_stop,12880,Jefferson St & 9th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.604868,-122.324044,622,1500
+Downtown,47.6062,-122.3321,transit_stop,12860,Jefferson St & Broadway (WB),Bus Stop,nan,Seattle,WA,,US,47.60609,-122.321134,822,1500
+Downtown,47.6062,-122.3321,transit_stop,12840,E Jefferson St & 12th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.606192,-122.317121,1123,1500
+Downtown,47.6062,-122.3321,transit_stop,12950,E Jefferson St & 12th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.606195,-122.31639,1178,1500
+Downtown,47.6062,-122.3321,transit_stop,12960,E Jefferson St & 14th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.606192,-122.313569,1389,1500
+Downtown,47.6062,-122.3321,transit_stop,12820,E Jefferson St & 15th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.606189,-122.313138,1422,1500
+Downtown,47.6062,-122.3321,transit_stop,1920,Lenora St & 4th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.613919,-122.341227,1098,1500
+Downtown,47.6062,-122.3321,transit_stop,1420,Madison St & 2nd Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.605263,-122.334886,233,1500
+Downtown,47.6062,-122.3321,transit_stop,1400,Madison St & 5th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.606575,-122.33174,50,1500
+Downtown,47.6062,-122.3321,transit_stop,1300,Madison St & 8th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.608085,-122.32814,363,1500
+Downtown,47.6062,-122.3321,transit_stop,13285,Madison St & 9th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.608269,-122.327699,402,1500
+Downtown,47.6062,-122.3321,transit_stop,13284,Madison St & Boren Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.609146,-122.325594,588,1500
+Downtown,47.6062,-122.3321,transit_stop,13291,Madison St & Boren Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.609475,-122.324809,657,1500
+Downtown,47.6062,-122.3321,transit_stop,13292,Madison St & Summit Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.610401,-122.322603,852,1500
+Downtown,47.6062,-122.3321,transit_stop,13283,Madison St & Summit Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.610365,-122.322688,844,1500
+Downtown,47.6062,-122.3321,transit_stop,13293,E Madison St & Broadway (EB),Bus Stop,nan,Seattle,WA,,US,47.611322,-122.3204,1046,1500
+Downtown,47.6062,-122.3321,transit_stop,1890,Marion St & 1st Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.604194,-122.335083,316,1500
+Downtown,47.6062,-122.3321,transit_stop,1580,Marion St & 2nd Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.604586,-122.334147,236,1500
+Downtown,47.6062,-122.3321,transit_stop,1590,Marion St & 4th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.605515,-122.331924,77,1500
+Downtown,47.6062,-122.3321,transit_stop,1040,Olive Way & 6th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.613081,-122.336401,830,1500
+Downtown,47.6062,-122.3321,transit_stop,1050,Olive Way & 8th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.613988,-122.334231,881,1500
+Downtown,47.6062,-122.3321,transit_stop,1190,Pike St & 6th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.611091,-122.334589,575,1500
+Downtown,47.6062,-122.3321,transit_stop,11130,Pike St & Convention Pl (EB),Bus Stop,nan,Seattle,WA,,US,47.612415,-122.331422,693,1500
+Downtown,47.6062,-122.3321,transit_stop,11132,Pike St & Boren Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.613634,-122.328516,869,1500
+Downtown,47.6062,-122.3321,transit_stop,1110,Pine St & 5th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.611702,-122.33641,692,1500
+Downtown,47.6062,-122.3321,transit_stop,11100,E Pine St & Bellevue Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.615224,-122.327288,1066,1500
+Downtown,47.6062,-122.3321,transit_stop,11140,E Pine St & Summit Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615218,-122.32465,1148,1500
+Downtown,47.6062,-122.3321,transit_stop,11090,E Pine St & Belmont Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.615218,-122.325146,1130,1500
+Downtown,47.6062,-122.3321,transit_stop,11150,E Pine St & Harvard Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615226,-122.321625,1274,1500
+Downtown,47.6062,-122.3321,transit_stop,11080,E Pine St & Broadway (WB),Bus Stop,nan,Seattle,WA,,US,47.615226,-122.321503,1280,1500
+Downtown,47.6062,-122.3321,transit_stop,3150,Seneca St & 8th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.60931,-122.329905,383,1500
+Downtown,47.6062,-122.3321,transit_stop,3037,Seneca St & 8th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.609217,-122.330129,367,1500
+Downtown,47.6062,-122.3321,transit_stop,3151,Seneca St & 9th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.609946,-122.32838,501,1500
+Downtown,47.6062,-122.3321,transit_stop,3036,Seneca St & Terry Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.610165,-122.327857,544,1500
+Downtown,47.6062,-122.3321,transit_stop,3152,Seneca St & Boren Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.610861,-122.32619,682,1500
+Downtown,47.6062,-122.3321,transit_stop,3035,Seneca St & Boren Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.610861,-122.326194,682,1500
+Downtown,47.6062,-122.3321,transit_stop,3034,Seneca St & Summit Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.611565,-122.324535,823,1500
+Downtown,47.6062,-122.3321,transit_stop,3153,Seneca St & Summit Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.611812,-122.323946,874,1500
+Downtown,47.6062,-122.3321,transit_stop,3154,Seneca St & Boylston Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.612272,-122.322847,968,1500
+Downtown,47.6062,-122.3321,transit_stop,3033,Seneca St & Harvard Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.612566,-122.322245,1023,1500
+Downtown,47.6062,-122.3321,transit_stop,1270,Spring St & 4th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.606929,-122.333264,119,1500
+Downtown,47.6062,-122.3321,transit_stop,950,Stewart St & 7th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.614413,-122.336002,959,1500
+Downtown,47.6062,-122.3321,transit_stop,940,Stewart St & 9th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.615654,-122.334396,1065,1500
+Downtown,47.6062,-122.3321,transit_stop,1710,Terrace St & 5th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.602103,-122.328322,536,1500
+Downtown,47.6062,-122.3321,transit_stop,3155,E Union St & Broadway (EB),Bus Stop,nan,Seattle,WA,,US,47.612947,-122.320391,1155,1500
+Downtown,47.6062,-122.3321,transit_stop,3032,E Union St & Broadway (WB),Bus Stop,nan,Seattle,WA,,US,47.612958,-122.320614,1143,1500
+Downtown,47.6062,-122.3321,transit_stop,1350,Yesler Way & 6th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.601703,-122.325064,727,1500
+Downtown,47.6062,-122.3321,transit_stop,27420,Yesler & Broadway (WB),Bus Stop,nan,Seattle,WA,,US,47.601687,-122.320305,1017,1500
+Downtown,47.6062,-122.3321,transit_stop,27500,Yesler & Broadway (EB),Bus Stop,nan,Seattle,WA,,US,47.601687,-122.319842,1047,1500
+Downtown,47.6062,-122.3321,transit_stop,27510,E Yesler Way & 12th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.601687,-122.316258,1289,1500
+Downtown,47.6062,-122.3321,transit_stop,27520,E Yesler Way & 14th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.601687,-122.313677,1470,1500
+Downtown,47.6062,-122.3321,transit_stop,1490,S Jackson St & 8th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.599188,-122.322053,1084,1500
+Downtown,47.6062,-122.3321,transit_stop,1500,S Jackson St & 8th Ave S (WB),Bus Stop,nan,Seattle,WA,,US,47.59919,-122.322337,1069,1500
+Downtown,47.6062,-122.3321,transit_stop,27480,Yesler Way & 8th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.601695,-122.323593,811,1500
+Downtown,47.6062,-122.3321,transit_stop,27430,Yesler Way & 8th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.601698,-122.323796,799,1500
+Downtown,47.6062,-122.3321,transit_stop,1370,Yesler Way & 3rd Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.601714,-122.329815,527,1500
+Downtown,47.6062,-122.3321,transit_stop,2255,Denny Way & Westlake Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.618529,-122.338234,1446,1500
+Downtown,47.6062,-122.3321,transit_stop,2262,Denny Way & Stewart St (EB),Bus Stop,nan,Seattle,WA,,US,47.618493,-122.330933,1370,1500
+Downtown,47.6062,-122.3321,transit_stop,2275,E Denny Way & Bellevue Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.618487,-122.326555,1428,1500
+Downtown,47.6062,-122.3321,transit_stop,2285,Denny Way & Fairview Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.618526,-122.334226,1380,1500
+Downtown,47.6062,-122.3321,transit_stop,41965,Broadway & E Union St (NB),Bus Stop,nan,Seattle,WA,,US,47.612892,-122.320794,1128,1500
+Downtown,47.6062,-122.3321,transit_stop,1471,S Jackson St & 5th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.59919,-122.328051,837,1500
+Downtown,47.6062,-122.3321,transit_stop,515,3rd Ave S & S Main St (SB),Bus Stop,nan,Seattle,WA,,US,47.60024,-122.330285,677,1500
+Downtown,47.6062,-122.3321,transit_stop,548,3rd Ave & Madison St (NB),Bus Stop,nan,Seattle,WA,,US,47.605504,-122.333928,157,1500
+Downtown,47.6062,-122.3321,transit_stop,625,S Washington St & 4th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.600867,-122.329058,635,1500
+Downtown,47.6062,-122.3321,transit_stop,27395,E Yesler Way & 14th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.60169,-122.313974,1449,1500
+Downtown,47.6062,-122.3321,transit_stop,1415,Madison St & 4th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.605918,-122.333321,97,1500
+Downtown,47.6062,-122.3321,transit_stop,1215,Union St & 5th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.609768,-122.334471,435,1500
+Downtown,47.6062,-122.3321,transit_stop,1280,Spring St & 6th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.607869,-122.331012,203,1500
+Downtown,47.6062,-122.3321,transit_stop,1260,Seneca St & 6th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.608677,-122.331441,280,1500
+Downtown,47.6062,-122.3321,transit_stop,800,5th Ave & Spring St (SB),Bus Stop,nan,Seattle,WA,,US,47.606995,-122.332218,89,1500
+Downtown,47.6062,-122.3321,transit_stop,361,2nd Ave & James St (SB),Bus Stop,nan,Seattle,WA,,US,47.602512,-122.332727,413,1500
+Downtown,47.6062,-122.3321,transit_stop,700,4th Ave & Pike St (NB),Bus Stop,nan,Seattle,WA,,US,47.610913,-122.337339,655,1500
+Downtown,47.6062,-122.3321,transit_stop,1619,Westlake & 7th Station (SB),Bus Stop,nan,Seattle,WA,,US,47.614868,-122.337768,1053,1500
+Downtown,47.6062,-122.3321,transit_stop,431,3rd Ave & Pike St (SB),Bus Stop,nan,Seattle,WA,,US,47.609823,-122.337877,591,1500
+Downtown,47.6062,-122.3321,transit_stop,619,4th Ave S & S Jackson St [Island] (NB),Bus Stop,nan,Seattle,WA,,US,47.599566,-122.329074,772,1500
+Downtown,47.6062,-122.3321,transit_stop,840,5th Ave S & S Jackson St (NB),Bus Stop,nan,Seattle,WA,,US,47.599878,-122.327676,777,1500
+Downtown,47.6062,-122.3321,transit_stop,1550,James St & 4th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.603013,-122.330826,367,1500
+Downtown,47.6062,-122.3321,transit_stop,26690,Westlake & 9th-Denny (NB),Bus Stop,nan,Seattle,WA,,US,47.618252,-122.338449,1422,1500
+Downtown,47.6062,-122.3321,transit_stop,1085,Pine St & 9th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.613314,-122.332556,792,1500
+Downtown,47.6062,-122.3321,transit_stop,26689,Westlake & 7th Station (NB),Bus Stop,nan,Seattle,WA,,US,47.615607,-122.337917,1133,1500
+Downtown,47.6062,-122.3321,transit_stop,628,4th Ave S & S Washington St (NB),Bus Stop,nan,Seattle,WA,,US,47.601306,-122.329007,592,1500
+Downtown,47.6062,-122.3321,transit_stop,26665,Westlake & 9th-Denny(SB),Bus Stop,nan,Seattle,WA,,US,47.617802,-122.338369,1373,1500
+Downtown,47.6062,-122.3321,transit_stop,1630,Westlake Hub (SB),Bus Stop,nan,Seattle,WA,,US,47.613281,-122.337455,884,1500
+Downtown,47.6062,-122.3321,transit_stop,26680,Westlake Hub (NB),Bus Stop,nan,Seattle,WA,,US,47.613284,-122.337455,884,1500
+Downtown,47.6062,-122.3321,transit_stop,605,3rd Ave & Bell St (NB),Bus Stop,nan,Seattle,WA,,US,47.615059,-122.345416,1402,1500
+Downtown,47.6062,-122.3321,transit_stop,2291,Denny Way & Westlake Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.618531,-122.339027,1466,1500
+Downtown,47.6062,-122.3321,transit_stop,1889,Vashon service at Pier 50 (SB),Bus Stop,nan,Seattle,WA,,US,47.603506,-122.339209,611,1500
+Downtown,47.6062,-122.3321,transit_stop,1360,Yesler Way & 5th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.601711,-122.327405,611,1500
+Downtown,47.6062,-122.3321,transit_stop,1907,KC Water Taxi & KT Fast Ferry Service at Pier 50 (WB),Bus Stop,nan,Seattle,WA,,US,47.601646,-122.337854,665,1500
+Downtown,47.6062,-122.3321,transit_stop,12930,E Jefferson St & Broadway (EB),Bus Stop,nan,Seattle,WA,,US,47.606203,-122.320235,890,1500
+Downtown,47.6062,-122.3321,transit_stop,10280,Fairview Ave & Denny Way (NB),Bus Stop,nan,Seattle,WA,,US,47.618419,-122.334317,1369,1500
+Downtown,47.6062,-122.3321,transit_stop,10240,Boren Ave & Virginia St (SB),Bus Stop,nan,Seattle,WA,,US,47.617547,-122.333758,1268,1500
+Downtown,47.6062,-122.3321,transit_stop,880,Virginia St & 6th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.614355,-122.338368,1021,1500
+Downtown,47.6062,-122.3321,transit_stop,900,Virginia St & 9th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.616602,-122.335433,1183,1500
+Downtown,47.6062,-122.3321,transit_stop,13277,E Madison St & 13th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.613059,-122.316231,1413,1500
+Downtown,47.6062,-122.3321,transit_stop,3589,12th Ave S & S Weller St (NB),Bus Stop,nan,Seattle,WA,,US,47.597374,-122.317245,1484,1500
+Downtown,47.6062,-122.3321,transit_stop,13282,E Madison St & Broadway Ct (WB),Bus Stop,nan,Seattle,WA,,US,47.611568,-122.319811,1098,1500
+Downtown,47.6062,-122.3321,transit_stop,41987,Broadway & Terrace St (SB),Bus Stop,nan,Seattle,WA,,US,47.605381,-122.320766,855,1500
+Downtown,47.6062,-122.3321,transit_stop,11075,Boren Ave & Seneca St (SB),Bus Stop,nan,Seattle,WA,,US,47.610404,-122.326131,647,1500
+Downtown,47.6062,-122.3321,transit_stop,375,2nd Ave Ext S & Yesler Way (SB),Bus Stop,nan,Seattle,WA,,US,47.601287,-122.331604,548,1500
+Downtown,47.6062,-122.3321,transit_stop,2260,Denny Way & Fairview Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.618526,-122.334579,1383,1500
+Downtown,47.6062,-122.3321,transit_stop,1551,Occidental Mall (WB),Bus Stop,nan,Seattle,WA,,US,47.599199,-122.333301,784,1500
+Downtown,47.6062,-122.3321,transit_stop,1651,5th & Jackson (WB),Bus Stop,nan,Seattle,WA,,US,47.59919,-122.327271,859,1500
+Downtown,47.6062,-122.3321,transit_stop,1652,5th & Jackson (EB),Bus Stop,nan,Seattle,WA,,US,47.59919,-122.327295,859,1500
+Downtown,47.6062,-122.3321,transit_stop,1661,7th & Jackson(WB),Bus Stop,nan,Seattle,WA,,US,47.59919,-122.323361,1018,1500
+Downtown,47.6062,-122.3321,transit_stop,1662,7th & Jackson (EB),Bus Stop,nan,Seattle,WA,,US,47.59919,-122.323402,1016,1500
+Downtown,47.6062,-122.3321,transit_stop,1671,12th & Jackson (WB),Bus Stop,nan,Seattle,WA,,US,47.599201,-122.315555,1464,1500
+Downtown,47.6062,-122.3321,transit_stop,1672,12th & Jackson (EB),Bus Stop,nan,Seattle,WA,,US,47.599201,-122.315534,1466,1500
+Downtown,47.6062,-122.3321,transit_stop,1681,14th & Washington (SB),Bus Stop,nan,Seattle,WA,,US,47.600572,-122.314143,1485,1500
+Downtown,47.6062,-122.3321,transit_stop,1682,14th & Washington (NB),Bus Stop,nan,Seattle,WA,,US,47.600585,-122.314143,1484,1500
+Downtown,47.6062,-122.3321,transit_stop,41988,Broadway & Terrace (SB),Bus Stop,nan,Seattle,WA,,US,47.604635,-122.320759,868,1500
+Downtown,47.6062,-122.3321,transit_stop,433,3rd Ave & Pike St (SB),Bus Stop,nan,Seattle,WA,,US,47.609102,-122.337219,501,1500
+Downtown,47.6062,-122.3321,transit_stop,575,3rd Ave & Pike St (NB),Bus Stop,nan,Seattle,WA,,US,47.609606,-122.337672,564,1500
+Downtown,47.6062,-122.3321,transit_stop,1010,Howell St & Minor Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.616753,-122.330679,1178,1500
+Downtown,47.6062,-122.3321,transit_stop,1000,Pine St & 9th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.613464,-122.332201,808,1500
+Downtown,47.6062,-122.3321,transit_stop,41981,9th Ave & Spring St (SB),Bus Stop,nan,Seattle,WA,,US,47.60922,-122.328121,449,1500
+Downtown,47.6062,-122.3321,transit_stop,481,3rd Ave & Columbia St (SB),Bus Stop,nan,Seattle,WA,,US,47.604298,-122.332822,218,1500
+Downtown,47.6062,-122.3321,transit_stop,905,Stewart St & Yale Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.61897,-122.330106,1428,1500
+Downtown,47.6062,-122.3321,transit_stop,98105,Virginia St & 4th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.613021,-122.340096,967,1500
+Downtown,47.6062,-122.3321,transit_stop,810,5th Ave & Marion St (SB),Bus Stop,nan,Seattle,WA,,US,47.605863,-122.331184,78,1500
+Downtown,47.6062,-122.3321,transit_stop,18440,Blanchard St & 6th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615892,-122.340971,1266,1500
+Downtown,47.6062,-122.3321,transit_stop,1051,Olive Way & Boren Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615728,-122.330107,1070,1500
+Downtown,47.6062,-122.3321,transit_stop,997,6th Ave & Union St (NB),Bus Stop,nan,Seattle,WA,,US,47.610053,-122.333484,441,1500
+Downtown,47.6062,-122.3321,transit_stop,1195,Pike St & 7th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.611861,-122.33275,631,1500
+Downtown,47.6062,-122.3321,transit_stop,996,5th Ave & Marion St (NB),Bus Stop,nan,Seattle,WA,,US,47.60571,-122.331044,96,1500
+Downtown,47.6062,-122.3321,transit_stop,844,5th Ave S & S Weller St (SB),Bus Stop,nan,Seattle,WA,,US,47.597513,-122.327678,1021,1500
+Downtown,47.6062,-122.3321,transit_stop,1404,S Washington St & 3rd Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.60087,-122.329777,618,1500
+Downtown,47.6062,-122.3321,transit_stop,1558,Columbia St & Alaskan Way (WB),Bus Stop,nan,Seattle,WA,,US,47.60241,-122.337077,563,1500
+Downtown,47.6062,-122.3321,transit_stop,1565,Columbia St & Western Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.602797,-122.336129,484,1500
+Downtown,47.6062,-122.3321,transit_stop,539,3rd Ave & Marion St (NB),Bus Stop,nan,Seattle,WA,,US,47.604767,-122.333255,181,1500
+Downtown,47.6062,-122.3321,transit_stop,6190,7th Ave & Blanchard St (SB),Bus Stop,nan,Seattle,WA,,US,47.61641,-122.339761,1272,1500
+Downtown,47.6062,-122.3321,transit_stop,3160,E Union St & 13th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.612905,-122.315644,1441,1500
+Downtown,47.6062,-122.3321,transit_stop,12841,12th Ave & E Alder St (SB),Bus Stop,nan,Seattle,WA,,US,47.604575,-122.316797,1161,1500
+Downtown,47.6062,-122.3321,transit_stop,12842,12th Ave & E Terrace St (NB),Bus Stop,nan,Seattle,WA,,US,47.605041,-122.316795,1155,1500
+Downtown,47.6062,-122.3321,transit_stop,691,4th Ave & Union St (NB),Bus Stop,nan,Seattle,WA,,US,47.6091614,-122.335609,421,1500
+Downtown,47.6062,-122.3321,transit_stop,1561,Alaskan Way S & S Jackson St (NB),Bus Stop,nan,Seattle,WA,,US,47.5996933,-122.335815,775,1500
+Downtown,47.6062,-122.3321,transit_stop,1562,Alaskan Way S & S Jackson St (SB),Bus Stop,nan,Seattle,WA,,US,47.5987091,-122.336014,883,1500
+Downtown,47.6062,-122.3321,transit_stop,8541,S Jackson St & 12th Ave S (EB),Bus Stop,nan,Seattle,WA,,US,47.5991287,-122.317642,1339,1500
+Downtown,47.6062,-122.3321,transit_stop,510,S Washington St & 3rd Ave S (WB),Bus Stop,nan,Seattle,WA,,US,47.6009483,-122.330841,592,1500
+Downtown,47.6062,-122.3321,transit_stop,1070,Olive Way & Terry Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6148834,-122.331894,966,1500
+Downtown,47.6062,-122.3321,transit_stop,2264,E Denny Way & Melrose Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6184196,-122.327423,1403,1500
+Downtown,47.6062,-122.3321,transit_stop,1559,Alaskan Way & Columbia St (NB),Bus Stop,nan,Seattle,WA,,US,47.602356,-122.337013,564,1500
+Downtown,47.6062,-122.3321,transit_stop,1073,Olive Way & Boren Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6156654,-122.330063,1064,1500
+Downtown,47.6062,-122.3321,transit_stop,13264,Madison St & Boylston Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6108665,-122.321686,937,1500
+Downtown,47.6062,-122.3321,transit_stop,13266,Madison St & Boren Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6094704,-122.32502,643,1500
+Downtown,47.6062,-122.3321,transit_stop,100,1st Ave & Spring St (NB),Bus Stop,nan,Seattle,WA,,US,47.6051369,-122.336533,353,1500
+Downtown,47.6062,-122.3321,transit_stop,101,Spring St & 3rd Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6061363,-122.334969,215,1500
+Downtown,47.6062,-122.3321,transit_stop,102,Spring St & 4th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6069107,-122.333092,109,1500
+Downtown,47.6062,-122.3321,transit_stop,103,Spring St & 8th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6085281,-122.329239,336,1500
+Downtown,47.6062,-122.3321,transit_stop,104,Madison St & Terry Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6089478,-122.325897,556,1500
+Downtown,47.6062,-122.3321,transit_stop,105,Madison St & Boylston Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6104965,-122.322182,884,1500
+Downtown,47.6062,-122.3321,transit_stop,106,E Madison St & 12th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6129951,-122.316193,1412,1500
+Downtown,47.6062,-122.3321,transit_stop,124,E Madison St & 12th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6129951,-122.316589,1387,1500
+Downtown,47.6062,-122.3321,transit_stop,125,Madison St & Boylston Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6104584,-122.322655,852,1500
+Downtown,47.6062,-122.3321,transit_stop,126,Madison St & Terry Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6090164,-122.326103,548,1500
+Downtown,47.6062,-122.3321,transit_stop,127,Madison St & 8th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6078682,-122.328857,306,1500
+Downtown,47.6062,-122.3321,transit_stop,128,Madison St & 5th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6067352,-122.331566,72,1500
+Downtown,47.6062,-122.3321,transit_stop,129,Madison St & 3rd Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6055412,-122.334419,189,1500
+Downtown,47.6062,-122.3321,transit_stop,13430,Bellevue Ave E & E Denny Way (SB),Bus Stop,nan,Seattle,WA,,US,47.6186447,-122.32682,1439,1500
+Downtown,47.6062,-122.3321,transit_stop,13262,E Union St & 12th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6129875,-122.317177,1349,1500
+Downtown,47.6062,-122.3321,transit_stop,11133,Pike St & Minor Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6137848,-122.327957,899,1500
+Downtown,47.6062,-122.3321,transit_stop,093318c0-df32-4c55-8651-d810e5140ab4,E: Pioneer Square / Smith Tower / Ferries,Bus Stop,nan,Seattle,WA,,US,47.6016843395447,-122.335143899781,552,1500
+Downtown,47.6062,-122.3321,transit_stop,a9e1e049-d2c5-4133-9a57-97cda8e8d0af,I: Pikes Market / Four Seasons Hotel,Bus Stop,nan,Seattle,WA,,US,47.61004,-122.34055,764,1500
+Downtown,47.6062,-122.3321,transit_stop,ab6b705a-7233-4328-b35c-70267ee2b1b8,C: Pier 62 / Bell Harbor Marina,Bus Stop,nan,Seattle,WA,,US,47.609251,-122.345184,1038,1500
+Downtown,47.6062,-122.3321,transit_stop,b06b40da-dd10-4b4d-be57-4682104556f7,D: Pier 56 / Great Wheel / Aquarium / Pike Place Market / Ferries,Bus Stop,nan,Seattle,WA,,US,47.60571,-122.33989,587,1500
+Downtown,47.6062,-122.3321,transit_stop,b6229b9a-e81a-4cc6-8251-88a8a1bb5428,E: Pioneer Square / Smith Tower / Ferries (NB),Bus Stop,nan,Seattle,WA,,US,47.601798,-122.335074,538,1500
+Downtown,47.6062,-122.3321,transit_stop,3d69c363-f985-43cc-96e6-7267f36ba551,G: Crown Plaza Hotel / Kimpton Hotel,Bus Stop,nan,Seattle,WA,,US,47.60883,-122.33225,293,1500
+Downtown,47.6062,-122.3321,transit_stop,4518a1a8-7443-4abb-9c74-ac27eb2ce466,D: Copperworks / Great Wheel / Aquarium / Pike Place Market / Ferries,Bus Stop,nan,Seattle,WA,,US,47.6059,-122.339797,578,1500
+Downtown,47.6062,-122.3321,transit_stop,702dc199-6431-4873-b587-121bee8de3e2,H: Sheraton Hotel / Grand Hyatt Hotel,Bus Stop,nan,Seattle,WA,,US,47.61061,-122.33386,508,1500
+Downtown,47.6062,-122.3321,transit_stop,904eb03f-ad1c-4c30-b405-b1f733063dac,F: Stadiums / King Street Station / International District,Bus Stop,nan,Seattle,WA,,US,47.5982798766535,-122.330636737191,887,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,3156,E Madison St & 12th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.612533,-122.317494,1463,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11191,10th Ave E & E Mercer St (SB),Bus Stop,nan,Seattle,WA,,US,47.623951,-122.319906,228,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11230,10th Ave E & E Prospect St (NB),Bus Stop,nan,Seattle,WA,,US,47.628859,-122.320225,423,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11010,10th Ave E & E Prospect St (SB),Bus Stop,nan,Seattle,WA,,US,47.628731,-122.320226,409,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11250,10th Ave E & E Galer St (NB),Bus Stop,nan,Seattle,WA,,US,47.632211,-122.320222,783,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10990,10th Ave E & E Galer St (SB),Bus Stop,nan,Seattle,WA,,US,47.632118,-122.320223,772,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11270,10th Ave E & E Howe St (NB),Bus Stop,nan,Seattle,WA,,US,47.636154,-122.320101,1217,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10970,10th Ave E & E Newton St (SB),Bus Stop,nan,Seattle,WA,,US,47.637025,-122.320094,1313,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11430,15th Ave E & E Republican St (SB),Bus Stop,nan,Seattle,WA,,US,47.622888,-122.312647,765,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11420,15th Ave E & E Mercer St (SB),Bus Stop,nan,Seattle,WA,,US,47.623968,-122.312624,733,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11410,15th Ave E & E Roy St (SB),Bus Stop,nan,Seattle,WA,,US,47.625023,-122.31261,719,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11590,15th Ave E & E Roy St (NB),Bus Stop,nan,Seattle,WA,,US,47.625423,-122.312605,719,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11400,15th Ave E & E Aloha St (SB),Bus Stop,nan,Seattle,WA,,US,47.626675,-122.312585,737,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11600,15th Ave E & E Aloha St (NB),Bus Stop,nan,Seattle,WA,,US,47.627092,-122.312583,748,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11390,15th Ave E & E Prospect St (SB),Bus Stop,nan,Seattle,WA,,US,47.628473,-122.312573,803,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11610,15th Ave E & E Prospect St (NB),Bus Stop,nan,Seattle,WA,,US,47.628898,-122.312568,825,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11370,15th Ave E & E Galer St (SB),Bus Stop,nan,Seattle,WA,,US,47.632493,-122.312508,1080,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13270,19th Ave & E Denny Way (SB),Bus Stop,nan,Seattle,WA,,US,47.618257,-122.307402,1358,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13310,19th Ave E & E Denny Way (NB),Bus Stop,nan,Seattle,WA,,US,47.618693,-122.307393,1331,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13260,19th Ave E & E John St (SB),Bus Stop,nan,Seattle,WA,,US,47.619452,-122.307382,1287,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13320,19th Ave E & E John St (NB),Bus Stop,nan,Seattle,WA,,US,47.619866,-122.307373,1265,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13330,19th Ave E & E Thomas St (NB),Bus Stop,nan,Seattle,WA,,US,47.620677,-122.307358,1225,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13250,19th Ave E & E Harrison St (SB),Bus Stop,nan,Seattle,WA,,US,47.621896,-122.307342,1176,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13350,19th Ave E & E Republican St (NB),Bus Stop,nan,Seattle,WA,,US,47.623401,-122.307314,1135,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13240,19th Ave E & E Mercer St (SB),Bus Stop,nan,Seattle,WA,,US,47.624193,-122.307299,1123,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13360,19th Ave E & E Roy St (NB),Bus Stop,nan,Seattle,WA,,US,47.62547,-122.307327,1115,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13230,19th Ave E & E Aloha St (SB),Bus Stop,nan,Seattle,WA,,US,47.626642,-122.307316,1125,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13370,19th Ave E & E Aloha St (NB),Bus Stop,nan,Seattle,WA,,US,47.62704,-122.30731,1133,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13220,19th Ave E & E Prospect St (SB),Bus Stop,nan,Seattle,WA,,US,47.628487,-122.307287,1172,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13380,19th Ave E & E Prospect St (NB),Bus Stop,nan,Seattle,WA,,US,47.628857,-122.307282,1186,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13210,19th Ave E & E Highland Dr (SB),Bus Stop,nan,Seattle,WA,,US,47.630432,-122.307261,1257,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13381,19th Ave E & E Highland Dr (NB),Bus Stop,nan,Seattle,WA,,US,47.630805,-122.307256,1276,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13200,19th Ave E & E Galer St (SB),Bus Stop,nan,Seattle,WA,,US,47.63189,-122.307246,1339,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29278,23rd Ave E & E Republican St (NB),Bus Stop,nan,Seattle,WA,,US,47.623373,-122.302464,1495,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29255,23rd Ave E & E Roy St (SB),Bus Stop,nan,Seattle,WA,,US,47.624976,-122.302434,1482,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29279,23rd Ave E & E Roy St (NB),Bus Stop,nan,Seattle,WA,,US,47.625333,-122.30243,1482,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29254,23rd Ave E & E Aloha St (SB),Bus Stop,nan,Seattle,WA,,US,47.626574,-122.302401,1491,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29280,23rd Ave E & E Aloha St (NB),Bus Stop,nan,Seattle,WA,,US,47.627007,-122.302399,1496,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26600,Westlake Ave N & Highland Dr (SB),Bus Stop,nan,Seattle,WA,,US,47.629791,-122.341003,1495,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11012,E Aloha St & Broadway  E (EB),Bus Stop,nan,Seattle,WA,,US,47.626832,-122.320967,194,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13460,Bellevue Ave & E Olive St (NB),Bus Stop,nan,Seattle,WA,,US,47.616501,-122.326804,1037,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13441,Bellevue Ave & E Olive Way (SB),Bus Stop,nan,Seattle,WA,,US,47.616728,-122.326805,1014,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11180,Broadway  E & E John St (NB),Bus Stop,nan,Seattle,WA,,US,47.620148,-122.320891,581,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11050,Broadway  E & E Thomas St (SB),Bus Stop,nan,Seattle,WA,,US,47.620811,-122.320903,509,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11190,Broadway  E & E Harrison St (NB),Bus Stop,nan,Seattle,WA,,US,47.62219,-122.320925,359,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11040,Broadway  E & E Republican St (SB),Bus Stop,nan,Seattle,WA,,US,47.622888,-122.320937,284,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11200,Broadway  E & E Mercer St (NB),Bus Stop,nan,Seattle,WA,,US,47.624606,-122.320955,121,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11011,Broadway  E & E Roy St (NB),Bus Stop,nan,Seattle,WA,,US,47.625513,-122.321337,69,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,41982,Broadway & E Union St (SB),Bus Stop,nan,Seattle,WA,,US,47.612708,-122.320792,1404,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,41970,Broadway & Pike-Pine (NB),Bus Stop,nan,Seattle,WA,,US,47.615163,-122.320813,1132,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,41980,Broadway & Pike-Pine (SB),Bus Stop,nan,Seattle,WA,,US,47.614139,-122.320794,1246,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11070,Broadway & E Pine St (SB),Bus Stop,nan,Seattle,WA,,US,47.616191,-122.320828,1018,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11060,Broadway & E Denny Way (SB),Bus Stop,nan,Seattle,WA,,US,47.618537,-122.320863,759,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,9240,Eastlake Ave E & E Garfield St (SB),Bus Stop,nan,Seattle,WA,,US,47.63337,-122.325745,936,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,9460,Eastlake Ave E & E Garfield St (NB),Bus Stop,nan,Seattle,WA,,US,47.634123,-122.325504,1012,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,9220,Eastlake Ave E & E Newton St (SB),Bus Stop,nan,Seattle,WA,,US,47.636557,-122.325838,1281,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,9480,Eastlake Ave E & E Howe St (NB),Bus Stop,nan,Seattle,WA,,US,47.636135,-122.325689,1233,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29261,E John St & 15th Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.619962,-122.313218,897,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11630,Grandview Pl E & E Galer St (NB),Bus Stop,nan,Seattle,WA,,US,47.63252,-122.311934,1112,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11640,Grandview Pl E & E Garfield St (NB),Bus Stop,nan,Seattle,WA,,US,47.634071,-122.311914,1243,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,992,Howell St & 9th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.614676,-122.333352,1447,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29258,E John St & 22nd Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.620211,-122.30401,1476,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13294,E Madison St & 14th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.613834,-122.314371,1404,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,12355,E Madison St & 15th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.614295,-122.313264,1395,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,12372,E Madison St & 17th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615514,-122.310337,1405,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,12354,E Madison St & 17th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.615457,-122.310476,1404,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,12353,E Madison St & 19th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.616558,-122.30784,1450,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29268,E Olive Way & Summit Ave E (EB),Bus Stop,nan,Seattle,WA,,US,47.619167,-122.324965,713,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29266,E Olive Way & Summit Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.619104,-122.325047,721,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11132,Pike St & Boren Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.613634,-122.328516,1381,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11100,E Pine St & Bellevue Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.615224,-122.327288,1184,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11140,E Pine St & Summit Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615218,-122.32465,1136,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11090,E Pine St & Belmont Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.615218,-122.325146,1143,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11150,E Pine St & Harvard Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615226,-122.321625,1121,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11080,E Pine St & Broadway (WB),Bus Stop,nan,Seattle,WA,,US,47.615226,-122.321503,1121,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11520,E Pine St & 12th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615262,-122.316503,1195,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11030,E Roy St & Broadway  E (WB),Bus Stop,nan,Seattle,WA,,US,47.625138,-122.320761,109,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,3154,Seneca St & Boylston Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.612272,-122.322847,1449,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,3033,Seneca St & Harvard Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.612566,-122.322245,1416,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,940,Stewart St & 9th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.615654,-122.334396,1409,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29274,E Thomas St & 16th Ave E (EB),Bus Stop,nan,Seattle,WA,,US,47.620493,-122.311032,993,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29260,E Thomas St & 16th Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.620496,-122.311174,984,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29275,E Thomas St & 19th Ave E (EB),Bus Stop,nan,Seattle,WA,,US,47.620485,-122.307527,1223,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29259,E Thomas St & 19th Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.620482,-122.307202,1245,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,3155,E Union St & Broadway (EB),Bus Stop,nan,Seattle,WA,,US,47.612947,-122.320391,1380,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,3032,E Union St & Broadway (WB),Bus Stop,nan,Seattle,WA,,US,47.612958,-122.320614,1378,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,3030,E Union St & 14th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.612905,-122.314428,1496,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,12371,E Madison St & 15th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.614604,-122.31252,1393,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13190,Interlaken Turnback Loop & 19th Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.632446,-122.307328,1369,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,2255,Denny Way & Westlake Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.618529,-122.338234,1418,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,2262,Denny Way & Stewart St (EB),Bus Stop,nan,Seattle,WA,,US,47.618493,-122.330933,1001,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,2275,E Denny Way & Bellevue Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.618487,-122.326555,825,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,2285,Denny Way & Fairview Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.618526,-122.334226,1175,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,41965,Broadway & E Union St (NB),Bus Stop,nan,Seattle,WA,,US,47.612892,-122.320794,1384,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11570,15th Ave E & E Harrison St (NB),Bus Stop,nan,Seattle,WA,,US,47.622565,-122.312651,778,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29273,E John St & 15th Ave E (EB),Bus Stop,nan,Seattle,WA,,US,47.619962,-122.313055,907,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26715,Westlake Ave N & Harrison St (NB),Bus Stop,nan,Seattle,WA,,US,47.621847,-122.338473,1279,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11480,E Pine St & 15th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.615281,-122.313267,1300,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26690,Westlake & 9th-Denny (NB),Bus Stop,nan,Seattle,WA,,US,47.618252,-122.338449,1448,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26730,Westlake Ave N & Mercer St (NB),Bus Stop,nan,Seattle,WA,,US,47.625481,-122.338496,1221,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26645,Westlake & Thomas (SB),Bus Stop,nan,Seattle,WA,,US,47.621376,-122.338474,1295,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26665,Westlake & 9th-Denny(SB),Bus Stop,nan,Seattle,WA,,US,47.617802,-122.338369,1471,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26641,Westlake & Mercer (SB),Bus Stop,nan,Seattle,WA,,US,47.624152,-122.338452,1225,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26702,Lake Union Park (WB),Bus Stop,nan,Seattle,WA,,US,47.625897,-122.336547,1077,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26705,Fairview & Campus Drive (NB),Bus Stop,nan,Seattle,WA,,US,47.627629,-122.3323,800,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26693,Terry & Thomas (NB),Bus Stop,nan,Seattle,WA,,US,47.621504,-122.337172,1199,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26698,Terry & Mercer (NB),Bus Stop,nan,Seattle,WA,,US,47.623414,-122.337156,1140,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26700,Fairview & Campus Drive Stn (SB),Bus Stop,nan,Seattle,WA,,US,47.627623,-122.332309,800,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,26701,Lake Union Park (EB),Bus Stop,nan,Seattle,WA,,US,47.625897,-122.336376,1064,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,2291,Denny Way & Westlake Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.618531,-122.339027,1469,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11535,E Pine St & 15th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615279,-122.311865,1357,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11620,15th Ave E & E Highland Dr (NB),Bus Stop,nan,Seattle,WA,,US,47.630832,-122.312542,950,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29301,E John St & 12th Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.619929,-122.317552,691,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29277,E John St & 12th Ave E (EB),Bus Stop,nan,Seattle,WA,,US,47.619937,-122.316434,736,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10190,Fairview Ave N & Aloha St (SB),Bus Stop,nan,Seattle,WA,,US,47.627026,-122.333056,836,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10210,Fairview Ave N & Mercer St (SB),Bus Stop,nan,Seattle,WA,,US,47.623782,-122.334362,927,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10280,Fairview Ave & Denny Way (NB),Bus Stop,nan,Seattle,WA,,US,47.618419,-122.334317,1187,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10305,Fairview Ave N & Harrison St (NB),Bus Stop,nan,Seattle,WA,,US,47.622269,-122.334349,971,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10325,Fairview Ave N & Valley St (NB),Bus Stop,nan,Seattle,WA,,US,47.626653,-122.333537,863,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10240,Boren Ave & Virginia St (SB),Bus Stop,nan,Seattle,WA,,US,47.617547,-122.333758,1222,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,900,Virginia St & 9th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.616602,-122.335433,1385,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13277,E Madison St & 13th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.613059,-122.316231,1433,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,12373,E Madison St & 18th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.616229,-122.30862,1433,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13340,19th Ave E & E Harrison St (NB),Bus Stop,nan,Seattle,WA,,US,47.621855,-122.307338,1178,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11490,E Pine St & 13th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.615268,-122.315918,1211,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10225,Fairview Ave N & Thomas St (SB),Bus Stop,nan,Seattle,WA,,US,47.620584,-122.334334,1050,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,2260,Denny Way & Fairview Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.618526,-122.334579,1195,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11175,Broadway And Denny (NB),Bus Stop,nan,Seattle,WA,,US,47.61815,-122.320856,801,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10328,Valley St & Fairview Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.625963,-122.334139,898,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29270,E John St & Broadway  E (EB),Bus Stop,nan,Seattle,WA,,US,47.619907,-122.320483,613,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,1010,Howell St & Minor Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.616753,-122.330679,1143,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,905,Stewart St & Yale Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.61897,-122.330106,920,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,1051,Olive Way & Boren Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615728,-122.330107,1218,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,29262,E John St & 10th Ave E (WB),Bus Stop,nan,Seattle,WA,,US,47.619912,-122.319999,621,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,3160,E Union St & 13th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.612905,-122.315644,1463,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10180,Fairview Ave N & Yale Ave N (SB),Bus Stop,nan,Seattle,WA,,US,47.6283493,-122.33152,776,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10340,Fairview Ave N & Yale Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.6288757,-122.330597,744,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10350,Fairview Ave E & Yale Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.6299744,-122.329185,738,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,10170,Fairview Ave E & E Nelson Pl (SB),Bus Stop,nan,Seattle,WA,,US,47.6300545,-122.329338,752,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,1070,Olive Way & Terry Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6148834,-122.331894,1367,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,2264,E Denny Way & Melrose Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6184196,-122.327423,859,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,1073,Olive Way & Boren Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6156654,-122.330063,1223,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,106,E Madison St & 12th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6129951,-122.316193,1440,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,107,E Madison St & 17th Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.615696,-122.309723,1419,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,123,E Madison St & 17th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6155205,-122.310516,1396,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,124,E Madison St & 12th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6129951,-122.316589,1431,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13480,Summit Ave E & E Olive Way (NB),Bus Stop,nan,Seattle,WA,,US,47.6193848,-122.325195,695,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13500,Summit Ave E & E Harrison St (NB),Bus Stop,nan,Seattle,WA,,US,47.6222191,-122.325211,410,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13510,Summit Ave E & E Mercer St (NB),Bus Stop,nan,Seattle,WA,,US,47.6245689,-122.325226,241,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13390,Bellevue Ave E & Bellevue Pl E (SB),Bus Stop,nan,Seattle,WA,,US,47.6262894,-122.326691,354,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13410,Bellevue Ave E & E Republican St (SB),Bus Stop,nan,Seattle,WA,,US,47.623188,-122.326698,411,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13420,Bellevue Ave E & E Thomas St (SB),Bus Stop,nan,Seattle,WA,,US,47.6206512,-122.326691,617,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13430,Bellevue Ave E & E Denny Way (SB),Bus Stop,nan,Seattle,WA,,US,47.6186447,-122.32682,817,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11565,15th Ave E & E Thomas St (NB),Bus Stop,nan,Seattle,WA,,US,47.6207733,-122.312607,878,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11566,15th Ave E & E Thomas St (SB),Bus Stop,nan,Seattle,WA,,US,47.6206436,-122.312805,874,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11569,15th Ave & E Pine St (NB),Bus Stop,nan,Seattle,WA,,US,47.6156998,-122.312668,1284,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,13262,E Union St & 12th Ave (WB),Bus Stop,nan,Seattle,WA,,US,47.6129875,-122.317177,1420,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11133,Pike St & Minor Ave (EB),Bus Stop,nan,Seattle,WA,,US,47.6137848,-122.327957,1351,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11568,15th Ave & E Denny Way (SB),Bus Stop,nan,Seattle,WA,,US,47.6183014,-122.312851,1047,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,11567,15th Ave E & E Denny Way (NB),Bus Stop,nan,Seattle,WA,,US,47.6187935,-122.312645,1018,1500
+Capitol Hill,47.6253,-122.3222,transit_stop,2270,16th Ave E & E Denny Way (SB),Bus Stop,nan,Seattle,WA,,US,47.6186676,-122.311539,1087,1500
+Ballard,47.6677,-122.3829,transit_stop,18152,Leary Ave NW & NW Dock Pl (NB),Bus Stop,nan,Seattle,WA,,US,47.6653214,-122.380417,323,1500
+Ballard,47.6677,-122.3829,transit_stop,14200,15th Ave NW & NW Leary Way (NB),Bus Stop,nan,Seattle,WA,,US,47.663428,-122.376083,697,1500
+Ballard,47.6677,-122.3829,transit_stop,13760,15th Ave NW & NW Leary Way (SB),Bus Stop,nan,Seattle,WA,,US,47.663135,-122.376391,704,1500
+Ballard,47.6677,-122.3829,transit_stop,28250,8th Ave NW & NW 46th St (SB),Bus Stop,nan,Seattle,WA,,US,47.661932,-122.366201,1405,1500
+Ballard,47.6677,-122.3829,transit_stop,28450,8th Ave NW & NW 50th St (NB),Bus Stop,nan,Seattle,WA,,US,47.665198,-122.366198,1281,1500
+Ballard,47.6677,-122.3829,transit_stop,28230,8th Ave NW & NW 51st St (SB),Bus Stop,nan,Seattle,WA,,US,47.665456,-122.366199,1275,1500
+Ballard,47.6677,-122.3829,transit_stop,28210,8th Ave NW & NW Market St (SB),Bus Stop,nan,Seattle,WA,,US,47.668415,-122.366192,1254,1500
+Ballard,47.6677,-122.3829,transit_stop,28470,8th Ave NW & NW Market St (NB),Bus Stop,nan,Seattle,WA,,US,47.668928,-122.366194,1258,1500
+Ballard,47.6677,-122.3829,transit_stop,28490,8th Ave NW & NW 60th St (NB),Bus Stop,nan,Seattle,WA,,US,47.672539,-122.366174,1363,1500
+Ballard,47.6677,-122.3829,transit_stop,28180,8th Ave NW & NW 61st St (SB),Bus Stop,nan,Seattle,WA,,US,47.672827,-122.366163,1377,1500
+Ballard,47.6677,-122.3829,transit_stop,14230,15th Ave NW & NW Market St (NB),Bus Stop,nan,Seattle,WA,,US,47.66847,-122.37623,507,1500
+Ballard,47.6677,-122.3829,transit_stop,13660,15th Ave NW & NW 70th St (SB),Bus Stop,nan,Seattle,WA,,US,47.678839,-122.376782,1321,1500
+Ballard,47.6677,-122.3829,transit_stop,14300,15th Ave NW & NW 70th St (NB),Bus Stop,nan,Seattle,WA,,US,47.679872,-122.376786,1429,1500
+Ballard,47.6677,-122.3829,transit_stop,19510,24th Ave NW & NW 57th St (NB),Bus Stop,nan,Seattle,WA,,US,47.670292,-122.387602,455,1500
+Ballard,47.6677,-122.3829,transit_stop,19360,24th Ave NW & NW 57th St (SB),Bus Stop,nan,Seattle,WA,,US,47.669963,-122.387602,433,1500
+Ballard,47.6677,-122.3829,transit_stop,19340,24th Ave NW & NW 61st St (SB),Bus Stop,nan,Seattle,WA,,US,47.672895,-122.3876,676,1500
+Ballard,47.6677,-122.3829,transit_stop,19530,24th Ave NW & NW 61st St (NB),Bus Stop,nan,Seattle,WA,,US,47.673361,-122.387599,721,1500
+Ballard,47.6677,-122.3829,transit_stop,19320,24th Ave NW & NW 65th St (SB),Bus Stop,nan,Seattle,WA,,US,47.675548,-122.387602,941,1500
+Ballard,47.6677,-122.3829,transit_stop,19550,24th Ave NW & NW 65th St (NB),Bus Stop,nan,Seattle,WA,,US,47.676137,-122.38755,1001,1500
+Ballard,47.6677,-122.3829,transit_stop,19300,24th Ave NW & NW 70th St (SB),Bus Stop,nan,Seattle,WA,,US,47.679198,-122.387555,1325,1500
+Ballard,47.6677,-122.3829,transit_stop,19570,24th Ave NW & NW 70th St (NB),Bus Stop,nan,Seattle,WA,,US,47.679727,-122.387557,1382,1500
+Ballard,47.6677,-122.3829,transit_stop,24380,30th Ave W & W Mansell St (SB),Bus Stop,nan,Seattle,WA,,US,47.658369,-122.396583,1458,1500
+Ballard,47.6677,-122.3829,transit_stop,24660,31st Ave W & W Mansell St (NB),Bus Stop,nan,Seattle,WA,,US,47.658608,-122.396816,1452,1500
+Ballard,47.6677,-122.3829,transit_stop,24670,31st Ave W & W Jameson St (NB),Bus Stop,nan,Seattle,WA,,US,47.659961,-122.397573,1396,1500
+Ballard,47.6677,-122.3829,transit_stop,18820,32nd Ave NW & NW 60th St (NB),Bus Stop,nan,Seattle,WA,,US,47.672402,-122.398366,1271,1500
+Ballard,47.6677,-122.3829,transit_stop,18050,32nd Ave NW & NW 61st St (SB),Bus Stop,nan,Seattle,WA,,US,47.672775,-122.398378,1289,1500
+Ballard,47.6677,-122.3829,transit_stop,18790,32nd Ave NW & NW Market St (NB),Bus Stop,nan,Seattle,WA,,US,47.668549,-122.398333,1159,1500
+Ballard,47.6677,-122.3829,transit_stop,18085,32nd Ave NW & NW Market St (SB),Bus Stop,nan,Seattle,WA,,US,47.667933,-122.398328,1156,1500
+Ballard,47.6677,-122.3829,transit_stop,18800,32nd Ave NW & NW 56th St (NB),Bus Stop,nan,Seattle,WA,,US,47.669777,-122.398335,1179,1500
+Ballard,47.6677,-122.3829,transit_stop,18070,32nd Ave NW & NW 56th St (SB),Bus Stop,nan,Seattle,WA,,US,47.669599,-122.398337,1175,1500
+Ballard,47.6677,-122.3829,transit_stop,18810,32nd Ave NW & NW 58th St (NB),Bus Stop,nan,Seattle,WA,,US,47.671166,-122.398347,1219,1500
+Ballard,47.6677,-122.3829,transit_stop,18060,32nd Ave NW & NW 59th St (SB),Bus Stop,nan,Seattle,WA,,US,47.671355,-122.398345,1226,1500
+Ballard,47.6677,-122.3829,transit_stop,18830,32nd Ave NW & NW 62nd St (NB),Bus Stop,nan,Seattle,WA,,US,47.673879,-122.398385,1348,1500
+Ballard,47.6677,-122.3829,transit_stop,18041,32nd Ave NW & NW 64th St (SB),Bus Stop,nan,Seattle,WA,,US,47.674474,-122.398395,1383,1500
+Ballard,47.6677,-122.3829,transit_stop,18840,32nd Ave NW & NW 64th St (NB),Bus Stop,nan,Seattle,WA,,US,47.675381,-122.398392,1440,1500
+Ballard,47.6677,-122.3829,transit_stop,18770,NW 54th St & NW Market St (WB),Bus Stop,nan,Seattle,WA,,US,47.668325,-122.395247,927,1500
+Ballard,47.6677,-122.3829,transit_stop,18090,NW 54th St & 30th Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.667705,-122.396552,1022,1500
+Ballard,47.6677,-122.3829,transit_stop,13775,W Emerson Pl & 21st Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.655744,-122.383774,1331,1500
+Ballard,47.6677,-122.3829,transit_stop,14195,W Emerson Pl & 21st Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.655347,-122.38279,1374,1500
+Ballard,47.6677,-122.3829,transit_stop,31160,W Government Way & 31st Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.661151,-122.397922,1340,1500
+Ballard,47.6677,-122.3829,transit_stop,40075,Gilman Ave W & 23rd Ave W (NB),Bus Stop,nan,Seattle,WA,,US,47.655399,-122.385902,1386,1500
+Ballard,47.6677,-122.3829,transit_stop,40077,Gilman Ave W & 23rd Ave W (SB),Bus Stop,nan,Seattle,WA,,US,47.655322,-122.385805,1393,1500
+Ballard,47.6677,-122.3829,transit_stop,31470,Gilman Ave W & W Emerson Pl (NB),Bus Stop,nan,Seattle,WA,,US,47.656057,-122.386732,1326,1500
+Ballard,47.6677,-122.3829,transit_stop,31220,Gilman Ave W & 24th Ave W (SB),Bus Stop,nan,Seattle,WA,,US,47.656287,-122.387018,1306,1500
+Ballard,47.6677,-122.3829,transit_stop,31210,Gilman Ave W & 25th Ave W (SB),Bus Stop,nan,Seattle,WA,,US,47.657177,-122.388126,1234,1500
+Ballard,47.6677,-122.3829,transit_stop,31500,Gilman Ave W & 27th Ave W (NB),Bus Stop,nan,Seattle,WA,,US,47.65969,-122.391303,1091,1500
+Ballard,47.6677,-122.3829,transit_stop,31190,Gilman Ave W & W Jameson St (SB),Bus Stop,nan,Seattle,WA,,US,47.659496,-122.391049,1098,1500
+Ballard,47.6677,-122.3829,transit_stop,31510,Gilman Ave W & 28th Pl W (NB),Bus Stop,nan,Seattle,WA,,US,47.660792,-122.393109,1084,1500
+Ballard,47.6677,-122.3829,transit_stop,31180,Gilman Ave W & 28th Pl W (EB),Bus Stop,nan,Seattle,WA,,US,47.661022,-122.393578,1091,1500
+Ballard,47.6677,-122.3829,transit_stop,31530,W Government Way & 31st Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.661027,-122.398082,1358,1500
+Ballard,47.6677,-122.3829,transit_stop,24370,W Government Way & 32nd Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.660066,-122.398618,1451,1500
+Ballard,47.6677,-122.3829,transit_stop,18150,Leary Ave NW & NW Ione Pl (SB),Bus Stop,nan,Seattle,WA,,US,47.665401,-122.380653,306,1500
+Ballard,47.6677,-122.3829,transit_stop,29650,NW Market St & 5th Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.668675,-122.363243,1476,1500
+Ballard,47.6677,-122.3829,transit_stop,29220,NW Market St & 6th Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.668678,-122.363055,1490,1500
+Ballard,47.6677,-122.3829,transit_stop,29660,NW Market St & 8th Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.668662,-122.366498,1233,1500
+Ballard,47.6677,-122.3829,transit_stop,29219,NW Market St & 8th Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.668665,-122.365542,1304,1500
+Ballard,47.6677,-122.3829,transit_stop,29217,NW Market St & 11th Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.668659,-122.370462,937,1500
+Ballard,47.6677,-122.3829,transit_stop,29680,NW Market St & 11th Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.668656,-122.3713,875,1500
+Ballard,47.6677,-122.3829,transit_stop,29215,NW Market St & 15th Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.668662,-122.375861,538,1500
+Ballard,47.6677,-122.3829,transit_stop,29700,NW Market St & 15th Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.668665,-122.377143,444,1500
+Ballard,47.6677,-122.3829,transit_stop,29213,NW Market St & 20th Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.66867,-122.381302,161,1500
+Ballard,47.6677,-122.3829,transit_stop,29720,NW Market St & 20th Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.66867,-122.382425,114,1500
+Ballard,47.6677,-122.3829,transit_stop,18740,NW Market St & Ballard Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.668675,-122.386136,265,1500
+Ballard,47.6677,-122.3829,transit_stop,18120,NW Market St & Ballard Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.668675,-122.385481,222,1500
+Ballard,47.6677,-122.3829,transit_stop,18760,NW Market St & 28th Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.668654,-122.392651,738,1500
+Ballard,47.6677,-122.3829,transit_stop,18100,NW Market St & 28th Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.668651,-122.393103,771,1500
+Ballard,47.6677,-122.3829,transit_stop,18785,NW Market St & 30th Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.668634,-122.396061,991,1500
+Ballard,47.6677,-122.3829,transit_stop,13670,15th Ave NW & NW 65th St (SB),Bus Stop,nan,Seattle,WA,,US,47.676107,-122.376603,1047,1500
+Ballard,47.6677,-122.3829,transit_stop,31480,Gilman Ave W & 25th Ave W (NB),Bus Stop,nan,Seattle,WA,,US,47.657569,-122.388622,1205,1500
+Ballard,47.6677,-122.3829,transit_stop,14280,15th Ave NW & NW 65th St (NB),Bus Stop,nan,Seattle,WA,,US,47.676729,-122.376778,1104,1500
+Ballard,47.6677,-122.3829,transit_stop,13721,15th Ave NW & NW Market St (SB),Bus Stop,nan,Seattle,WA,,US,47.668665,-122.376215,512,1500
+Ballard,47.6677,-122.3829,transit_stop,18720,Leary Ave NW & NW Vernon Pl (NB),Bus Stop,nan,Seattle,WA,,US,47.66716,-122.382724,61,1500
+Ballard,47.6677,-122.3829,transit_stop,18066,NW Market St & 32nd Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.668623,-122.397925,1130,1500
+Ballard,47.6677,-122.3829,transit_stop,28425,8th Ave NW & NW 45th St (NB),Bus Stop,nan,Seattle,WA,,US,47.661696,-122.366196,1418,1500
+Ballard,47.6677,-122.3829,transit_stop,18706,Leary Ave NW & NW Ione Pl (NB),Bus Stop,nan,Seattle,WA,,US,47.665478,-122.380742,295,1500
+Ballard,47.6677,-122.3829,transit_stop,13700,15th Ave NW & NW 60th St (SB),Bus Stop,nan,Seattle,WA,,US,47.672427,-122.376227,725,1500
+Ballard,47.6677,-122.3829,transit_stop,18165,NW Leary Way & 15th Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.663658,-122.375596,708,1500
+Ballard,47.6677,-122.3829,transit_stop,18696,NW Leary Way & 15th Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.663664,-122.377105,624,1500
+Ballard,47.6677,-122.3829,transit_stop,28255,NW Leary Way & 11th Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.663655,-122.371043,995,1500
+Ballard,47.6677,-122.3829,transit_stop,28415,Leary Way NW & 8th Ave NW (NB),Bus Stop,nan,Seattle,WA,,US,47.660964,-122.366693,1426,1500
+Ballard,47.6677,-122.3829,transit_stop,28416,NW Leary Way & 11th Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.663653,-122.371267,981,1500
+Ballard,47.6677,-122.3829,transit_stop,14250,15th Ave NW & NW 60th St (NB),Bus Stop,nan,Seattle,WA,,US,47.672287,-122.376225,714,1500
+Ballard,47.6677,-122.3829,transit_stop,18145,Leary Ave NW & NW Vernon Pl (SB),Bus Stop,nan,Seattle,WA,,US,47.667355,-122.382957,39,1500
+Ballard,47.6677,-122.3829,transit_stop,28265,Leary Way NW & 8th Ave NW (SB),Bus Stop,nan,Seattle,WA,,US,47.660781,-122.366516,1448,1500
+Ballard,47.6677,-122.3829,transit_stop,40073,Gilman Ave W & W Emerson Pl (NB),Bus Stop,nan,Seattle,WA,,US,47.6557045,-122.386139,1356,1500
+Ballard,47.6677,-122.3829,transit_stop,31481,Gilman Ave W & W Elmore St (NB),Bus Stop,nan,Seattle,WA,,US,47.6580887,-122.38913,1166,1500
+Ballard,47.6677,-122.3829,transit_stop,18151,Leary Ave NW & NW Dock Pl (SB),Bus Stop,nan,Seattle,WA,,US,47.664566,-122.379784,419,1500
+Fremont,47.6516,-122.3501,transit_stop,26835,Westlake Ave N & Halladay St (NB),Bus Stop,nan,Seattle,WA,,US,47.6425591,-122.343475,1121,1500
+Fremont,47.6516,-122.3501,transit_stop,26535,Westlake Ave N & Halladay St (SB),Bus Stop,nan,Seattle,WA,,US,47.64217,-122.343422,1162,1500
+Fremont,47.6516,-122.3501,transit_stop,6340,Aurora Ave N & N 38th St (NB),Bus Stop,nan,Seattle,WA,,US,47.65247,-122.346729,270,1500
+Fremont,47.6516,-122.3501,transit_stop,26840,Westlake Ave N & Westlake Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.644079,-122.345097,916,1500
+Fremont,47.6516,-122.3501,transit_stop,41360,3rd Ave W & W Smith St (NB),Bus Stop,nan,Seattle,WA,,US,47.641303,-122.360941,1404,1500
+Fremont,47.6516,-122.3501,transit_stop,41290,3rd Ave W & W Smith St (SB),Bus Stop,nan,Seattle,WA,,US,47.641533,-122.360938,1383,1500
+Fremont,47.6516,-122.3501,transit_stop,41280,3rd Ave W & W Raye St (SB),Bus Stop,nan,Seattle,WA,,US,47.643065,-122.360932,1249,1500
+Fremont,47.6516,-122.3501,transit_stop,41370,3rd Ave W & W Raye St (NB),Bus Stop,nan,Seattle,WA,,US,47.643424,-122.360903,1217,1500
+Fremont,47.6516,-122.3501,transit_stop,41380,3rd Ave W & W Armour St (NB),Bus Stop,nan,Seattle,WA,,US,47.645334,-122.3609,1068,1500
+Fremont,47.6516,-122.3501,transit_stop,41270,3rd Ave W & W Fulton St (SB),Bus Stop,nan,Seattle,WA,,US,47.645304,-122.3609,1070,1500
+Fremont,47.6516,-122.3501,transit_stop,41390,3rd Ave W & W Dravus St (NB),Bus Stop,nan,Seattle,WA,,US,47.649096,-122.360902,856,1500
+Fremont,47.6516,-122.3501,transit_stop,2840,6th Ave W & W Raye St (NB),Bus Stop,nan,Seattle,WA,,US,47.643002,-122.364914,1465,1500
+Fremont,47.6516,-122.3501,transit_stop,26870,N 35th St & Troll Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.650096,-122.347048,283,1500
+Fremont,47.6516,-122.3501,transit_stop,26490,N 35th St & Troll Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.650146,-122.347377,260,1500
+Fremont,47.6516,-122.3501,transit_stop,26480,N 35th St & Stone Way N (WB),Bus Stop,nan,Seattle,WA,,US,47.649491,-122.343179,569,1500
+Fremont,47.6516,-122.3501,transit_stop,28300,N 36th St & 1st Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.652905,-122.357431,568,1500
+Fremont,47.6516,-122.3501,transit_stop,28310,N 36th St & Phinney Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.652135,-122.354023,300,1500
+Fremont,47.6516,-122.3501,transit_stop,28350,N 36th St & Dayton Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.651869,-122.352843,208,1500
+Fremont,47.6516,-122.3501,transit_stop,28370,NW 36th St & 1st Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.653086,-122.358234,631,1500
+Fremont,47.6516,-122.3501,transit_stop,26400,N 40th St & Wallingford Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.655645,-122.336108,1140,1500
+Fremont,47.6516,-122.3501,transit_stop,26980,N 40th St & Bagley Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.655577,-122.332317,1403,1500
+Fremont,47.6516,-122.3501,transit_stop,6000,N 43rd St & Phinney Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.658956,-122.353955,867,1500
+Fremont,47.6516,-122.3501,transit_stop,6020,N 43rd St & Fremont Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.65895,-122.350273,817,1500
+Fremont,47.6516,-122.3501,transit_stop,6400,N 43rd St & Fremont Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.65895,-122.350415,818,1500
+Fremont,47.6516,-122.3501,transit_stop,29540,N 45th St & Stone Way N (WB),Bus Stop,nan,Seattle,WA,,US,47.661386,-122.342577,1225,1500
+Fremont,47.6516,-122.3501,transit_stop,29231,N 45th St & Stone Way N (EB),Bus Stop,nan,Seattle,WA,,US,47.661381,-122.341674,1257,1500
+Fremont,47.6516,-122.3501,transit_stop,29530,N 45th St & Woodlawn Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.661381,-122.339656,1340,1500
+Fremont,47.6516,-122.3501,transit_stop,29232,N 45th St & Woodlawn Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.661384,-122.3387,1383,1500
+Fremont,47.6516,-122.3501,transit_stop,29600,N 46th St & Phinney Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.662137,-122.354335,1214,1500
+Fremont,47.6516,-122.3501,transit_stop,29225,N 46th St & Phinney Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.662134,-122.353651,1201,1500
+Fremont,47.6516,-122.3501,transit_stop,29580,N 46th St & Fremont Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.662134,-122.350449,1172,1500
+Fremont,47.6516,-122.3501,transit_stop,29227,N 46th St & Fremont Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.662134,-122.349778,1172,1500
+Fremont,47.6516,-122.3501,transit_stop,29200,N 46th St & Aurora Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.66203,-122.347033,1182,1500
+Fremont,47.6516,-122.3501,transit_stop,29557,N 46th St & Green Lake Way N (WB),Bus Stop,nan,Seattle,WA,,US,47.662113,-122.34542,1220,1500
+Fremont,47.6516,-122.3501,transit_stop,6320,Aurora Ave N & Lynn St (NB),Bus Stop,nan,Seattle,WA,,US,47.639018,-122.345409,1443,1500
+Fremont,47.6516,-122.3501,transit_stop,6070,Aurora Ave N & Lynn St (SB),Bus Stop,nan,Seattle,WA,,US,47.63893,-122.345516,1450,1500
+Fremont,47.6516,-122.3501,transit_stop,6330,Aurora Ave N & Halladay St (NB),Bus Stop,nan,Seattle,WA,,US,47.641958,-122.346779,1101,1500
+Fremont,47.6516,-122.3501,transit_stop,6060,Aurora Ave N & Halladay St (SB),Bus Stop,nan,Seattle,WA,,US,47.642098,-122.346985,1082,1500
+Fremont,47.6516,-122.3501,transit_stop,75409,Aurora Ave N & N 46th St (NB),Bus Stop,nan,Seattle,WA,,US,47.661685,-122.347289,1141,1500
+Fremont,47.6516,-122.3501,transit_stop,75408,Aurora Ave N & N 46th St (SB),Bus Stop,nan,Seattle,WA,,US,47.661671,-122.347407,1138,1500
+Fremont,47.6516,-122.3501,transit_stop,3950,Boston St & Nob Hill Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.638256,-122.350872,1485,1500
+Fremont,47.6516,-122.3501,transit_stop,4340,Boston St & 4th Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.638253,-122.349803,1484,1500
+Fremont,47.6516,-122.3501,transit_stop,3960,Boston St & Bigelow Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.63825,-122.348424,1490,1500
+Fremont,47.6516,-122.3501,transit_stop,6360,Fremont Ave N & N 39th St (NB),Bus Stop,nan,Seattle,WA,,US,47.654396,-122.349923,311,1500
+Fremont,47.6516,-122.3501,transit_stop,6030,Fremont Ave N & N 41st St (SB),Bus Stop,nan,Seattle,WA,,US,47.656421,-122.349959,536,1500
+Fremont,47.6516,-122.3501,transit_stop,6380,Fremont Ave N & N 41st St (NB),Bus Stop,nan,Seattle,WA,,US,47.656898,-122.349965,589,1500
+Fremont,47.6516,-122.3501,transit_stop,28410,Leary Way NW & NW 43rd St (WB),Bus Stop,nan,Seattle,WA,,US,47.658643,-122.364439,1329,1500
+Fremont,47.6516,-122.3501,transit_stop,28260,Leary Way NW & NW 43rd St (EB),Bus Stop,nan,Seattle,WA,,US,47.658734,-122.364532,1341,1500
+Fremont,47.6516,-122.3501,transit_stop,28390,Leary Way NW & 3rd Ave NW (WB),Bus Stop,nan,Seattle,WA,,US,47.655481,-122.361378,949,1500
+Fremont,47.6516,-122.3501,transit_stop,28280,Leary Way NW & 3rd Ave NW (EB),Bus Stop,nan,Seattle,WA,,US,47.655826,-122.361711,989,1500
+Fremont,47.6516,-122.3501,transit_stop,29223,NW Market St & NW 48th St (EB),Bus Stop,nan,Seattle,WA,,US,47.663398,-122.357806,1433,1500
+Fremont,47.6516,-122.3501,transit_stop,29620,NW Market St & NW 48th St (WB),Bus Stop,nan,Seattle,WA,,US,47.663592,-122.358027,1460,1500
+Fremont,47.6516,-122.3501,transit_stop,41340,W McGraw St & Queen Anne Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.639579,-122.357249,1440,1500
+Fremont,47.6516,-122.3501,transit_stop,18620,Nickerson St & Cremona St (WB),Bus Stop,nan,Seattle,WA,,US,47.64962,-122.357369,587,1500
+Fremont,47.6516,-122.3501,transit_stop,18240,Nickerson St & Warren Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.648315,-122.354526,493,1500
+Fremont,47.6516,-122.3501,transit_stop,18610,Nickerson St & Warren Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.648754,-122.355497,513,1500
+Fremont,47.6516,-122.3501,transit_stop,18250,Nickerson St & Florentia St (EB),Bus Stop,nan,Seattle,WA,,US,47.647162,-122.352022,514,1500
+Fremont,47.6516,-122.3501,transit_stop,18230,W Nickerson St & Queen Anne Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.649842,-122.357863,613,1500
+Fremont,47.6516,-122.3501,transit_stop,18220,W Nickerson St & 3rd Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.650743,-122.360537,788,1500
+Fremont,47.6516,-122.3501,transit_stop,18630,W Nickerson St & 3rd Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.650916,-122.361295,842,1500
+Fremont,47.6516,-122.3501,transit_stop,18640,W Nickerson St & 6th Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.651721,-122.364861,1106,1500
+Fremont,47.6516,-122.3501,transit_stop,18210,W Nickerson St & 6th Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.651573,-122.364216,1057,1500
+Fremont,47.6516,-122.3501,transit_stop,18650,W Nickerson St & 8th Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.652308,-122.367408,1299,1500
+Fremont,47.6516,-122.3501,transit_stop,18200,W Nickerson St & 8th Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.652182,-122.366873,1258,1500
+Fremont,47.6516,-122.3501,transit_stop,18190,W Nickerson St & Jesse Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.653678,-122.369788,1493,1500
+Fremont,47.6516,-122.3501,transit_stop,6420,Phinney Ave N & N 43rd St (NB),Bus Stop,nan,Seattle,WA,,US,47.659282,-122.354403,913,1500
+Fremont,47.6516,-122.3501,transit_stop,5980,Phinney Ave N & N 46th St (SB),Bus Stop,nan,Seattle,WA,,US,47.661863,-122.354,1178,1500
+Fremont,47.6516,-122.3501,transit_stop,6440,Phinney Ave N & N 46th St (NB),Bus Stop,nan,Seattle,WA,,US,47.662411,-122.353989,1237,1500
+Fremont,47.6516,-122.3501,transit_stop,5960,Phinney Ave N & N 50th St (SB),Bus Stop,nan,Seattle,WA,,US,47.664699,-122.353977,1485,1500
+Fremont,47.6516,-122.3501,transit_stop,3920,Queen Anne Ave N & W McGraw St (SB),Bus Stop,nan,Seattle,WA,,US,47.639319,-122.356931,1458,1500
+Fremont,47.6516,-122.3501,transit_stop,7500,Stone Way N & N 40th St (NB),Bus Stop,nan,Seattle,WA,,US,47.655158,-122.342465,695,1500
+Fremont,47.6516,-122.3501,transit_stop,7380,Stone Way N & N 40th St (SB),Bus Stop,nan,Seattle,WA,,US,47.655133,-122.342465,694,1500
+Fremont,47.6516,-122.3501,transit_stop,7520,Stone Way N & N 42nd St (NB),Bus Stop,nan,Seattle,WA,,US,47.658257,-122.34232,942,1500
+Fremont,47.6516,-122.3501,transit_stop,7360,Stone Way N & N 43rd St (SB),Bus Stop,nan,Seattle,WA,,US,47.658958,-122.342283,1006,1500
+Fremont,47.6516,-122.3501,transit_stop,7530,Stone Way N & N Allen Pl (NB),Bus Stop,nan,Seattle,WA,,US,47.66057,-122.342197,1160,1500
+Fremont,47.6516,-122.3501,transit_stop,7350,Stone Way N & N 45th St (SB),Bus Stop,nan,Seattle,WA,,US,47.661216,-122.342169,1223,1500
+Fremont,47.6516,-122.3501,transit_stop,26520,Westlake Ave N & Dexter Ave N (SB),Bus Stop,nan,Seattle,WA,,US,47.645863,-122.349264,641,1500
+Fremont,47.6516,-122.3501,transit_stop,7382,Stone Way N & N 38th St (SB),Bus Stop,nan,Seattle,WA,,US,47.652448,-122.3426,570,1500
+Fremont,47.6516,-122.3501,transit_stop,7498,Stone Way N & N 38th St (NB),Bus Stop,nan,Seattle,WA,,US,47.652935,-122.342578,583,1500
+Fremont,47.6516,-122.3501,transit_stop,18600,Nickerson St & 3rd Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.647038,-122.351759,522,1500
+Fremont,47.6516,-122.3501,transit_stop,6040,Fremont Ave N & N 39th St (SB),Bus Stop,nan,Seattle,WA,,US,47.655029,-122.349935,381,1500
+Fremont,47.6516,-122.3501,transit_stop,6050,Aurora Ave N & N 38th St (SB),Bus Stop,nan,Seattle,WA,,US,47.651971,-122.347728,182,1500
+Fremont,47.6516,-122.3501,transit_stop,18260,Dexter Ave N & 4th Ave N (SB),Bus Stop,nan,Seattle,WA,,US,47.645452,-122.349176,687,1500
+Fremont,47.6516,-122.3501,transit_stop,18270,Dexter Ave N & Wheeler St (SB),Bus Stop,nan,Seattle,WA,,US,47.643739,-122.345952,928,1500
+Fremont,47.6516,-122.3501,transit_stop,18580,Dexter Ave N & 4th Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.64386,-122.346068,912,1500
+Fremont,47.6516,-122.3501,transit_stop,18590,Dexter Ave N & 4th Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.645411,-122.349128,692,1500
+Fremont,47.6516,-122.3501,transit_stop,26410,Wallingford Ave N & N 39th St (SB),Bus Stop,nan,Seattle,WA,,US,47.654081,-122.336291,1070,1500
+Fremont,47.6516,-122.3501,transit_stop,26430,Wallingford Ave N & N 37th St (SB),Bus Stop,nan,Seattle,WA,,US,47.651779,-122.336324,1032,1500
+Fremont,47.6516,-122.3501,transit_stop,26450,N 35th St & Wallingford Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.649192,-122.336678,1040,1500
+Fremont,47.6516,-122.3501,transit_stop,26460,N 35th St & Woodlawn Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.649206,-122.33909,867,1500
+Fremont,47.6516,-122.3501,transit_stop,26510,Fremont Ave N & N 34th St (SB),Bus Stop,nan,Seattle,WA,,US,47.649674,-122.349778,216,1500
+Fremont,47.6516,-122.3501,transit_stop,26860,Fremont Ave N & N 34th St (NB),Bus Stop,nan,Seattle,WA,,US,47.649853,-122.349796,196,1500
+Fremont,47.6516,-122.3501,transit_stop,26920,Wallingford Ave N & N 35th St (NB),Bus Stop,nan,Seattle,WA,,US,47.649411,-122.336346,1059,1500
+Fremont,47.6516,-122.3501,transit_stop,26940,Wallingford Ave N & N 37th St (NB),Bus Stop,nan,Seattle,WA,,US,47.652193,-122.336319,1034,1500
+Fremont,47.6516,-122.3501,transit_stop,26901,N 35th St & Carr Pl N (EB),Bus Stop,nan,Seattle,WA,,US,47.649206,-122.339086,867,1500
+Fremont,47.6516,-122.3501,transit_stop,26885,N 35th St & Woodland Park Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.649589,-122.343735,527,1500
+Fremont,47.6516,-122.3501,transit_stop,18550,Dexter Ave N & Wheeler St (NB),Bus Stop,nan,Seattle,WA,,US,47.641202,-122.344649,1226,1500
+Fremont,47.6516,-122.3501,transit_stop,41255,3rd Ave W & W Cremona St (SB),Bus Stop,nan,Seattle,WA,,US,47.648828,-122.360902,866,1500
+Fremont,47.6516,-122.3501,transit_stop,26965,N 40th St & Wallingford Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.655643,-122.335713,1168,1500
+Fremont,47.6516,-122.3501,transit_stop,26850,Westlake Ave N & Westlake Aly (NB),Bus Stop,nan,Seattle,WA,,US,47.645501,-122.3485,689,1500
+Fremont,47.6516,-122.3501,transit_stop,18295,Dexter Ave N & 6th Ave N (SB),Bus Stop,nan,Seattle,WA,,US,47.64016,-122.344357,1343,1500
+Fremont,47.6516,-122.3501,transit_stop,28285,N 39th St & Greenwood Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.654155,-122.355218,477,1500
+Fremont,47.6516,-122.3501,transit_stop,28287,N 39th St & Dayton Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.654149,-122.352688,343,1500
+Fremont,47.6516,-122.3501,transit_stop,28374,N 39th St & Evanston Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.654149,-122.351533,303,1500
+Fremont,47.6516,-122.3501,transit_stop,28376,N 39th St & Phinney Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.654155,-122.35493,460,1500
+Fremont,47.6516,-122.3501,transit_stop,26381,N 40th St & Bagley Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.655593,-122.333163,1344,1500
+Fremont,47.6516,-122.3501,transit_stop,29582,N 46th St & Linden Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.6619835,-122.34745,1172,1500
+Fremont,47.6516,-122.3501,transit_stop,29581,Aurora Ramp & Fremont Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.6622086,-122.349037,1182,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26835,Westlake Ave N & Halladay St (NB),Bus Stop,nan,Seattle,WA,,US,47.6425591,-122.343475,1131,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26535,Westlake Ave N & Halladay St (SB),Bus Stop,nan,Seattle,WA,,US,47.64217,-122.343422,1113,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2690,1st Ave N & Mercer St (NB),Bus Stop,nan,Seattle,WA,,US,47.624732,-122.355415,1399,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2390,2nd Ave W & W Roy St (NB),Bus Stop,nan,Seattle,WA,,US,47.625894,-122.359324,1287,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18530,Dexter Ave N & Newton St (NB),Bus Stop,nan,Seattle,WA,,US,47.63608,-122.342473,1052,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18320,Dexter Ave N & Howe St (SB),Bus Stop,nan,Seattle,WA,,US,47.635729,-122.342315,1070,1500
+Queen Anne,47.6373,-122.3564,transit_stop,3940,Boston St & Warren Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.638264,-122.354504,178,1500
+Queen Anne,47.6373,-122.3564,transit_stop,19500,Elliott Ave W & W Mercer Pl (NB),Bus Stop,nan,Seattle,WA,,US,47.626363,-122.36804,1497,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26840,Westlake Ave N & Westlake Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.644079,-122.345097,1134,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41360,3rd Ave W & W Smith St (NB),Bus Stop,nan,Seattle,WA,,US,47.641303,-122.360941,560,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41300,3rd Ave W & W McGraw St (SB),Bus Stop,nan,Seattle,WA,,US,47.63984,-122.360955,443,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41290,3rd Ave W & W Smith St (SB),Bus Stop,nan,Seattle,WA,,US,47.641533,-122.360938,581,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41280,3rd Ave W & W Raye St (SB),Bus Stop,nan,Seattle,WA,,US,47.643065,-122.360932,725,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41370,3rd Ave W & W Raye St (NB),Bus Stop,nan,Seattle,WA,,US,47.643424,-122.360903,760,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41380,3rd Ave W & W Armour St (NB),Bus Stop,nan,Seattle,WA,,US,47.645334,-122.3609,955,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41270,3rd Ave W & W Fulton St (SB),Bus Stop,nan,Seattle,WA,,US,47.645304,-122.3609,952,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41390,3rd Ave W & W Dravus St (NB),Bus Stop,nan,Seattle,WA,,US,47.649096,-122.360902,1354,1500
+Queen Anne,47.6373,-122.3564,transit_stop,3980,5th Ave N & Newton St (SB),Bus Stop,nan,Seattle,WA,,US,47.636305,-122.347139,703,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2610,6th Ave W & W Galer St (SB),Bus Stop,nan,Seattle,WA,,US,47.632449,-122.365063,844,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2790,6th Ave W & W Garfield St (NB),Bus Stop,nan,Seattle,WA,,US,47.633701,-122.365043,761,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2600,6th Ave W & W Blaine St (SB),Bus Stop,nan,Seattle,WA,,US,47.634521,-122.365033,717,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2800,6th Ave W & W Howe St (NB),Bus Stop,nan,Seattle,WA,,US,47.636157,-122.365014,658,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2590,6th Ave W & W Howe St (SB),Bus Stop,nan,Seattle,WA,,US,47.63602,-122.365011,661,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2580,6th Ave W & W Crockett St (SB),Bus Stop,nan,Seattle,WA,,US,47.637557,-122.364992,644,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2810,6th Ave W & W Crockett St (NB),Bus Stop,nan,Seattle,WA,,US,47.637968,-122.364983,647,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2820,6th Ave W & W McGraw St (NB),Bus Stop,nan,Seattle,WA,,US,47.63984,-122.364961,701,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2830,6th Ave W & W Smith St (NB),Bus Stop,nan,Seattle,WA,,US,47.641626,-122.364935,800,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2840,6th Ave W & W Raye St (NB),Bus Stop,nan,Seattle,WA,,US,47.643002,-122.364914,899,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2550,7th Ave W & W Pleasant Pl (SB),Bus Stop,nan,Seattle,WA,,US,47.642648,-122.366256,948,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2520,9th Ave W & W Armour St (NB),Bus Stop,nan,Seattle,WA,,US,47.645315,-122.369389,1320,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2450,10th Ave W & W Galer St (NB),Bus Stop,nan,Seattle,WA,,US,47.632498,-122.370418,1178,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2090,10th Ave W & W Galer St (SB),Bus Stop,nan,Seattle,WA,,US,47.632364,-122.370423,1185,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2080,10th Ave W & W Blaine St (SB),Bus Stop,nan,Seattle,WA,,US,47.634556,-122.370389,1092,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2460,10th Ave W & W Blaine St (NB),Bus Stop,nan,Seattle,WA,,US,47.634956,-122.370384,1080,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2070,10th Ave W & W Howe St (SB),Bus Stop,nan,Seattle,WA,,US,47.635762,-122.37037,1061,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2470,10th Ave W & W Howe St (NB),Bus Stop,nan,Seattle,WA,,US,47.636148,-122.370365,1054,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2060,10th Ave W & W Crockett St (SB),Bus Stop,nan,Seattle,WA,,US,47.637584,-122.370344,1045,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2480,10th Ave W & W Crockett St (NB),Bus Stop,nan,Seattle,WA,,US,47.637973,-122.370339,1047,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2050,10th Ave W & W McGraw St (SB),Bus Stop,nan,Seattle,WA,,US,47.63945,-122.370313,1069,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2490,10th Ave W & W McGraw St (NB),Bus Stop,nan,Seattle,WA,,US,47.639793,-122.370199,1070,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2030,10th Ave W & W Halladay St (SB),Bus Stop,nan,Seattle,WA,,US,47.641788,-122.370078,1140,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2500,10th Ave W & W Halladay St (NB),Bus Stop,nan,Seattle,WA,,US,47.642185,-122.370073,1160,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2020,10th Ave W & W Bothwell St (SB),Bus Stop,nan,Seattle,WA,,US,47.643481,-122.370212,1242,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2510,10th Ave W & W Newell St (NB),Bus Stop,nan,Seattle,WA,,US,47.644454,-122.370204,1305,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2010,10th Ave W & W Armour St (SB),Bus Stop,nan,Seattle,WA,,US,47.645109,-122.370188,1349,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2440,Olympic Way W & W Lee St (NB),Bus Stop,nan,Seattle,WA,,US,47.631235,-122.370209,1235,1500
+Queen Anne,47.6373,-122.3564,transit_stop,14110,15th Ave W & W Newton St (NB),Bus Stop,nan,Seattle,WA,,US,47.636962,-122.376204,1484,1500
+Queen Anne,47.6373,-122.3564,transit_stop,13840,15th Ave W & W Armory Way (SB),Bus Stop,nan,Seattle,WA,,US,47.637477,-122.376206,1484,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26760,Westlake Ave N & Highland Dr (NB),Bus Stop,nan,Seattle,WA,,US,47.629942,-122.340997,1415,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26600,Westlake Ave N & Highland Dr (SB),Bus Stop,nan,Seattle,WA,,US,47.629791,-122.341003,1424,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6120,Aurora Ave N & Prospect St (SB),Bus Stop,nan,Seattle,WA,,US,47.628725,-122.343606,1352,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6290,Aurora Ave N & Prospect St (NB),Bus Stop,nan,Seattle,WA,,US,47.629235,-122.343462,1321,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6300,Aurora Ave N & Galer St (NB),Bus Stop,nan,Seattle,WA,,US,47.632575,-122.343432,1105,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6310,Aurora Ave N & Crockett St (NB),Bus Stop,nan,Seattle,WA,,US,47.637373,-122.344287,908,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6320,Aurora Ave N & Lynn St (NB),Bus Stop,nan,Seattle,WA,,US,47.639018,-122.345409,845,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6080,Aurora Ave N & Crockett St (SB),Bus Stop,nan,Seattle,WA,,US,47.636781,-122.344026,929,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6070,Aurora Ave N & Lynn St (SB),Bus Stop,nan,Seattle,WA,,US,47.63893,-122.345516,835,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6330,Aurora Ave N & Halladay St (NB),Bus Stop,nan,Seattle,WA,,US,47.641958,-122.346779,888,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6060,Aurora Ave N & Halladay St (SB),Bus Stop,nan,Seattle,WA,,US,47.642098,-122.346985,884,1500
+Queen Anne,47.6373,-122.3564,transit_stop,3930,Boston St & Queen Anne Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.638385,-122.356552,121,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4370,Boston St & 1st Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.638385,-122.356255,121,1500
+Queen Anne,47.6373,-122.3564,transit_stop,3950,Boston St & Nob Hill Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.638256,-122.350872,428,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4340,Boston St & 4th Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.638253,-122.349803,506,1500
+Queen Anne,47.6373,-122.3564,transit_stop,3960,Boston St & Bigelow Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.63825,-122.348424,607,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18340,Dexter Ave N & Galer St (SB),Bus Stop,nan,Seattle,WA,,US,47.631953,-122.342297,1213,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18540,Dexter Ave N & Crockett St (NB),Bus Stop,nan,Seattle,WA,,US,47.638072,-122.343627,961,1500
+Queen Anne,47.6373,-122.3564,transit_stop,13890,Elliott Ave W & W Prospect St (SB),Bus Stop,nan,Seattle,WA,,US,47.629098,-122.371678,1464,1500
+Queen Anne,47.6373,-122.3564,transit_stop,14070,Elliott Ave W & W Prospect St (NB),Bus Stop,nan,Seattle,WA,,US,47.628961,-122.371505,1463,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2760,W Galer St & 1st Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.632315,-122.358639,579,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2630,W Galer St & 2nd Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.632315,-122.358843,584,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2770,W Galer St & 3rd Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.63232,-122.361295,664,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2620,W Galer St & 5th Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.632323,-122.362799,732,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2780,W Galer St & 5th Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.632326,-122.364048,796,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41340,W McGraw St & Queen Anne Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.639579,-122.357249,261,1500
+Queen Anne,47.6373,-122.3564,transit_stop,3910,W McGraw St & 2nd Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.639579,-122.359242,331,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41350,W McGraw St & 3rd Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.639582,-122.360661,408,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2570,W McGraw St & 6th Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.639582,-122.365326,715,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2370,Mercer St & Queen Anne Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.624576,-122.356559,1415,1500
+Queen Anne,47.6373,-122.3564,transit_stop,14038,W Mercer St & 3rd Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.624595,-122.36117,1457,1500
+Queen Anne,47.6373,-122.3564,transit_stop,13910,W Mercer St & 3rd Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.624595,-122.360726,1449,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18620,Nickerson St & Cremona St (WB),Bus Stop,nan,Seattle,WA,,US,47.64962,-122.357369,1372,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18240,Nickerson St & Warren Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.648315,-122.354526,1233,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18610,Nickerson St & Warren Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.648754,-122.355497,1275,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18250,Nickerson St & Florentia St (EB),Bus Stop,nan,Seattle,WA,,US,47.647162,-122.352022,1145,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18230,W Nickerson St & Queen Anne Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.649842,-122.357863,1399,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2400,W Olympic Pl & 3rd Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.626722,-122.360546,1217,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2140,W Olympic Pl & 3rd Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.626719,-122.360322,1213,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2130,Olympic Way W & 5th Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.626733,-122.363351,1285,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2120,Olympic Way W & 7th Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.627648,-122.366077,1295,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2420,Olympic Way W & 7th Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.627782,-122.366433,1298,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2100,Olympic Way W & W Lee St (SB),Bus Stop,nan,Seattle,WA,,US,47.631109,-122.370085,1235,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2710,Queen Anne Ave N & Aloha St (NB),Bus Stop,nan,Seattle,WA,,US,47.627103,-122.356707,1134,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2680,Queen Anne Ave N & W Aloha St (SB),Bus Stop,nan,Seattle,WA,,US,47.626541,-122.35671,1197,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2720,Queen Anne Ave N & Ward St (NB),Bus Stop,nan,Seattle,WA,,US,47.628314,-122.356696,999,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2670,Queen Anne Ave N & W Prospect St (SB),Bus Stop,nan,Seattle,WA,,US,47.628506,-122.356694,978,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2730,Queen Anne Ave N & Highland Dr (NB),Bus Stop,nan,Seattle,WA,,US,47.629788,-122.356633,835,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2660,Queen Anne Ave N & W Highland Dr (SB),Bus Stop,nan,Seattle,WA,,US,47.629605,-122.356636,856,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2740,Queen Anne Ave N & W Lee St (NB),Bus Stop,nan,Seattle,WA,,US,47.63149,-122.356616,646,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2640,Queen Anne Ave N & W Galer St (SB),Bus Stop,nan,Seattle,WA,,US,47.63183,-122.356608,608,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41320,Queen Anne Ave N & W Garfield St (SB),Bus Stop,nan,Seattle,WA,,US,47.633567,-122.356997,417,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4500,Queen Anne Ave N & W Crockett St (SB),Bus Stop,nan,Seattle,WA,,US,47.636875,-122.356961,63,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4490,Queen Anne Ave N & Crockett St (NB),Bus Stop,nan,Seattle,WA,,US,47.637469,-122.356949,45,1500
+Queen Anne,47.6373,-122.3564,transit_stop,3920,Queen Anne Ave N & W McGraw St (SB),Bus Stop,nan,Seattle,WA,,US,47.639319,-122.356931,228,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4300,Taylor Ave N & 5th Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.634148,-122.346328,832,1500
+Queen Anne,47.6373,-122.3564,transit_stop,3990,Taylor Ave N & Blaine St (SB),Bus Stop,nan,Seattle,WA,,US,47.634647,-122.34746,732,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2150,W Roy St & 2nd Ave W (EB),Bus Stop,nan,Seattle,WA,,US,47.625724,-122.358777,1299,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4020,Taylor Ave N & Prospect St (SB),Bus Stop,nan,Seattle,WA,,US,47.628972,-122.34625,1198,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4280,Taylor Ave N & Lee St (NB),Bus Stop,nan,Seattle,WA,,US,47.63135,-122.346286,1006,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4010,Taylor Ave N & Lee St (SB),Bus Stop,nan,Seattle,WA,,US,47.631095,-122.346281,1025,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4290,Taylor Ave N & Galer St (NB),Bus Stop,nan,Seattle,WA,,US,47.632507,-122.345974,946,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4000,Taylor Ave N & Garfield St (SB),Bus Stop,nan,Seattle,WA,,US,47.633145,-122.34597,908,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26770,Westlake Ave N & Galer St (NB),Bus Stop,nan,Seattle,WA,,US,47.632737,-122.340807,1274,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26590,Westlake Ave N & Galer St (SB),Bus Stop,nan,Seattle,WA,,US,47.632723,-122.340815,1274,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26780,Westlake Ave N & 8th Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.6352,-122.34043,1219,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26800,Westlake Ave N & Crockett St (NB),Bus Stop,nan,Seattle,WA,,US,47.638138,-122.340877,1167,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26580,Westlake Ave N & 8th Ave N (SB),Bus Stop,nan,Seattle,WA,,US,47.634871,-122.340426,1227,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26560,Westlake Ave N & Crockett St (SB),Bus Stop,nan,Seattle,WA,,US,47.638089,-122.340853,1168,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26520,Westlake Ave N & Dexter Ave N (SB),Bus Stop,nan,Seattle,WA,,US,47.645863,-122.349264,1092,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2430,Olympic Way W & W Prospect St (NB),Bus Stop,nan,Seattle,WA,,US,47.629018,-122.368073,1270,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2110,Olympic Way W & 9th Ave W (SB),Bus Stop,nan,Seattle,WA,,US,47.629536,-122.368571,1256,1500
+Queen Anne,47.6373,-122.3564,transit_stop,6100,Aurora Ave N & Galer St (SB),Bus Stop,nan,Seattle,WA,,US,47.632249,-122.343578,1113,1500
+Queen Anne,47.6373,-122.3564,transit_stop,19380,Elliott Ave W & W Roy St (SB),Bus Stop,nan,Seattle,WA,,US,47.626352,-122.368028,1497,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4245,Valley St & Taylor Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.626262,-122.34639,1438,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2672,Queen Anne Ave N & W Mercer St (SB),Bus Stop,nan,Seattle,WA,,US,47.624056,-122.35672,1473,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18600,Nickerson St & 3rd Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.647038,-122.351759,1137,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18505,Dexter Ave N & Galer St (NB),Bus Stop,nan,Seattle,WA,,US,47.632572,-122.342293,1181,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18260,Dexter Ave N & 4th Ave N (SB),Bus Stop,nan,Seattle,WA,,US,47.645452,-122.349176,1056,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18270,Dexter Ave N & Wheeler St (SB),Bus Stop,nan,Seattle,WA,,US,47.643739,-122.345952,1061,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18580,Dexter Ave N & 4th Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.64386,-122.346068,1064,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18590,Dexter Ave N & 4th Ave N (NB),Bus Stop,nan,Seattle,WA,,US,47.645411,-122.349128,1054,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26510,Fremont Ave N & N 34th St (SB),Bus Stop,nan,Seattle,WA,,US,47.649674,-122.349778,1463,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26860,Fremont Ave N & N 34th St (NB),Bus Stop,nan,Seattle,WA,,US,47.649853,-122.349796,1481,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18550,Dexter Ave N & Wheeler St (NB),Bus Stop,nan,Seattle,WA,,US,47.641202,-122.344649,982,1500
+Queen Anne,47.6373,-122.3564,transit_stop,2410,W Olympic Pl & 5th Ave W (WB),Bus Stop,nan,Seattle,WA,,US,47.626733,-122.363168,1280,1500
+Queen Anne,47.6373,-122.3564,transit_stop,41255,3rd Ave W & W Cremona St (SB),Bus Stop,nan,Seattle,WA,,US,47.648828,-122.360902,1325,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4465,Queen Anne Ave N & Garfield St (NB),Bus Stop,nan,Seattle,WA,,US,47.633827,-122.356994,389,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4265,Taylor Ave N & Prospect St (NB),Bus Stop,nan,Seattle,WA,,US,47.629125,-122.346252,1185,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4325,5th Ave N & Newton St (NB),Bus Stop,nan,Seattle,WA,,US,47.636757,-122.347133,697,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4355,Boston St & 2nd Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.638256,-122.353434,246,1500
+Queen Anne,47.6373,-122.3564,transit_stop,26850,Westlake Ave N & Westlake Aly (NB),Bus Stop,nan,Seattle,WA,,US,47.645501,-122.3485,1087,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18315,Dexter Ave N & Crockett St (SB),Bus Stop,nan,Seattle,WA,,US,47.63739,-122.343225,987,1500
+Queen Anne,47.6373,-122.3564,transit_stop,18295,Dexter Ave N & 6th Ave N (SB),Bus Stop,nan,Seattle,WA,,US,47.64016,-122.344357,957,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4040,5th Ave N & Valley St (SB),Bus Stop,nan,Seattle,WA,,US,47.625933,-122.347565,1427,1500
+Queen Anne,47.6373,-122.3564,transit_stop,4489,Queen Anne Ave N & W Howe St (NB),Bus Stop,nan,Seattle,WA,,US,47.6357346,-122.356865,178,1500
+University District,47.6613,-122.3132,transit_stop,75405,Stevens Way NE & George Washington Ln (WB),Bus Stop,nan,Seattle,WA,,US,47.655067,-122.311027,712,1500
+University District,47.6613,-122.3132,transit_stop,75403,East Stevens Way NE & Benton Lane,Bus Stop,nan,Seattle,WA,,US,47.654475,-122.305047,974,1500
+University District,47.6613,-122.3132,transit_stop,75414,East Stevens Way NE & Benton Lane,Bus Stop,nan,Seattle,WA,,US,47.653736,-122.30513,1036,1500
+University District,47.6613,-122.3132,transit_stop,25790,Montlake Blvd NE & NE 45th St (NB),Bus Stop,nan,Seattle,WA,,US,47.660907,-122.298634,1092,1500
+University District,47.6613,-122.3132,transit_stop,25210,Montlake Blvd NE & NE 45th St (WB),Bus Stop,nan,Seattle,WA,,US,47.660978,-122.298861,1074,1500
+University District,47.6613,-122.3132,transit_stop,75417,West Stevens Way NE & Okanogan Lane NE,Bus Stop,nan,Seattle,WA,,US,47.652094,-122.30863,1079,1500
+University District,47.6613,-122.3132,transit_stop,5417,7th Ave NE & NE 42nd St (NB),Bus Stop,nan,Seattle,WA,,US,47.658062,-122.320858,677,1500
+University District,47.6613,-122.3132,transit_stop,5419,I-5 & NE 45th St (NB),Bus Stop,nan,Seattle,WA,,US,47.661608,-122.320921,579,1500
+University District,47.6613,-122.3132,transit_stop,9630,11th Ave NE & NE 42nd St (NB),Bus Stop,nan,Seattle,WA,,US,47.658572,-122.316664,399,1500
+University District,47.6613,-122.3132,transit_stop,9650,11th Ave NE & NE 45th St (NB),Bus Stop,nan,Seattle,WA,,US,47.661781,-122.316578,259,1500
+University District,47.6613,-122.3132,transit_stop,9660,11th Ave NE & NE 47th St (NB),Bus Stop,nan,Seattle,WA,,US,47.663365,-122.316366,330,1500
+University District,47.6613,-122.3132,transit_stop,23500,11th Ave NE & NE 50th St (NB),Bus Stop,nan,Seattle,WA,,US,47.665171,-122.316346,491,1500
+University District,47.6613,-122.3132,transit_stop,23510,11th Ave NE & NE 52nd St (NB),Bus Stop,nan,Seattle,WA,,US,47.666711,-122.316326,646,1500
+University District,47.6613,-122.3132,transit_stop,23520,11th Ave NE & NE 55th St (NB),Bus Stop,nan,Seattle,WA,,US,47.668758,-122.316303,861,1500
+University District,47.6613,-122.3132,transit_stop,23530,11th Ave NE & NE Ravenna Blvd (NB),Bus Stop,nan,Seattle,WA,,US,47.671344,-122.316212,1139,1500
+University District,47.6613,-122.3132,transit_stop,10910,12th Ave NE & NE 47th St (SB),Bus Stop,nan,Seattle,WA,,US,47.662263,-122.315379,195,1500
+University District,47.6613,-122.3132,transit_stop,23540,12th Ave NE & NE 61st St (NB),Bus Stop,nan,Seattle,WA,,US,47.672646,-122.31567,1275,1500
+University District,47.6613,-122.3132,transit_stop,10917,15th Ave NE & NE 40th St (SB),Bus Stop,nan,Seattle,WA,,US,47.654812,-122.312113,726,1500
+University District,47.6613,-122.3132,transit_stop,29440,15th Ave NE & NE Campus Pkwy (NB),Bus Stop,nan,Seattle,WA,,US,47.655703,-122.312093,628,1500
+University District,47.6613,-122.3132,transit_stop,10914,15th Ave NE & NE Campus Pkwy (SB),Bus Stop,nan,Seattle,WA,,US,47.656424,-122.312079,549,1500
+University District,47.6613,-122.3132,transit_stop,11352,15th Ave NE & NE 42nd St (NB),Bus Stop,nan,Seattle,WA,,US,47.658663,-122.312025,306,1500
+University District,47.6613,-122.3132,transit_stop,10912,15th Ave NE & NE 43rd St (SB),Bus Stop,nan,Seattle,WA,,US,47.659364,-122.312008,233,1500
+University District,47.6613,-122.3132,transit_stop,36860,15th Ave NE & NE 45th St (NB),Bus Stop,nan,Seattle,WA,,US,47.661737,-122.312009,102,1500
+University District,47.6613,-122.3132,transit_stop,35820,15th Ave NE & NE 45th St (SB),Bus Stop,nan,Seattle,WA,,US,47.661342,-122.311982,91,1500
+University District,47.6613,-122.3132,transit_stop,35790,15th Ave NE & NE 52nd St (SB),Bus Stop,nan,Seattle,WA,,US,47.6663,-122.311933,564,1500
+University District,47.6613,-122.3132,transit_stop,10400,20th Ave NE & NE 50th St (NB),Bus Stop,nan,Seattle,WA,,US,47.665023,-122.306518,649,1500
+University District,47.6613,-122.3132,transit_stop,10120,20th Ave NE & NE 52nd St (SB),Bus Stop,nan,Seattle,WA,,US,47.666278,-122.306513,746,1500
+University District,47.6613,-122.3132,transit_stop,10410,20th Ave NE & NE 52nd St (NB),Bus Stop,nan,Seattle,WA,,US,47.666637,-122.306512,777,1500
+University District,47.6613,-122.3132,transit_stop,10420,20th Ave NE & NE 54th St (NB),Bus Stop,nan,Seattle,WA,,US,47.668166,-122.306496,914,1500
+University District,47.6613,-122.3132,transit_stop,10110,20th Ave NE & NE 55th St (SB),Bus Stop,nan,Seattle,WA,,US,47.66827,-122.306495,923,1500
+University District,47.6613,-122.3132,transit_stop,23925,25th Ave NE & NE 47th St (SB),Bus Stop,nan,Seattle,WA,,US,47.662907,-122.300923,937,1500
+University District,47.6613,-122.3132,transit_stop,25791,25th Ave NE & NE 47th St (NB),Bus Stop,nan,Seattle,WA,,US,47.663606,-122.300909,956,1500
+University District,47.6613,-122.3132,transit_stop,23920,25th Ave NE & NE Blakeley St (SB),Bus Stop,nan,Seattle,WA,,US,47.665716,-122.300637,1061,1500
+University District,47.6613,-122.3132,transit_stop,25792,25th Ave NE & NE Blakeley St (NB),Bus Stop,nan,Seattle,WA,,US,47.666757,-122.300623,1120,1500
+University District,47.6613,-122.3132,transit_stop,23915,25th Ave NE & NE 55th St (SB),Bus Stop,nan,Seattle,WA,,US,47.668286,-122.300631,1220,1500
+University District,47.6613,-122.3132,transit_stop,25793,25th Ave NE & NE 55th St (NB),Bus Stop,nan,Seattle,WA,,US,47.668733,-122.300633,1253,1500
+University District,47.6613,-122.3132,transit_stop,26370,N 40th St & Eastern Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.655558,-122.329393,1371,1500
+University District,47.6613,-122.3132,transit_stop,5402,NE 42nd St & 8th Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.657514,-122.320372,682,1500
+University District,47.6613,-122.3132,transit_stop,9612,NE 42nd St & 8th Ave NE (EB),Bus Stop,nan,Seattle,WA,,US,47.657512,-122.3194,627,1500
+University District,47.6613,-122.3132,transit_stop,29234,N 45th St & Corliss Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.661367,-122.331043,1336,1500
+University District,47.6613,-122.3132,transit_stop,29500,N 45th St & Sunnyside Ave N (WB),Bus Stop,nan,Seattle,WA,,US,47.66137,-122.331251,1352,1500
+University District,47.6613,-122.3132,transit_stop,29480,NE 45th St & Latona Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.66134,-122.325404,914,1500
+University District,47.6613,-122.3132,transit_stop,29236,NE 45th St & Thackeray Pl NE (EB),Bus Stop,nan,Seattle,WA,,US,47.661348,-122.32636,986,1500
+University District,47.6613,-122.3132,transit_stop,29455,NE 45th St & 9th Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.661299,-122.318232,377,1500
+University District,47.6613,-122.3132,transit_stop,10911,U District Station - Bay 3 (EB),Bus Stop,nan,Seattle,WA,,US,47.661269,-122.313488,22,1500
+University District,47.6613,-122.3132,transit_stop,25200,NE 45th St & Union Bay Pl NE (WB),Bus Stop,nan,Seattle,WA,,US,47.661216,-122.293736,1458,1500
+University District,47.6613,-122.3132,transit_stop,9586,NE 50th St & University Way NE (WB),Bus Stop,nan,Seattle,WA,,US,47.664902,-122.313737,403,1500
+University District,47.6613,-122.3132,transit_stop,10370,NE 50th St & University Way NE (EB),Bus Stop,nan,Seattle,WA,,US,47.664894,-122.312659,402,1500
+University District,47.6613,-122.3132,transit_stop,10380,NE 50th St & 16th Ave NE (EB),Bus Stop,nan,Seattle,WA,,US,47.664877,-122.310446,448,1500
+University District,47.6613,-122.3132,transit_stop,10130,NE 50th St & 19th Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.664856,-122.307118,603,1500
+University District,47.6613,-122.3132,transit_stop,10070,NE 55th St & 25th Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.668522,-122.300994,1217,1500
+University District,47.6613,-122.3132,transit_stop,10460,NE 55th St & 25th Ave NE (EB),Bus Stop,nan,Seattle,WA,,US,47.668519,-122.300229,1260,1500
+University District,47.6613,-122.3132,transit_stop,10060,NE 55th St & 27th Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.668519,-122.298878,1340,1500
+University District,47.6613,-122.3132,transit_stop,10470,NE 55th St & 27th Ave NE (EB),Bus Stop,nan,Seattle,WA,,US,47.668519,-122.298231,1379,1500
+University District,47.6613,-122.3132,transit_stop,9140,University Bridge & NE 40th St (SB),Bus Stop,nan,Seattle,WA,,US,47.655761,-122.318422,730,1500
+University District,47.6613,-122.3132,transit_stop,9138,"NE Campus Pkwy & 12th Ave NE Bay 4,",Bus Stop,nan,Seattle,WA,,US,47.656229,-122.315345,586,1500
+University District,47.6613,-122.3132,transit_stop,10915,Harvard Ave E & Eastlake Ave E (NB),Bus Stop,nan,Seattle,WA,,US,47.650085,-122.322108,1414,1500
+University District,47.6613,-122.3132,transit_stop,26290,Latona Ave NE & NE 51st St (SB),Bus Stop,nan,Seattle,WA,,US,47.665489,-122.325615,1040,1500
+University District,47.6613,-122.3132,transit_stop,27090,Latona Ave NE & NE 52nd St (NB),Bus Stop,nan,Seattle,WA,,US,47.666656,-122.325596,1103,1500
+University District,47.6613,-122.3132,transit_stop,27100,Latona Ave NE & NE 54th St (NB),Bus Stop,nan,Seattle,WA,,US,47.668048,-122.325578,1193,1500
+University District,47.6613,-122.3132,transit_stop,26270,Latona Ave NE & NE 55th St (SB),Bus Stop,nan,Seattle,WA,,US,47.668349,-122.325578,1214,1500
+University District,47.6613,-122.3132,transit_stop,27120,Latona Ave NE & NE 58th St (NB),Bus Stop,nan,Seattle,WA,,US,47.671027,-122.32554,1423,1500
+University District,47.6613,-122.3132,transit_stop,26250,Latona Ave NE & NE 59th St (SB),Bus Stop,nan,Seattle,WA,,US,47.671353,-122.325539,1450,1500
+University District,47.6613,-122.3132,transit_stop,29243,NE Pacific Pl & NE Pacific St (EB),Bus Stop,nan,Seattle,WA,,US,47.65056,-122.306222,1304,1500
+University District,47.6613,-122.3132,transit_stop,29240,NE Pacific St & 15th Ave NE (EB),Bus Stop,nan,Seattle,WA,,US,47.652138,-122.310834,1034,1500
+University District,47.6613,-122.3132,transit_stop,29420,NE Pacific St & 15th Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.652297,-122.311157,1013,1500
+University District,47.6613,-122.3132,transit_stop,10445,Ravenna Ave NE & NE 54th St (SB),Bus Stop,nan,Seattle,WA,,US,47.668018,-122.30378,1027,1500
+University District,47.6613,-122.3132,transit_stop,10430,NE Ravenna Blvd & 21st Ave NE (EB),Bus Stop,nan,Seattle,WA,,US,47.6693,-122.305647,1054,1500
+University District,47.6613,-122.3132,transit_stop,10100,NE Ravenna Blvd & Park Rd NE (WB),Bus Stop,nan,Seattle,WA,,US,47.669481,-122.305392,1081,1500
+University District,47.6613,-122.3132,transit_stop,9610,Roosevelt Way NE & NE 42nd St (SB),Bus Stop,nan,Seattle,WA,,US,47.658449,-122.317793,468,1500
+University District,47.6613,-122.3132,transit_stop,9589,Roosevelt Way NE & NE 50th St (SB),Bus Stop,nan,Seattle,WA,,US,47.66459,-122.31742,483,1500
+University District,47.6613,-122.3132,transit_stop,16480,Roosevelt Way NE & NE 55th St (SB),Bus Stop,nan,Seattle,WA,,US,47.668393,-122.317378,848,1500
+University District,47.6613,-122.3132,transit_stop,16460,Roosevelt Way NE & NE Ravenna Blvd (SB),Bus Stop,nan,Seattle,WA,,US,47.672353,-122.317379,1268,1500
+University District,47.6613,-122.3132,transit_stop,9141,Eastlake Ave E & Harvard Ave E (SB),Bus Stop,nan,Seattle,WA,,US,47.650275,-122.322297,1403,1500
+University District,47.6613,-122.3132,transit_stop,9560,Eastlake Ave E & Harvard Ave E (NB),Bus Stop,nan,Seattle,WA,,US,47.650173,-122.322372,1415,1500
+University District,47.6613,-122.3132,transit_stop,29242,NE Pacific Pl & NE Pacific St (EB),Bus Stop,nan,Seattle,WA,,US,47.650568,-122.306909,1283,1500
+University District,47.6613,-122.3132,transit_stop,75404,West Stevens Way NE & Okanogan Lane NE,Bus Stop,nan,Seattle,WA,,US,47.652089,-122.308585,1081,1500
+University District,47.6613,-122.3132,transit_stop,29865,NE 45th St & Roosevelt Way NE (EB),Bus Stop,nan,Seattle,WA,,US,47.661293,-122.317308,308,1500
+University District,47.6613,-122.3132,transit_stop,9133,University Way NE & NE 45th St (SB),Bus Stop,nan,Seattle,WA,,US,47.662271,-122.313129,108,1500
+University District,47.6613,-122.3132,transit_stop,9581,University Way NE & NE 41st St (NB),Bus Stop,nan,Seattle,WA,,US,47.65738,-122.313246,436,1500
+University District,47.6613,-122.3132,transit_stop,37353,University Way NE & NE Ravenna Blvd (NB),Bus Stop,nan,Seattle,WA,,US,47.670775,-122.313046,1054,1500
+University District,47.6613,-122.3132,transit_stop,9134,U District Station - Bay 4 (SB),Bus Stop,nan,Seattle,WA,,US,47.659846,-122.313181,162,1500
+University District,47.6613,-122.3132,transit_stop,37350,University Way NE & NE 50th St (NB),Bus Stop,nan,Seattle,WA,,US,47.665184,-122.313083,432,1500
+University District,47.6613,-122.3132,transit_stop,9132,University Way NE & NE 50th St (SB),Bus Stop,nan,Seattle,WA,,US,47.664132,-122.313101,315,1500
+University District,47.6613,-122.3132,transit_stop,37352,University Way NE & NE 55th St (NB),Bus Stop,nan,Seattle,WA,,US,47.66876,-122.313036,830,1500
+University District,47.6613,-122.3132,transit_stop,9582,U District Station - Bay 5 (NB),Bus Stop,nan,Seattle,WA,,US,47.659764,-122.313183,171,1500
+University District,47.6613,-122.3132,transit_stop,9584,University Way NE & NE 45th St (NB),Bus Stop,nan,Seattle,WA,,US,47.662071,-122.313132,86,1500
+University District,47.6613,-122.3132,transit_stop,9142,University Way NE & NE 41st St (SB),Bus Stop,nan,Seattle,WA,,US,47.656939,-122.313256,485,1500
+University District,47.6613,-122.3132,transit_stop,38024,University Way NE & NE 55th St (SB),Bus Stop,nan,Seattle,WA,,US,47.668308,-122.313038,779,1500
+University District,47.6613,-122.3132,transit_stop,38022,University Way NE & NE Ravenna Blvd (SB),Bus Stop,nan,Seattle,WA,,US,47.670673,-122.313043,1042,1500
+University District,47.6613,-122.3132,transit_stop,75410,East Stevens Way NE & Wahkiakum Lane,Bus Stop,nan,Seattle,WA,,US,47.657325,-122.304635,779,1500
+University District,47.6613,-122.3132,transit_stop,75406,East Stevens Way NE & Wahkiakum Lane,Bus Stop,nan,Seattle,WA,,US,47.656914,-122.304803,796,1500
+University District,47.6613,-122.3132,transit_stop,10145,NE 50th St & 16th Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.664883,-122.311182,426,1500
+University District,47.6613,-122.3132,transit_stop,36890,15th Ave NE & NE 52nd St (NB),Bus Stop,nan,Seattle,WA,,US,47.666604,-122.311925,597,1500
+University District,47.6613,-122.3132,transit_stop,10083,Ravenna Ave NE & Ravenna Pl NE (NB),Bus Stop,nan,Seattle,WA,,US,47.66847,-122.303888,1059,1500
+University District,47.6613,-122.3132,transit_stop,9575,"NE Campus Pkwy & University Way NE - Bay 2,",Bus Stop,nan,Seattle,WA,,US,47.655983,-122.313379,591,1500
+University District,47.6613,-122.3132,transit_stop,9580,"NE Campus Pkwy & Brooklyn Av NE - Bay 1,",Bus Stop,nan,Seattle,WA,,US,47.655991,-122.313993,593,1500
+University District,47.6613,-122.3132,transit_stop,9147,"Brooklyn Ave NE & NE Campus Pkwy - Bay 3,",Bus Stop,nan,Seattle,WA,,US,47.656495,-122.314426,542,1500
+University District,47.6613,-122.3132,transit_stop,10916,Harvard Ave E & Eastlake Ave E (SB),Bus Stop,nan,Seattle,WA,,US,47.649699,-122.322109,1452,1500
+University District,47.6613,-122.3132,transit_stop,9135,University Way NE & NE 52nd St (SB),Bus Stop,nan,Seattle,WA,,US,47.66602,-122.313072,525,1500
+University District,47.6613,-122.3132,transit_stop,9605,Roosevelt Way NE & NE 45th St (SB),Bus Stop,nan,Seattle,WA,,US,47.660948,-122.317728,341,1500
+University District,47.6613,-122.3132,transit_stop,35770,15th Ave NE & NE Ravenna Blvd (SB),Bus Stop,nan,Seattle,WA,,US,47.670465,-122.31191,1024,1500
+University District,47.6613,-122.3132,transit_stop,36910,15th Ave NE & NE Ravenna Blvd (NB),Bus Stop,nan,Seattle,WA,,US,47.670454,-122.311911,1022,1500
+University District,47.6613,-122.3132,transit_stop,75415,Stevens Way & Rainier Viste NE (EB),Bus Stop,nan,Seattle,WA,,US,47.652374,-122.306173,1123,1500
+University District,47.6613,-122.3132,transit_stop,16465,NE Ravenna Blvd & Roosevelt Way NE (EB),Bus Stop,nan,Seattle,WA,,US,47.671912,-122.316958,1213,1500
+University District,47.6613,-122.3132,transit_stop,25240,Montlake Blvd NE & NE Pacific Pl - Bay 3 (SB),Bus Stop,nan,Seattle,WA,,US,47.650083,-122.304385,1411,1500
+University District,47.6613,-122.3132,transit_stop,25765,Montlake Blvd NE & NE Pacific Pl - Bay 5 (NB),Bus Stop,nan,Seattle,WA,,US,47.65139,-122.303705,1311,1500
+University District,47.6613,-122.3132,transit_stop,29247,NE Pacific St & Montlake Blvd NE - Bay 1 (EB),Bus Stop,nan,Seattle,WA,,US,47.649195,-122.304918,1482,1500
+University District,47.6613,-122.3132,transit_stop,29405,NE Pacific St & Montlake Blvd NE - Bay 2 (WB),Bus Stop,nan,Seattle,WA,,US,47.649663,-122.305884,1405,1500
+University District,47.6613,-122.3132,transit_stop,75402,East Stevens Way NE & Rainier Vista,Bus Stop,nan,Seattle,WA,,US,47.652327,-122.306259,1125,1500
+University District,47.6613,-122.3132,transit_stop,9561,NE Pacific St & University Way NE (WB),Bus Stop,nan,Seattle,WA,,US,47.653335,-122.313137,886,1500
+University District,47.6613,-122.3132,transit_stop,9144,NE Campus Pkwy & University Way NE (WB),Bus Stop,nan,Seattle,WA,,US,47.65621,-122.313201,566,1500
+University District,47.6613,-122.3132,transit_stop,75418,West Stevens Way NE & Asotin Place,Bus Stop,nan,Seattle,WA,,US,47.654218,-122.31042,815,1500
+University District,47.6613,-122.3132,transit_stop,25755,Montlake Blvd NE & NE Pacific Pl - Bay 4 (NB),Bus Stop,nan,Seattle,WA,,US,47.650516,-122.304196,1376,1500
+University District,47.6613,-122.3132,transit_stop,26369,NE 40th St & 1st Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.655541,-122.327436,1244,1500
+University District,47.6613,-122.3132,transit_stop,26999,N 40th St & Eastern Ave N (EB),Bus Stop,nan,Seattle,WA,,US,47.655552,-122.328746,1328,1500
+University District,47.6613,-122.3132,transit_stop,35801,15th Ave NE & NE 47th St (SB),Bus Stop,nan,Seattle,WA,,US,47.66334,-122.311976,245,1500
+University District,47.6613,-122.3132,transit_stop,11356,NE 45th St & 17th Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.661258,-122.310132,230,1500
+University District,47.6613,-122.3132,transit_stop,11357,NE 45th St & 20th Ave NE (WB),Bus Stop,nan,Seattle,WA,,US,47.661252,-122.306926,470,1500
+University District,47.6613,-122.3132,transit_stop,25201,NE 45th St & University Village (EB),Bus Stop,nan,Seattle,WA,,US,47.661205,-122.295904,1295,1500
+University District,47.6613,-122.3132,transit_stop,25202,NE 45th St & University Village (WB),Bus Stop,nan,Seattle,WA,,US,47.661205,-122.29623,1271,1500
+University District,47.6613,-122.3132,transit_stop,29423,Brooklyn Ave NE & NE Pacific St (NB),Bus Stop,nan,Seattle,WA,,US,47.653341,-122.314508,890,1500
+University District,47.6613,-122.3132,transit_stop,29431,15th Ave NE & NE Pacific St (SB),Bus Stop,nan,Seattle,WA,,US,47.652719,-122.312775,955,1500
+University District,47.6613,-122.3132,transit_stop,29889,NE 45th St & Memorial Way NE (EB),Bus Stop,nan,Seattle,WA,,US,47.661255,-122.308984,316,1500
+University District,47.6613,-122.3132,transit_stop,29891,NE 45th St & 19th Ave NE (EB),Bus Stop,nan,Seattle,WA,,US,47.661252,-122.306901,472,1500
+University District,47.6613,-122.3132,transit_stop,9587,U District Station - Bay 1 (WB),Bus Stop,nan,Seattle,WA,,US,47.659805,-122.314297,185,1500
+University District,47.6613,-122.3132,transit_stop,11358,NE 45th St & University Way NE - Bay 2 (WB),Bus Stop,nan,Seattle,WA,,US,47.6613388,-122.313614,31,1500
+University District,47.6613,-122.3132,transit_stop,26301,Thackeray Pl NE & NE 50th St (SB),Bus Stop,nan,Seattle,WA,,US,47.6647301,-122.326233,1048,1500
+University District,47.6613,-122.3132,transit_stop,26302,Thackeray Pl NE & NE 45th St (SB),Bus Stop,nan,Seattle,WA,,US,47.6616287,-122.326279,980,1500
+University District,47.6613,-122.3132,transit_stop,27051,Latona Ave NE & NE 45th St (NB),Bus Stop,nan,Seattle,WA,,US,47.6616173,-122.325005,885,1500
+University District,47.6613,-122.3132,transit_stop,27052,Latona Ave NE & NE 50th St (NB),Bus Stop,nan,Seattle,WA,,US,47.6647377,-122.324951,959,1500
+University District,47.6613,-122.3132,transit_stop,35800,15th Ave NE & NE 50th St (SB),Bus Stop,nan,Seattle,WA,,US,47.6644783,-122.312042,364,1500
+West Seattle,47.5764,-122.3862,transit_stop,15100,SW Admiral Way & SW Olga St (SB),Bus Stop,nan,Seattle,WA,,US,47.580291,-122.376721,832,1500
+West Seattle,47.5764,-122.3862,transit_stop,15521,SW Admiral Way & 38th Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.581179,-122.380691,673,1500
+West Seattle,47.5764,-122.3862,transit_stop,15080,SW Admiral Way & 39th Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.581105,-122.380928,656,1500
+West Seattle,47.5764,-122.3862,transit_stop,32442,Harbor Ave SW & SW Spokane St (SB),Bus Stop,nan,Seattle,WA,,US,47.571996,-122.370743,1259,1500
+West Seattle,47.5764,-122.3862,transit_stop,32601,Harbor Ave SW & 30th Ave SW (NB),Bus Stop,nan,Seattle,WA,,US,47.57201,-122.370743,1258,1500
+West Seattle,47.5764,-122.3862,transit_stop,32426,Alki Ave SW & 1700 Block (NB),Bus Stop,nan,Seattle,WA,,US,47.588027,-122.395862,1482,1500
+West Seattle,47.5764,-122.3862,transit_stop,32425,Alki Ave SW & Bonair Dr SW (NB),Bus Stop,nan,Seattle,WA,,US,47.586108,-122.398066,1399,1500
+West Seattle,47.5764,-122.3862,transit_stop,39473,49th Ave SW & SW Stevens St (NB),Bus Stop,nan,Seattle,WA,,US,47.577772,-122.39423,621,1500
+West Seattle,47.5764,-122.3862,transit_stop,39475,49th Ave SW & SW Stevens St (SB),Bus Stop,nan,Seattle,WA,,US,47.577255,-122.394175,606,1500
+West Seattle,47.5764,-122.3862,transit_stop,39472,49th Ave SW & SW Hanford St (NB),Bus Stop,nan,Seattle,WA,,US,47.575931,-122.394284,609,1500
+West Seattle,47.5764,-122.3862,transit_stop,39476,49th Ave SW & SW Hanford St (SB),Bus Stop,nan,Seattle,WA,,US,47.575553,-122.394642,640,1500
+West Seattle,47.5764,-122.3862,transit_stop,39471,49th Ave SW & SW Hinds St (NB),Bus Stop,nan,Seattle,WA,,US,47.574076,-122.39474,691,1500
+West Seattle,47.5764,-122.3862,transit_stop,39477,49th Ave SW & SW Hinds St (SB),Bus Stop,nan,Seattle,WA,,US,47.573665,-122.394745,709,1500
+West Seattle,47.5764,-122.3862,transit_stop,39470,49th Ave SW & SW Spokane St (NB),Bus Stop,nan,Seattle,WA,,US,47.572284,-122.394757,788,1500
+West Seattle,47.5764,-122.3862,transit_stop,39479,49th Ave SW & SW Spokane St (SB),Bus Stop,nan,Seattle,WA,,US,47.571856,-122.394761,817,1500
+West Seattle,47.5764,-122.3862,transit_stop,39469,49th Ave SW & SW Charlestown St (NB),Bus Stop,nan,Seattle,WA,,US,47.570574,-122.39478,913,1500
+West Seattle,47.5764,-122.3862,transit_stop,39510,55th Ave SW & SW Charlestown St (SB),Bus Stop,nan,Seattle,WA,,US,47.570017,-122.402841,1436,1500
+West Seattle,47.5764,-122.3862,transit_stop,39466,55th Ave SW & SW Charlestown St (NB),Bus Stop,nan,Seattle,WA,,US,47.570256,-122.402838,1423,1500
+West Seattle,47.5764,-122.3862,transit_stop,15120,SW Admiral Way & SW City View St (SB),Bus Stop,nan,Seattle,WA,,US,47.573648,-122.373274,1017,1500
+West Seattle,47.5764,-122.3862,transit_stop,15090,SW Admiral Way & Belvidere Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.581088,-122.378937,754,1500
+West Seattle,47.5764,-122.3862,transit_stop,15070,SW Admiral Way & 41st Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.581173,-122.383986,556,1500
+West Seattle,47.5764,-122.3862,transit_stop,15060,SW Admiral Way & California Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.58119,-122.386196,533,1500
+West Seattle,47.5764,-122.3862,transit_stop,15540,SW Admiral Way & California Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.581195,-122.386882,536,1500
+West Seattle,47.5764,-122.3862,transit_stop,15050,SW Admiral Way & 45th Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.581209,-122.388925,572,1500
+West Seattle,47.5764,-122.3862,transit_stop,15040,SW Admiral Way & 47th Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.58122,-122.391598,672,1500
+West Seattle,47.5764,-122.3862,transit_stop,15570,SW Admiral Way & SW Waite St (WB),Bus Stop,nan,Seattle,WA,,US,47.581,-122.392198,681,1500
+West Seattle,47.5764,-122.3862,transit_stop,15580,SW Admiral Way & 49th Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.579778,-122.393638,673,1500
+West Seattle,47.5764,-122.3862,transit_stop,15030,SW Admiral Way & SW Lander St (EB),Bus Stop,nan,Seattle,WA,,US,47.579565,-122.393888,676,1500
+West Seattle,47.5764,-122.3862,transit_stop,15610,SW Admiral Way & SW Lander St (WB),Bus Stop,nan,Seattle,WA,,US,47.578844,-122.400616,1115,1500
+West Seattle,47.5764,-122.3862,transit_stop,15000,SW Admiral Way & SW Stevens St (EB),Bus Stop,nan,Seattle,WA,,US,47.57863,-122.400992,1137,1500
+West Seattle,47.5764,-122.3862,transit_stop,15630,SW Admiral Way & 57th Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.577098,-122.405323,1437,1500
+West Seattle,47.5764,-122.3862,transit_stop,14980,SW Admiral Way & 57th Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.577098,-122.405189,1427,1500
+West Seattle,47.5764,-122.3862,transit_stop,37100,California Ave SW & SW Seattle St (SB),Bus Stop,nan,Seattle,WA,,US,47.589071,-122.386254,1409,1500
+West Seattle,47.5764,-122.3862,transit_stop,37110,California Ave SW & SW Massachusetts St (SB),Bus Stop,nan,Seattle,WA,,US,47.587788,-122.386297,1266,1500
+West Seattle,47.5764,-122.3862,transit_stop,37180,California Ave SW & Palm Ave SW (NB),Bus Stop,nan,Seattle,WA,,US,47.587048,-122.386326,1184,1500
+West Seattle,47.5764,-122.3862,transit_stop,37120,California Ave SW & SW Holgate St (SB),Bus Stop,nan,Seattle,WA,,US,47.586519,-122.386344,1125,1500
+West Seattle,47.5764,-122.3862,transit_stop,37130,California Ave SW & SW Hill St (SB),Bus Stop,nan,Seattle,WA,,US,47.585451,-122.386381,1007,1500
+West Seattle,47.5764,-122.3862,transit_stop,37170,California Ave SW & SW Hill St (NB),Bus Stop,nan,Seattle,WA,,US,47.585571,-122.38638,1020,1500
+West Seattle,47.5764,-122.3862,transit_stop,37140,California Ave SW & SW Walker St (SB),Bus Stop,nan,Seattle,WA,,US,47.583752,-122.38645,818,1500
+West Seattle,47.5764,-122.3862,transit_stop,37160,California Ave SW & SW College St (NB),Bus Stop,nan,Seattle,WA,,US,47.583201,-122.386481,757,1500
+West Seattle,47.5764,-122.3862,transit_stop,32371,California Ave SW & SW College St (SB),Bus Stop,nan,Seattle,WA,,US,47.582773,-122.386502,709,1500
+West Seattle,47.5764,-122.3862,transit_stop,37150,California Ave SW & SW Admiral Way (NB),Bus Stop,nan,Seattle,WA,,US,47.581431,-122.38655,560,1500
+West Seattle,47.5764,-122.3862,transit_stop,31920,California Ave SW & SW Admiral Way (SB),Bus Stop,nan,Seattle,WA,,US,47.580891,-122.386569,500,1500
+West Seattle,47.5764,-122.3862,transit_stop,31930,California Ave SW & SW Lander St (SB),Bus Stop,nan,Seattle,WA,,US,47.579049,-122.386647,296,1500
+West Seattle,47.5764,-122.3862,transit_stop,31940,California Ave SW & SW Stevens St (SB),Bus Stop,nan,Seattle,WA,,US,47.577093,-122.386719,86,1500
+West Seattle,47.5764,-122.3862,transit_stop,31910,California Ave SW & SW Lander St (NB),Bus Stop,nan,Seattle,WA,,US,47.579208,-122.386637,314,1500
+West Seattle,47.5764,-122.3862,transit_stop,31900,California Ave SW & SW Stevens St (NB),Bus Stop,nan,Seattle,WA,,US,47.577731,-122.386695,153,1500
+West Seattle,47.5764,-122.3862,transit_stop,31890,California Ave SW & SW Hanford St (NB),Bus Stop,nan,Seattle,WA,,US,47.575923,-122.386761,68,1500
+West Seattle,47.5764,-122.3862,transit_stop,31950,California Ave SW & SW Hanford St (SB),Bus Stop,nan,Seattle,WA,,US,47.575438,-122.386771,115,1500
+West Seattle,47.5764,-122.3862,transit_stop,31871,California Ave SW & SW Spokane St (NB),Bus Stop,nan,Seattle,WA,,US,47.572286,-122.386779,460,1500
+West Seattle,47.5764,-122.3862,transit_stop,31970,California Ave SW & SW Spokane St (SB),Bus Stop,nan,Seattle,WA,,US,47.57179,-122.386781,514,1500
+West Seattle,47.5764,-122.3862,transit_stop,31990,California Ave SW & SW Andover St (SB),Bus Stop,nan,Seattle,WA,,US,47.568146,-122.386787,919,1500
+West Seattle,47.5764,-122.3862,transit_stop,31850,California Ave SW & SW Andover St (NB),Bus Stop,nan,Seattle,WA,,US,47.56859,-122.386782,870,1500
+West Seattle,47.5764,-122.3862,transit_stop,31830,California Ave SW & SW Genesee St (NB),Bus Stop,nan,Seattle,WA,,US,47.564959,-122.386788,1273,1500
+West Seattle,47.5764,-122.3862,transit_stop,32010,California Ave SW & SW Genesee St (SB),Bus Stop,nan,Seattle,WA,,US,47.564414,-122.38679,1334,1500
+West Seattle,47.5764,-122.3862,transit_stop,39480,SW Charlestown St & 49th Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.570292,-122.39534,965,1500
+West Seattle,47.5764,-122.3862,transit_stop,39468,SW Charlestown St & 51st Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.570308,-122.397123,1063,1500
+West Seattle,47.5764,-122.3862,transit_stop,39490,SW Charlestown St & 51st Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.570319,-122.397801,1102,1500
+West Seattle,47.5764,-122.3862,transit_stop,39467,SW Charlestown St & 53rd Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.570346,-122.399762,1220,1500
+West Seattle,47.5764,-122.3862,transit_stop,39500,SW Charlestown St & 53rd Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.570355,-122.400453,1263,1500
+West Seattle,47.5764,-122.3862,transit_stop,39760,SW Genesee St & 47th Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.564759,-122.391794,1361,1500
+West Seattle,47.5764,-122.3862,transit_stop,39459,SW Genesee St & 47th Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.564767,-122.392529,1378,1500
+West Seattle,47.5764,-122.3862,transit_stop,39750,SW Genesee St & 49th Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.564786,-122.39447,1433,1500
+West Seattle,47.5764,-122.3862,transit_stop,39460,SW Genesee St & 49th Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.564786,-122.394949,1449,1500
+West Seattle,47.5764,-122.3862,transit_stop,39770,Glenn Way SW & 46th Ave SW (SB),Bus Stop,nan,Seattle,WA,,US,47.564482,-122.390643,1366,1500
+West Seattle,47.5764,-122.3862,transit_stop,39458,Glenn Way SW & SW Genesee St (NB),Bus Stop,nan,Seattle,WA,,US,47.564679,-122.390791,1348,1500
+West Seattle,47.5764,-122.3862,transit_stop,32435,Harbor Ave SW & California Way SW (SB),Bus Stop,nan,Seattle,WA,,US,47.588512,-122.380243,1419,1500
+West Seattle,47.5764,-122.3862,transit_stop,32436,Harbor Ave SW & Fairmount Ave SW (SB),Bus Stop,nan,Seattle,WA,,US,47.58715,-122.378317,1334,1500
+West Seattle,47.5764,-122.3862,transit_stop,32670,Harbor Ave SW & California Way SW (NB),Bus Stop,nan,Seattle,WA,,US,47.588816,-122.380646,1442,1500
+West Seattle,47.5764,-122.3862,transit_stop,32660,Harbor Ave SW & Fairmount Ave SW (NB),Bus Stop,nan,Seattle,WA,,US,47.58741,-122.378684,1348,1500
+West Seattle,47.5764,-122.3862,transit_stop,32438,Harbor Ave SW & 2100 Block (SB),Bus Stop,nan,Seattle,WA,,US,47.585297,-122.375954,1253,1500
+West Seattle,47.5764,-122.3862,transit_stop,32640,Harbor Ave SW & 2100 Block (NB),Bus Stop,nan,Seattle,WA,,US,47.584434,-122.375217,1215,1500
+West Seattle,47.5764,-122.3862,transit_stop,32439,Harbor Ave SW & Fauntleroy Ave SW (SB),Bus Stop,nan,Seattle,WA,,US,47.582467,-122.37351,1167,1500
+West Seattle,47.5764,-122.3862,transit_stop,32630,Harbor Ave SW & Fauntleroy Ave SW (NB),Bus Stop,nan,Seattle,WA,,US,47.582869,-122.373867,1172,1500
+West Seattle,47.5764,-122.3862,transit_stop,32440,Harbor Ave SW & SW Florida St (SB),Bus Stop,nan,Seattle,WA,,US,47.581428,-122.372937,1141,1500
+West Seattle,47.5764,-122.3862,transit_stop,32620,Harbor Ave SW & SW Florida St (NB),Bus Stop,nan,Seattle,WA,,US,47.58179,-122.373083,1152,1500
+West Seattle,47.5764,-122.3862,transit_stop,32441,Harbor Ave SW & SW Harbor Ln (SB),Bus Stop,nan,Seattle,WA,,US,47.575887,-122.371265,1122,1500
+West Seattle,47.5764,-122.3862,transit_stop,32610,Harbor Ave SW & SW Harbor Ln (NB),Bus Stop,nan,Seattle,WA,,US,47.576739,-122.371454,1107,1500
+West Seattle,47.5764,-122.3862,transit_stop,37200,SW Seattle St & California Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.589323,-122.386649,1437,1500
+West Seattle,47.5764,-122.3862,transit_stop,19930,SW Avalon Way & SW Yancy St (NB),Bus Stop,nan,Seattle,WA,,US,47.567877,-122.370784,1495,1500
+West Seattle,47.5764,-122.3862,transit_stop,19940,SW Avalon Way & SW Charlestown St (NB),Bus Stop,nan,Seattle,WA,,US,47.570094,-122.370709,1357,1500
+West Seattle,47.5764,-122.3862,transit_stop,15002,SW Admiral Way & 51st Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.57926,-122.397012,871,1500
+West Seattle,47.5764,-122.3862,transit_stop,15480,SW Admiral Way & SW City View St (NB),Bus Stop,nan,Seattle,WA,,US,47.574007,-122.37357,984,1500
+West Seattle,47.5764,-122.3862,transit_stop,15500,SW Admiral Way & SW Olga St (NB),Bus Stop,nan,Seattle,WA,,US,47.580124,-122.376666,826,1500
+West Seattle,47.5764,-122.3862,transit_stop,32443,Harbor Ave SW & SW Harbor Ln (SB),Bus Stop,nan,Seattle,WA,,US,47.577466,-122.371815,1086,1500
+West Seattle,47.5764,-122.3862,transit_stop,31818,SW Oregon St & California Ave SW (EB),Bus Stop,nan,Seattle,WA,,US,47.562942,-122.387185,1498,1500
+West Seattle,47.5764,-122.3862,transit_stop,19898,SW Avalon Way & SW Bradford St (SB),Bus Stop,nan,Seattle,WA,,US,47.568861,-122.37076,1430,1500
+West Seattle,47.5764,-122.3862,transit_stop,6071,Seacrest Marina & Harbor Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.589271,-122.380547,1493,1500
+West Seattle,47.5764,-122.3862,transit_stop,32423,Alki Ave SW & 53rd Ave SW (NB),Bus Stop,nan,Seattle,WA,,US,47.583713,-122.400836,1366,1500
+West Seattle,47.5764,-122.3862,transit_stop,15532,SW Admiral Way & 41st Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.581179,-122.384754,542,1500
+West Seattle,47.5764,-122.3862,transit_stop,15588,SW Admiral Way & 51st Ave SW (WB),Bus Stop,nan,Seattle,WA,,US,47.57926,-122.39717,882,1500
+West Seattle,47.5764,-122.3862,transit_stop,6072,Harbor Ave SW & California Way SW (NB),Bus Stop,nan,Seattle,WA,,US,47.5892448,-122.381042,1480,1500

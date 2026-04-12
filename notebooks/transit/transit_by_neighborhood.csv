@@ -1,0 +1,95 @@
+neighborhood,n_transit_stops,n_transit_rows,transit_service_freq,avg_service_freq_per_stop
+Central Business District,66,66,35893,543.83
+North Admiral,65,65,6782,104.34
+Broadway,63,63,16087,255.35
+Stevens,63,63,12083,191.79
+Atlantic,55,55,12890,234.36
+Greenwood,54,54,12376,229.19
+Lawton Park,54,54,5512,102.07
+Ravenna,54,54,7777,144.02
+North Beacon Hill,53,53,22419,423.0
+SODO,50,50,10378,207.56
+Fremont,48,48,10986,228.88
+Wallingford,48,48,9390,195.62
+Columbia City,47,47,11584,246.47
+Haller Lake,47,47,6422,136.64
+Mid-Beacon Hill,47,47,14479,308.06
+First Hill,46,46,8798,191.26
+Maple Leaf,44,44,13583,308.7
+Green Lake,43,43,6910,160.7
+South Delridge,43,43,7057,164.12
+Broadview,42,42,3591,85.5
+University of Washington,42,42,21216,505.14
+Lower Queen Anne,41,41,11828,288.49
+East Queen Anne,39,39,7655,196.28
+North Queen Anne,39,39,8548,219.18
+Rainier Beach,39,39,7183,184.18
+South Beacon Hill,39,39,8312,213.13
+Southeast Magnolia,38,38,5073,133.5
+Pinehurst,37,37,4584,123.89
+Sunset Hill,37,37,1422,38.43
+University District,37,37,9524,257.41
+Gatewood,36,36,1871,51.97
+Leschi,36,36,3275,90.97
+Olympic Hills,36,36,7757,215.47
+South Lake Union,36,36,9783,271.75
+West Queen Anne,36,36,5843,162.31
+Alki,35,35,2747,78.49
+Industrial District,35,35,4254,121.54
+Minor,34,34,7821,230.03
+Roxhill,33,33,5384,163.15
+Pioneer Square,32,32,15172,474.12
+Briarcliff,30,30,2877,95.9
+Georgetown,30,30,8233,274.43
+Madrona,30,30,5754,191.8
+Loyal Heights,29,29,7904,272.55
+Roosevelt,29,29,5398,186.14
+View Ridge,29,29,3286,113.31
+Arbor Heights,28,28,694,24.79
+Ballard,28,28,6649,237.46
+Bitter Lake,27,27,5767,213.59
+Denny Triangle,27,27,7404,274.22
+North Delridge,27,27,5445,201.67
+South Park,27,27,4194,155.33
+High Point,26,26,3171,121.96
+Riverview,26,26,4233,162.81
+Genesee,25,25,3123,124.92
+Highland Park,25,25,3942,157.68
+Mount Baker,25,25,3514,140.56
+West Woodland,25,25,4862,194.48
+Brighton,24,24,5505,229.38
+Interbay,24,24,5981,249.21
+Licton Springs,24,24,8452,352.17
+Phinney Ridge,24,24,4446,185.25
+Seward Park,24,24,3060,127.5
+University Heights,24,24,2145,89.38
+Belltown,23,23,14674,638.0
+Bryant,23,23,4390,190.87
+Mann,23,23,5423,235.78
+Rainier View,23,23,4900,213.04
+Dunlap,22,22,7994,363.36
+North Beach/Blue Ridge,22,22,220,10.0
+International District,21,21,11128,529.9
+Matthews Beach,21,21,4512,214.86
+Victory Heights,21,21,4931,234.81
+Yesler Terrace,21,21,5280,251.43
+Crown Hill,20,20,3261,163.05
+Fauntleroy,17,17,3177,186.88
+Montlake,17,17,3885,228.53
+Fairmount Park,16,16,3889,243.06
+Wedgwood,16,16,2913,182.06
+Westlake,16,16,3686,230.38
+Windermere,16,16,2982,186.38
+Cedar Park,15,15,4604,306.93
+Madison Park,15,15,2576,171.73
+Meadowbrook,14,14,2712,193.71
+Eastlake,12,12,1518,126.5
+Laurelhurst,12,12,3636,303.0
+Whittier Heights,11,11,1523,138.45
+Holly Park,10,10,3205,320.5
+Sand Point,8,8,1156,144.5
+Seaview,8,8,1603,200.38
+Portage Bay,7,7,1170,167.14
+Harrison/Denny-Blaine,5,5,849,169.8
+Pike-Market,5,5,487,97.4
+Harbor Island,0,0,0,0.0

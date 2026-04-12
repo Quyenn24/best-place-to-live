@@ -1,0 +1,16 @@
+# Mac
+.DS_Store
+
+.env
+__pycache__/
+*.pyc
+venv/
+node_modules/
+dist/
+.vite/
+.ipynb_checkpoints/
+*.log
+
+# Large/raw project data
+notebooks/housing/zillow_zhvi_zip.csv
+notebooks/transit/google_transit/stop_times.txt

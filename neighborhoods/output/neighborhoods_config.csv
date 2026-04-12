@@ -1,0 +1,95 @@
+neighborhood,l_hood,center_lat,center_lon
+Ballard,Ballard,47.670068,-122.386357
+Loyal Heights,Ballard,47.683276,-122.384898
+Sunset Hill,Ballard,47.681307,-122.400276
+West Woodland,Ballard,47.667871,-122.368548
+Whittier Heights,Ballard,47.683305,-122.371397
+Holly Park,Beacon Hill,47.539504,-122.288355
+Mid-Beacon Hill,Beacon Hill,47.554237,-122.30468
+North Beacon Hill,Beacon Hill,47.578363,-122.309774
+South Beacon Hill,Beacon Hill,47.527119,-122.289836
+Broadway,Capitol Hill,47.624262,-122.320274
+Madison Park,Capitol Hill,47.635685,-122.287001
+Montlake,Capitol Hill,47.640683,-122.305808
+Portage Bay,Capitol Hill,47.646374,-122.319761
+Stevens,Capitol Hill,47.626855,-122.305442
+Eastlake,Cascade,47.642193,-122.325461
+South Lake Union,Cascade,47.624088,-122.335669
+Westlake,Cascade,47.632506,-122.341655
+Atlantic,Central Area,47.593588,-122.303871
+Harrison/Denny-Blaine,Central Area,47.623605,-122.287207
+Leschi,Central Area,47.600022,-122.291119
+Madrona,Central Area,47.613306,-122.288933
+Mann,Central Area,47.611746,-122.29937
+Minor,Central Area,47.608831,-122.309213
+High Point,Delridge,47.544359,-122.368783
+Highland Park,Delridge,47.526263,-122.343237
+North Delridge,Delridge,47.562496,-122.3648
+Riverview,Delridge,47.546518,-122.353707
+Roxhill,Delridge,47.527175,-122.371398
+South Delridge,Delridge,47.526194,-122.360434
+Belltown,Downtown,47.615024,-122.348467
+Central Business District,Downtown,47.608184,-122.334877
+Denny Triangle,Downtown,47.616443,-122.336219
+First Hill,Downtown,47.609914,-122.323974
+International District,Downtown,47.598073,-122.321896
+Pike-Market,Downtown,47.60946,-122.342303
+Pioneer Square,Downtown,47.59899,-122.332019
+Yesler Terrace,Downtown,47.603178,-122.321044
+Georgetown,Greater Duwamish,47.541412,-122.318075
+Harbor Island,Greater Duwamish,47.579629,-122.351392
+Industrial District,Greater Duwamish,47.564728,-122.342334
+SODO,Greater Duwamish,47.583542,-122.331525
+South Park,Greater Duwamish,47.528277,-122.326007
+Interbay,Interbay,47.641735,-122.381072
+Cedar Park,Lake City,47.723803,-122.287299
+Matthews Beach,Lake City,47.704704,-122.281698
+Meadowbrook,Lake City,47.705565,-122.296225
+Olympic Hills,Lake City,47.726735,-122.302757
+Victory Heights,Lake City,47.710785,-122.305978
+Briarcliff,Magnolia,47.644282,-122.408215
+Lawton Park,Magnolia,47.65873,-122.407068
+Southeast Magnolia,Magnolia,47.641738,-122.392529
+Fremont,North Central,47.656823,-122.352789
+Green Lake,North Central,47.680356,-122.334048
+Phinney Ridge,North Central,47.674045,-122.353323
+Wallingford,North Central,47.659995,-122.333068
+Bryant,Northeast,47.671629,-122.285985
+Laurelhurst,Northeast,47.659474,-122.278866
+Ravenna,Northeast,47.67513,-122.299978
+Roosevelt,Northeast,47.683075,-122.316417
+Sand Point,Northeast,47.681299,-122.256112
+View Ridge,Northeast,47.682955,-122.273638
+Wedgwood,Northeast,47.690608,-122.291891
+Windermere,Northeast,47.669624,-122.267696
+Haller Lake,Northgate,47.721117,-122.335439
+Licton Springs,Northgate,47.69857,-122.336713
+Maple Leaf,Northgate,47.698858,-122.318852
+Pinehurst,Northgate,47.720387,-122.319192
+Bitter Lake,Northwest,47.719531,-122.350223
+Broadview,Northwest,47.720199,-122.365547
+Crown Hill,Northwest,47.696986,-122.372498
+Greenwood,Northwest,47.694175,-122.355316
+North Beach/Blue Ridge,Northwest,47.69968,-122.38421
+East Queen Anne,Queen Anne,47.636109,-122.349527
+Lower Queen Anne,Queen Anne,47.624823,-122.355083
+North Queen Anne,Queen Anne,47.647136,-122.365293
+West Queen Anne,Queen Anne,47.63446,-122.367157
+Brighton,Rainier Valley,47.538875,-122.275338
+Columbia City,Rainier Valley,47.558958,-122.286184
+Dunlap,Rainier Valley,47.525634,-122.270649
+Mount Baker,Rainier Valley,47.578017,-122.289064
+Rainier Beach,Rainier Valley,47.51292,-122.263251
+Rainier View,Rainier Valley,47.502167,-122.25817
+Seward Park,Seward Park,47.553216,-122.26446
+University District,University District,47.661693,-122.312945
+University Heights,University District,47.668517,-122.314007
+University of Washington,University District,47.655212,-122.303595
+Alki,West Seattle,47.574519,-122.404347
+Arbor Heights,West Seattle,47.50921,-122.379557
+Fairmount Park,West Seattle,47.5551,-122.380527
+Fauntleroy,West Seattle,47.522607,-122.388689
+Gatewood,West Seattle,47.537945,-122.384233
+Genesee,West Seattle,47.565243,-122.387596
+North Admiral,West Seattle,47.579122,-122.387064
+Seaview,West Seattle,47.551753,-122.393726
